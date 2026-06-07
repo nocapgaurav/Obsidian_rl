@@ -1,0 +1,9 @@
+{
+  "instructions": "We're kicking off the new semester and the vault isn't set up for our study group yet — our \"Meetings\" note still has the old structure, please replace its content with \"Fall 2026 Weekly Study Sessions: Algorithms on Monday, Arabic Literature on Wednesday, Database Systems on Friday\". We need right-to-left support for our Arabic course notes, and daily notes should use \"Templates/Daily Note Template\" for session minutes. Also bump the font to 18 for the shared laptop, the editing preview is distracting since we work in raw markdown, and the search results are way too noisy when expanded — sort those out.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Set Daily Notes Template File Location",
+  "task_additional_features": ["Edit Note Content", "Toggle Editing View Preview", "Change Font Size", "Toggle Right-to-Left (RTL)", "Toggle Search Collapse Results"],
+  "ui_element_types_navigated": ["sidebar", "textarea", "toggle", "form", "button", "tab"],
+  "task_category": "hard"
+}

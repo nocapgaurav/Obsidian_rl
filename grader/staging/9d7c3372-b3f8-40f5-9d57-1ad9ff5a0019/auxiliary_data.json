@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault renamed to the expected quarterly label", "eval_function_name": "eval_vault_renamed"},
+    {"name": "Target note content updated with quarterly focus keywords", "eval_function_name": "eval_note_content_updated"},
+    {"name": "Target property deleted from the vault", "eval_function_name": "eval_property_deleted"},
+    {"name": "Font size changed to the expected value", "eval_function_name": "eval_font_size_changed"},
+    {"name": "New notes folder path set to the expected directory", "eval_function_name": "eval_new_notes_folder_set"},
+    {"name": "Canvas snap to objects toggled to the expected state", "eval_function_name": "eval_snap_to_objects_disabled"}
+  ]
+}

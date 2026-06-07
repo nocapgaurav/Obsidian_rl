@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm blocking the afternoon for a deep coding session on \"Minimal Theme\" — get the vault dialed in for focus. I need spaces instead of tabs, full-width lines on my ultrawide, no bookmarks hover previews, zoom at 150%, and startup always opening a new note. Today's plan for the \"Minimal Theme\" note should be \"Deep focus: review color scheme logic and prepare mobile layout refactor\", the \"aliases\" property needs to be checkbox for tracking progress, and templates date format should be \"DD-MM-YYYY\".",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Edit Note Content",
+  "task_additional_features": ["Change Default File to Open on Startup", "Change Zoom Level", "Toggle Bookmarks Preview", "Toggle Indent Using Tabs", "Toggle Readable Line Length", "Change Property Type", "Change Templates Date Format"],
+  "ui_element_types_navigated": ["dialog", "dropdown", "toggle", "slider", "textarea", "context menu", "sidebar", "form"],
+  "task_category": "hard"
+}

@@ -1,0 +1,21 @@
+{
+  "instructions": "The vault's gotten bloated — that scratch \"Untitled\" file at the root is pure clutter, and the \"last_updated\" property on \"Algorithm_complexity\" is a leftover from the old review cycle that needs to go. Also, the \"Ratings\" base \"Recent\" view is drowning us with results — 25 is plenty — and we need reading view previews turned on and new tabs to stop auto-focusing so we can work without constant interruptions.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault Item",
+  "task_additional_features": [
+    "Remove Property from Note",
+    "Set Base View Result Limit",
+    "Toggle Reading View Preview",
+    "Toggle Always Focus New Tabs"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "dialog",
+    "toggle",
+    "form",
+    "button"
+  ],
+  "task_category": "hard"
+}

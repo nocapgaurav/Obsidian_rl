@@ -1,0 +1,28 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target canvas file created in the specified folder",
+      "eval_function_name": "eval_canvas_created_in_target_folder"
+    },
+    {
+      "name": "Template folder location configured to the target path",
+      "eval_function_name": "eval_template_folder_configured"
+    },
+    {
+      "name": "Default file placement location updated to the requested option",
+      "eval_function_name": "eval_default_note_location_updated"
+    },
+    {
+      "name": "Inline title display toggled to the requested state",
+      "eval_function_name": "eval_inline_title_toggled_off"
+    },
+    {
+      "name": "Indentation guides toggled to the requested state",
+      "eval_function_name": "eval_indentation_guides_toggled_off"
+    },
+    {
+      "name": "Target search query added to search history",
+      "eval_function_name": "eval_search_history_entry_added"
+    }
+  ]
+}

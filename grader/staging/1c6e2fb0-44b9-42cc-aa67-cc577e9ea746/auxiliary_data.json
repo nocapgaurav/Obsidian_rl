@@ -1,0 +1,12 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target note content updated with required keywords", "eval_function_name": "eval_note_content_updated"},
+    {"name": "Target vault deleted from vault list", "eval_function_name": "eval_vault_deleted"},
+    {"name": "Daily notes template file location configured correctly", "eval_function_name": "eval_daily_notes_template"},
+    {"name": "Font size changed to target value", "eval_function_name": "eval_font_size"},
+    {"name": "Editing view preview toggled to expected state", "eval_function_name": "eval_editing_view_preview"},
+    {"name": "Right-to-left text direction toggled to expected state", "eval_function_name": "eval_rtl_enabled"},
+    {"name": "Search results collapse toggled to expected state", "eval_function_name": "eval_search_collapse_results"},
+    {"name": "Automatic updates toggled to expected state", "eval_function_name": "eval_auto_updates_disabled"}
+  ]
+}

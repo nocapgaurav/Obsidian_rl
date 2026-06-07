@@ -1,0 +1,28 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target vault was removed from the vault list",
+      "eval_function_name": "eval_vault_deleted"
+    },
+    {
+      "name": "A new folder was created with the specified name",
+      "eval_function_name": "eval_folder_created"
+    },
+    {
+      "name": "The target property was deleted from the vault",
+      "eval_function_name": "eval_property_deleted"
+    },
+    {
+      "name": "A bookmark group was created with the specified name",
+      "eval_function_name": "eval_bookmark_group_created"
+    },
+    {
+      "name": "The accent color was changed to the specified value",
+      "eval_function_name": "eval_accent_color_set"
+    },
+    {
+      "name": "The attachments folder path was set to the specified location",
+      "eval_function_name": "eval_attachments_folder_set"
+    }
+  ]
+}

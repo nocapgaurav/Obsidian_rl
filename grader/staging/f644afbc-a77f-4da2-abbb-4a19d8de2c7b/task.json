@@ -1,0 +1,9 @@
+{
+  "instructions": "Our seasonal project vault is done — the inactive one can go. For the final archival pass on the remaining vault, I need a clean printable setup: light color scheme, search results collapsed for scanning, and no indentation guides. Point daily notes to \"Daily\" and attachments to \"Clippings\" for the last export, and group the \"Projects\" base \"Table\" view by \"status\" so I can tell completed from incomplete at a glance.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault",
+  "task_additional_features": ["Change Base Color Scheme", "Toggle Search Collapse Results", "Toggle Indentation Guides", "Set Daily Notes New File Location", "Set Attachments Folder Path", "Set Base View Group By"],
+  "ui_element_types_navigated": ["modal", "dropdown", "toggle", "button", "context menu", "sidebar", "form"],
+  "task_category": "hard"
+}

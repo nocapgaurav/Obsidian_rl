@@ -1,0 +1,16 @@
+{
+  "instructions": "I'm converting this vault into my dissertation workspace and need it organized before I start writing. The department style guide requires \"keywords\" instead of \"tags\" in our metadata, and the \"Minimal Theme\" note is sitting with the working notes but it belongs in \"References\" — please sort it out. I also need \"Readme\" bookmarked as my thesis outline, new drafts defaulting to \"Notes\", chapter templates pointed at \"Templates\", and the editor ready for my laptop — 90% zoom with line numbers for citation cross-referencing.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Property",
+  "task_additional_features": [
+    "Move Vault Item to Different Folder",
+    "Create File Bookmark",
+    "Set New Notes Folder Path",
+    "Set Template Folder Location",
+    "Change Zoom Level",
+    "Toggle Line Numbers"
+  ],
+  "ui_element_types_navigated": ["sidebar", "context menu", "dialog", "toggle", "form", "modal", "slider"],
+  "task_category": "hard"
+}

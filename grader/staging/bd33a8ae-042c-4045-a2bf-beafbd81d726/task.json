@@ -1,0 +1,24 @@
+{
+  "instructions": "Q3 reviews are starting — the \"Voidashi\" vault from last quarter needs to go, and our accent color this quarter is \"#e93147\". The \"rating\" property should be number type for sorting, daily notes should use \"Templates/Daily Note Template\", and I need more context showing in search results plus the quick switcher restricted to existing files only.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault",
+  "task_additional_features": [
+    "Change Accent Color",
+    "Change Property Type",
+    "Set Daily Notes Template File Location",
+    "Toggle Show Existing Only",
+    "Toggle Search Show More Context"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "modal",
+    "context menu",
+    "toggle",
+    "dropdown",
+    "form",
+    "color picker",
+    "button"
+  ],
+  "task_category": "hard"
+}

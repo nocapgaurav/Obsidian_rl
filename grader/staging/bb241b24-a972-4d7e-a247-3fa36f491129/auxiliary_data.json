@@ -1,0 +1,9 @@
+{
+  "evaluation_criterias": [
+    {"name": "Right-to-left text direction enabled for the editor", "eval_function_name": "eval_rtl_enabled"},
+    {"name": "Default editing mode changed to the expected value", "eval_function_name": "eval_default_editing_mode"},
+    {"name": "Canvas snap to grid setting enabled", "eval_function_name": "eval_snap_to_grid_enabled"},
+    {"name": "Target base file created with the expected name", "eval_function_name": "eval_base_file_created"},
+    {"name": "Target vault removed from the vault list", "eval_function_name": "eval_vault_deleted"}
+  ]
+}

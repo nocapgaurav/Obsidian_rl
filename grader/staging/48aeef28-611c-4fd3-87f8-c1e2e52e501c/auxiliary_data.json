@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was created with the correct name", "eval_function_name": "eval_vault_created"},
+    {"name": "Right-to-left text support was enabled in editor settings", "eval_function_name": "eval_rtl_enabled"},
+    {"name": "Zoom level was set to the requested value", "eval_function_name": "eval_zoom_level_set"},
+    {"name": "Default attachment location was changed to the expected setting", "eval_function_name": "eval_attachment_location_changed"},
+    {"name": "Target base file was created with the correct name and type", "eval_function_name": "eval_base_file_created"},
+    {"name": "Search show more context setting was enabled", "eval_function_name": "eval_search_show_more_context"},
+    {"name": "Canvas snap to grid setting was enabled", "eval_function_name": "eval_snap_to_grid_enabled"}
+  ]
+}

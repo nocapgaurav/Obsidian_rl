@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault item was deleted from the root", "eval_function_name": "eval_readme_deleted"},
+    {"name": "Target note property value was updated to the expected rating", "eval_function_name": "eval_book_rating_updated"},
+    {"name": "Target base view sort order was updated to the expected property", "eval_function_name": "eval_ratings_sort_updated"},
+    {"name": "A new vault was created with the expected name", "eval_function_name": "eval_vault_created"},
+    {"name": "Daily notes template file location was set to the expected path", "eval_function_name": "eval_daily_notes_template_set"},
+    {"name": "Tab title bar visibility was set to the expected state", "eval_function_name": "eval_tab_title_bar_hidden"},
+    {"name": "Line numbers visibility was set to the expected state", "eval_function_name": "eval_line_numbers_enabled"}
+  ]
+}

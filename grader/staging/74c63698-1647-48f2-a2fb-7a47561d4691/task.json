@@ -1,0 +1,9 @@
+{
+  "instructions": "The analysis team starts using our vault next week for policy doc reviews — please prep it for them. \"Product usage analysis\" should be bookmarked as their go-to note, the template folder needs to point to \"Templates\", and the \"cssclasses\" property keeps confusing everyone with internal styling metadata so it needs to go. A few safety tweaks too: the Ctrl+W close-tab shortcut keeps nuking people's unsaved work so pull that binding, attachments should save alongside the notes they belong to instead of piling up in the vault root, the quick switcher needs to stop suggesting non-existent files, and they want formatted hover previews when mousing over note links.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Remove Hotkey Binding",
+  "task_additional_features": ["Create File Bookmark", "Set Template Folder Location", "Delete Property", "Change Default Location for New Attachments", "Toggle Show Existing Only", "Toggle Reading View Preview"],
+  "ui_element_types_navigated": ["sidebar", "modal", "toggle", "dropdown", "button", "form", "context menu"],
+  "task_category": "hard"
+}

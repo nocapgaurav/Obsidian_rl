@@ -1,0 +1,15 @@
+{
+  "instructions": "My reading flow is completely broken — backlinks cluttering the bottom of every note, brackets auto-completing constantly, and search results too condensed to follow any connection trail. That \"Untitled\" note in the vault root belongs in \"Notes\", there's no shortcut for \"backlinks:open\" — \"Ctrl+Shift+B\" would be ideal — and the \"Books\" base is showing way too much, 25 results is plenty.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Toggle Show Backlinks at Bottom of Notes",
+  "task_additional_features": [
+    "Toggle Search Show More Context",
+    "Toggle Auto-Pair Brackets",
+    "Move Vault Item to Different Folder",
+    "Add Custom Hotkey Binding",
+    "Set Base View Result Limit"
+  ],
+  "ui_element_types_navigated": ["toggle", "sidebar", "form", "dialog", "button", "dropdown"],
+  "task_category": "hard"
+}

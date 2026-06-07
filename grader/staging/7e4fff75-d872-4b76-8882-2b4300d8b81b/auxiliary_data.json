@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target note content updated with required outline sections", "eval_function_name": "eval_note_content_updated"},
+    {"name": "Zoom level set to the requested percentage", "eval_function_name": "eval_zoom_level"},
+    {"name": "Readable line length disabled for full-width text", "eval_function_name": "eval_readable_line_length"},
+    {"name": "Default file to open on startup changed to the requested option", "eval_function_name": "eval_default_file_to_open"},
+    {"name": "Templates date format set to the requested format string", "eval_function_name": "eval_templates_date_format"},
+    {"name": "Target property type changed to the requested type", "eval_function_name": "eval_property_type_changed"}
+  ]
+}

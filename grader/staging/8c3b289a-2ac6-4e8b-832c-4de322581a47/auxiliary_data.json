@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was created with the expected name", "eval_function_name": "eval_vault_created"},
+    {"name": "Target vault item was deleted from the root", "eval_function_name": "eval_vault_item_deleted"},
+    {"name": "Target property was renamed to the expected new name", "eval_function_name": "eval_property_renamed"},
+    {"name": "Editor line numbers setting is in the expected state", "eval_function_name": "eval_line_numbers"},
+    {"name": "Reading view preview setting is in the expected state", "eval_function_name": "eval_reading_view_preview"},
+    {"name": "Quick font size adjustment setting is in the expected state", "eval_function_name": "eval_quick_font_size_adjustment"},
+    {"name": "Automatic updates setting is in the expected state", "eval_function_name": "eval_auto_updates"}
+  ]
+}

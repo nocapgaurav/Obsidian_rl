@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target toggle for formatting toolbar visibility is set to the expected state", "eval_function_name": "eval_show_ribbon"},
+    {"name": "Target toggle for editing mode indicator in status bar is set to the expected state", "eval_function_name": "eval_show_editing_mode_status_bar"},
+    {"name": "Target toggle for markdown auto-pairing is set to the expected state", "eval_function_name": "eval_auto_pair_markdown_syntax"},
+    {"name": "Target toggle for file hover previews is set to the expected state", "eval_function_name": "eval_page_preview_files"},
+    {"name": "Target toggle for outline hover previews is set to the expected state", "eval_function_name": "eval_page_preview_outline"},
+    {"name": "Target markdown note was created in the correct folder", "eval_function_name": "eval_markdown_note_created"},
+    {"name": "Template date format was updated to the expected value", "eval_function_name": "eval_templates_date_format"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instructions": "Every time I try to write, the vault fights me — between the ribbon eating screen space, the editing mode label cluttering the status bar, markdown auto-pairing adding symbols I don’t want, and page previews popping up when I hover over files or the outline, I can’t get into flow. Strip all that out, put a fresh \"Q3 Strategy Outline\" in \"Notes\" for this afternoon, and I need template dates formatted as \"DD MMM YYYY\" for our note headers.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Toggle Show Ribbon",
+  "task_additional_features": ["Toggle Auto-Pair Markdown Syntax", "Toggle Show Editing Mode in Status Bar", "Toggle Files Preview", "Toggle Outline Preview", "Create Markdown Note", "Change Templates Date Format"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "toggle", "tab", "button", "form"],
+  "task_category": "hard"
+}

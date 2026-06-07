@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was activated as the current workspace", "eval_function_name": "eval_vault_activated"},
+    {"name": "Application color scheme was changed to the expected value", "eval_function_name": "eval_base_color_scheme"},
+    {"name": "Editor line numbers setting was toggled to the expected state", "eval_function_name": "eval_line_numbers_enabled"},
+    {"name": "Editor bracket auto-pairing setting was toggled to the expected state", "eval_function_name": "eval_auto_pair_brackets_disabled"},
+    {"name": "Target vault item was removed from the vault", "eval_function_name": "eval_vault_item_deleted"},
+    {"name": "Custom hotkey binding was added for the target command", "eval_function_name": "eval_hotkey_binding_added"},
+    {"name": "Quick switcher file filter was set to the expected state", "eval_function_name": "eval_show_existing_only_enabled"}
+  ]
+}

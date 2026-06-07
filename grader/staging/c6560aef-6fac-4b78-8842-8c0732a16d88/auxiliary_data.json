@@ -1,0 +1,13 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was renamed to the expected name", "eval_function_name": "eval_vault_renamed"},
+    {"name": "Template folder location was set to the expected path", "eval_function_name": "eval_template_folder_set"},
+    {"name": "Default location for new notes was updated to the expected value", "eval_function_name": "eval_default_location_set"},
+    {"name": "Target abandoned vault item was deleted", "eval_function_name": "eval_vault_item_deleted"},
+    {"name": "Search bookmark was created with the expected query", "eval_function_name": "eval_search_bookmark_created"},
+    {"name": "Quick switcher show existing only setting was enabled", "eval_function_name": "eval_show_existing_only"},
+    {"name": "Deprecated property was removed from the first target study note", "eval_function_name": "eval_property_removed_note_1"},
+    {"name": "Deprecated property was removed from the second target study note", "eval_function_name": "eval_property_removed_note_2"},
+    {"name": "Deprecated property was removed from the third target study note", "eval_function_name": "eval_property_removed_note_3"}
+  ]
+}

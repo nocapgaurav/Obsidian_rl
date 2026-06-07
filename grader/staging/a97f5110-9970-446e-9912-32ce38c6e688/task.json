@@ -1,0 +1,24 @@
+{
+  "instructions": "We just landed the Voidashi account and I need my Obsidian workspace ready before tomorrow's kickoff. That \"Algorithm_complexity\" reference got filed in the wrong place — it needs to be with the system guides under \"03 - Meta/System\", the client's brand accent is \"#e63946\", meeting logs should land in \"03 - Meta\", attachments need to live alongside whatever file I'm editing rather than the vault root, and I'll need reading view preview active for polished deliverable reviews.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Switch Active Vault",
+  "task_additional_features": [
+    "Move Vault Item to Different Folder",
+    "Change Accent Color",
+    "Set Daily Notes New File Location",
+    "Change Default Location for New Attachments",
+    "Toggle Reading View Preview"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "modal",
+    "button",
+    "dropdown",
+    "color picker",
+    "toggle",
+    "form",
+    "context menu"
+  ],
+  "task_category": "hard"
+}

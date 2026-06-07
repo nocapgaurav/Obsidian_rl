@@ -1,0 +1,9 @@
+{
+  "instructions": "New year, new look — I'm going all-in on goal tracking. That other vault should be \"Voidashi 2026 Goals\" now, and I need a \"2026 Resolution Tracker\" note for the overview. The accent should be \"#4CAF50\" for a green refresh, \"tag:#goals\" needs to be a saved search, \"#resolution\" should be in my search history, and \"Bass on Top\" is definitely an \"8\" at this point.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": ["Create Markdown Note", "Change Accent Color", "Create Search Bookmark", "Add Search History Entry", "Update Property Value on Note"],
+  "ui_element_types_navigated": ["sidebar", "modal", "context menu", "form", "color picker", "button", "dropdown"],
+  "task_category": "hard"
+}

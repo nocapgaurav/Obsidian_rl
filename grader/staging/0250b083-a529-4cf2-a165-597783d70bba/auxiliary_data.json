@@ -1,0 +1,9 @@
+{
+  "evaluation_criterias": [
+    {"name": "Base color scheme changed to the target lighter value", "eval_function_name": "eval_base_color_scheme"},
+    {"name": "Default view for new tabs set to the intended review mode", "eval_function_name": "eval_default_view_new_tabs"},
+    {"name": "Search collapse results toggle enabled", "eval_function_name": "eval_search_collapse_results"},
+    {"name": "Review tracking property added to the target clipping note", "eval_function_name": "eval_property_added_to_note"},
+    {"name": "Target base view grouped by the specified property", "eval_function_name": "eval_base_group_by_set"}
+  ]
+}

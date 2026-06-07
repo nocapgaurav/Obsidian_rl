@@ -1,0 +1,9 @@
+{
+  "instructions": "The design system team is migrating into our vault — we need a \"Token Catalog\" base for tracking tokens, the \"Products\" base should be organized by \"type\", and \"cssclasses\" is now \"styles\" in our updated nomenclature. Templates should pull from \"Templates\", font needs to be at 18 for the dense tables, and we're dropping wikilinks in favor of standard markdown links for portability.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Base File",
+  "task_additional_features": ["Set Base View Group By", "Rename Property", "Set Template Folder Location", "Change Font Size", "Toggle Use Wikilinks"],
+  "ui_element_types_navigated": ["context menu", "dropdown", "modal", "sidebar", "slider", "toggle", "form", "tab", "button"],
+  "task_category": "hard"
+}

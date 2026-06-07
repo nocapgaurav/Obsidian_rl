@@ -1,0 +1,9 @@
+{
+  "instructions": "We're screen-sharing the vault for the trip review call — zoom at 125 and indent width at 3 so it reads well on screen. \"Fushimi Inari\" belongs in \"Notes\" with the active working files rather than \"References\", the \"2023 Japan Trip\" note needs a \"highlight\" property for tracking key moments, and the \"Trips\" base \"All trips\" view is way too long — 10 results max. I keep searching for \"Kyoto travel\" over and over — get that bookmarked so it's a click away during the call.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Move Vault Item to Different Folder",
+  "task_additional_features": ["Change Zoom Level", "Change Indent Visual Width", "Add Property to Note", "Set Base View Result Limit", "Create Search Bookmark"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "dialog", "form", "slider", "button", "modal", "settings panel", "dropdown"],
+  "task_category": "hard"
+}

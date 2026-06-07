@@ -1,0 +1,36 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target vault was created with the expected name",
+      "eval_function_name": "eval_vault_created"
+    },
+    {
+      "name": "Right-to-left text support was enabled",
+      "eval_function_name": "eval_rtl_enabled"
+    },
+    {
+      "name": "Search show more context was enabled",
+      "eval_function_name": "eval_search_context_expanded"
+    },
+    {
+      "name": "Zoom level was set to the requested value",
+      "eval_function_name": "eval_zoom_level_set"
+    },
+    {
+      "name": "Target base file was created with the correct type",
+      "eval_function_name": "eval_base_file_created"
+    },
+    {
+      "name": "Target note has the expected property added",
+      "eval_function_name": "eval_note_property_added"
+    },
+    {
+      "name": "Auto-pair brackets setting was disabled",
+      "eval_function_name": "eval_auto_pair_brackets_disabled"
+    },
+    {
+      "name": "Default attachment location was updated to expected value",
+      "eval_function_name": "eval_attachment_location_updated"
+    }
+  ]
+}

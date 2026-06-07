@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target folder was created in the vault", "eval_function_name": "eval_folder_created"},
+    {"name": "Target note has the expected property added", "eval_function_name": "eval_property_added"},
+    {"name": "Target unlinked mention was promoted to a wikilink", "eval_function_name": "eval_mention_promoted"},
+    {"name": "Target base view sort order updated to expected property", "eval_function_name": "eval_base_sort_updated"},
+    {"name": "Default location for new notes changed to expected value", "eval_function_name": "eval_default_location_new_notes"},
+    {"name": "Search explain terms setting is enabled", "eval_function_name": "eval_search_explain_terms"}
+  ]
+}

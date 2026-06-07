@@ -1,0 +1,12 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target note content mentions handover context", "eval_function_name": "eval_readme_mentions_handover"},
+    {"name": "Target note content mentions designated contact team", "eval_function_name": "eval_readme_mentions_contact"},
+    {"name": "Target property type changed to expected value", "eval_function_name": "eval_property_type_changed"},
+    {"name": "Target vault removed from vault list", "eval_function_name": "eval_vault_deleted"},
+    {"name": "Target bookmark group created with expected name", "eval_function_name": "eval_bookmark_group_created"},
+    {"name": "Default view for new tabs set to expected mode", "eval_function_name": "eval_default_view_new_tabs"},
+    {"name": "Automatic updates toggled to expected state", "eval_function_name": "eval_auto_updates_disabled"},
+    {"name": "Default location for new notes changed to expected value", "eval_function_name": "eval_default_location_new_notes"}
+  ]
+}

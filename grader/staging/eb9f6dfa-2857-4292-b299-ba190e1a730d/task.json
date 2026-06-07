@@ -1,0 +1,9 @@
+{
+  "instructions": "I just signed the deal for my next novel \"The Ember Throne\" and my Obsidian is still set up from the non-fiction project — can you reconfigure it for fiction? I'll need the spare vault named after the book, a \"Chapters\" folder, a \"Lore Bible\" bookmark group, \"Templates\" as the template source, accent color \"#d4915e\" for warmth, and strict line breaks on for dialogue formatting.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": ["Create Folder", "Create Bookmark Group", "Set Template Folder Location", "Change Accent Color", "Toggle Strict Line Breaks"],
+  "ui_element_types_navigated": ["context menu", "modal", "sidebar", "toggle", "color picker", "form", "button", "text input"],
+  "task_category": "hard"
+}

@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target note content updated with semester schedule", "eval_function_name": "eval_note_content_updated"},
+    {"name": "Daily notes template file location configured", "eval_function_name": "eval_daily_notes_template"},
+    {"name": "Right-to-left text direction enabled in editor", "eval_function_name": "eval_rtl_enabled"},
+    {"name": "Font size changed to target value", "eval_function_name": "eval_font_size_changed"},
+    {"name": "Editing view preview toggled off", "eval_function_name": "eval_editing_view_preview_off"},
+    {"name": "Search collapse results enabled", "eval_function_name": "eval_search_collapse_results"}
+  ]
+}

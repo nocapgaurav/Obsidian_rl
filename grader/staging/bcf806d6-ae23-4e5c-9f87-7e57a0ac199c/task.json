@@ -1,0 +1,9 @@
+{
+  "instructions": "Time for my Sunday review — I need a \"Weekly Reflection - June 2026\" note to get started, and that sci-fi book I’ve had on my to-read list honestly deserves a \"9\" now that I’ve finished it. The post about evergreen notes references \"Obsidian\" without properly linking it so tidy that up, and for my review sessions I want the font at 18px and \"editor:toggle-bold\" on a keyboard shortcut.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Markdown Note",
+  "task_additional_features": ["Update Property Value on Note", "Change Font Size", "Promote Unlinked Mention to Wikilink", "Add Custom Hotkey Binding"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "form", "button", "dialog", "tab"],
+  "task_category": "hard"
+}

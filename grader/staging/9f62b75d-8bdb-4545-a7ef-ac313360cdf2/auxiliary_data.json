@@ -1,0 +1,28 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target note was bookmarked as a file bookmark",
+      "eval_function_name": "eval_file_bookmark_created"
+    },
+    {
+      "name": "Template folder location was set to the specified path",
+      "eval_function_name": "eval_template_folder_set"
+    },
+    {
+      "name": "Target property was deleted from the vault",
+      "eval_function_name": "eval_property_deleted"
+    },
+    {
+      "name": "Quick switcher restricted to show existing files only",
+      "eval_function_name": "eval_show_existing_only"
+    },
+    {
+      "name": "Reading view page preview was enabled",
+      "eval_function_name": "eval_reading_view_preview"
+    },
+    {
+      "name": "Default attachment location was changed to the expected setting",
+      "eval_function_name": "eval_default_attachment_location"
+    }
+  ]
+}

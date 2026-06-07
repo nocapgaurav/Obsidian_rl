@@ -1,0 +1,32 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target junk vault item in root was deleted",
+      "eval_function_name": "eval_vault_item_deleted"
+    },
+    {
+      "name": "Bookmark group was created with the specified name",
+      "eval_function_name": "eval_bookmark_group_created"
+    },
+    {
+      "name": "Daily notes file location was configured to the correct folder",
+      "eval_function_name": "eval_daily_notes_location"
+    },
+    {
+      "name": "Template folder location was configured to the correct folder",
+      "eval_function_name": "eval_templates_folder"
+    },
+    {
+      "name": "Default view for new tabs was set to the intended mode",
+      "eval_function_name": "eval_default_view_new_tabs"
+    },
+    {
+      "name": "Target base view result limit was set to the specified count",
+      "eval_function_name": "eval_base_view_limit"
+    },
+    {
+      "name": "Target note has the specified property added to its frontmatter",
+      "eval_function_name": "eval_property_added"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target vault item renamed to expected name",
+      "eval_function_name": "eval_vault_item_renamed"
+    },
+    {
+      "name": "Target property deleted from vault-wide property registry",
+      "eval_function_name": "eval_property_deleted"
+    },
+    {
+      "name": "New file location for periodic notes set to expected folder",
+      "eval_function_name": "eval_daily_notes_location"
+    },
+    {
+      "name": "Editor line numbers toggled to expected state",
+      "eval_function_name": "eval_line_numbers_enabled"
+    },
+    {
+      "name": "Search show more context toggled to expected state",
+      "eval_function_name": "eval_search_show_more_context"
+    },
+    {
+      "name": "Accent color changed to expected hex value",
+      "eval_function_name": "eval_accent_color_changed"
+    }
+  ]
+}

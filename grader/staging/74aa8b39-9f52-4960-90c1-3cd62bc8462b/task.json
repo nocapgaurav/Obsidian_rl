@@ -1,0 +1,9 @@
+{
+  "instructions": "We've pivoted to video production but the vault still screams blog — \"Voidashi\" should be \"VideoVault\" at this point, and that \"isbn\" field on the Kevin Kelly book we have is dead weight from our publishing days, clean it out. I need an \"Episode Storyboard\" canvas for pre-production planning, media attachments kept in subfolders next to their notes, and template timestamps with seconds like \"HH:mm:ss\" for edit marks.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": ["Create Canvas File", "Remove Property from Note", "Change Templates Time Format", "Change Default Location for New Attachments"],
+  "ui_element_types_navigated": ["context menu", "sidebar", "modal", "form", "dropdown", "button"],
+  "task_category": "hard"
+}

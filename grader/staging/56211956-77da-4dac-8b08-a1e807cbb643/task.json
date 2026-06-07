@@ -1,0 +1,9 @@
+{
+  "instructions": "The research year is wrapping up — I need the vault archive-ready with a \"Publication Catalog\" base for our output index, a \"status:unpublished\" search in bookmarks for tracking stragglers, and the \"tags\" property gone now that the review pipeline is wrapped. For the new year: template dates should follow \"DD/MM/YYYY\", new notes should land in \"References\", and quick font sizing should be on for comfortable archive browsing.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Base File",
+  "task_additional_features": ["Create Search Bookmark", "Delete Property", "Change Templates Date Format", "Change Default Location for New Notes", "Set New Notes Folder Path", "Toggle Quick Font Size Adjustment"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "dialog", "dropdown", "toggle", "form", "button", "textarea"],
+  "task_category": "hard"
+}

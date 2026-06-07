@@ -1,0 +1,9 @@
+{
+  "instructions": "Aisha joins next week — she writes in Arabic and her screen reader needs source mode, so get our Obsidian workspace ready for her. The \"Voidashi\" vault is obsolete and should go, we need an \"Accessibility Audit Log\" base for tracking issues, and the \"All\" view in the \"Movies\" base should be organized by \"genre\" for our content review.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Toggle Right-to-Left (RTL)",
+  "task_additional_features": ["Change Default Editing Mode", "Delete Vault", "Create Base File", "Set Base View Group By"],
+  "ui_element_types_navigated": ["sidebar", "toggle", "dropdown", "modal", "context menu", "button", "popover"],
+  "task_category": "hard"
+}

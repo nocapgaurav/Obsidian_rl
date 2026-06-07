@@ -1,0 +1,234 @@
+{
+  "state": {
+    "alembic_version": [
+      "version_num"
+    ],
+    "appearance_settings": [
+      "id",
+      "base_color_scheme",
+      "accent_color",
+      "theme",
+      "inline_title",
+      "show_tab_title_bar",
+      "show_ribbon",
+      "font_size",
+      "quick_font_size_adjustment",
+      "zoom_level",
+      "native_menus",
+      "window_frame_style",
+      "hardware_acceleration",
+      "created_at",
+      "updated_at"
+    ],
+    "backlinks_settings": [
+      "id",
+      "show_at_bottom_of_notes",
+      "created_at",
+      "updated_at"
+    ],
+    "bookmark_groups": [
+      "id",
+      "name",
+      "order_index",
+      "created_at",
+      "updated_at",
+      "vault_id"
+    ],
+    "bookmarks": [
+      "id",
+      "vault_item_id",
+      "order_index",
+      "created_at",
+      "group_id",
+      "title",
+      "vault_id",
+      "kind",
+      "query"
+    ],
+    "canvas_settings": [
+      "id",
+      "snap_to_grid",
+      "snap_to_objects",
+      "read_only",
+      "created_at",
+      "updated_at"
+    ],
+    "command_palette_settings": [
+      "id",
+      "pinned_command_ids",
+      "created_at",
+      "updated_at"
+    ],
+    "daily_notes_settings": [
+      "id",
+      "date_format",
+      "new_file_location",
+      "template_file_location",
+      "created_at",
+      "updated_at"
+    ],
+    "dbchangelog": [
+      "id",
+      "change_id",
+      "author",
+      "filename",
+      "date_executed",
+      "order_executed",
+      "description",
+      "tag",
+      "checksum",
+      "deployment_id",
+      "rollback_sql",
+      "details",
+      "contexts",
+      "labels",
+      "liquibase_version",
+      "created_at",
+      "updated_at"
+    ],
+    "editor_settings": [
+      "id",
+      "always_focus_new_tabs",
+      "default_view_new_tabs",
+      "default_editing_mode",
+      "show_editing_mode_status_bar",
+      "readable_line_length",
+      "strict_line_breaks",
+      "properties_in_document",
+      "fold_heading",
+      "fold_indent",
+      "line_numbers",
+      "indentation_guides",
+      "rtl",
+      "spellcheck",
+      "spellcheck_languages_json",
+      "auto_pair_brackets",
+      "auto_pair_markdown_syntax",
+      "smart_lists",
+      "indent_using_tabs",
+      "indent_visual_width",
+      "convert_pasted_html",
+      "vim_key_bindings",
+      "created_at",
+      "updated_at"
+    ],
+    "files_links_settings": [
+      "id",
+      "default_file_to_open",
+      "default_location_new_notes",
+      "default_location_new_attachments",
+      "new_link_format",
+      "auto_update_internal_links",
+      "use_wikilinks",
+      "show_all_file_types",
+      "confirm_before_delete",
+      "delete_attachments_behavior",
+      "deleted_files_action",
+      "override_config_folder",
+      "allow_uri_callbacks",
+      "created_at",
+      "updated_at",
+      "new_notes_folder",
+      "new_attachments_folder"
+    ],
+    "hotkey_overrides": [
+      "command_id",
+      "bindings_json",
+      "created_at",
+      "updated_at"
+    ],
+    "page_preview_settings": [
+      "id",
+      "search_backlinks_outgoing",
+      "reading_view",
+      "editing_view",
+      "tab_header",
+      "files",
+      "properties_view",
+      "bookmarks",
+      "outline",
+      "bases",
+      "graph_view",
+      "created_at",
+      "updated_at"
+    ],
+    "quick_switcher_settings": [
+      "id",
+      "show_existing_only",
+      "show_attachments",
+      "created_at",
+      "updated_at"
+    ],
+    "search_history": [
+      "id",
+      "query",
+      "created_at"
+    ],
+    "search_preferences": [
+      "id",
+      "sort_order",
+      "collapse_results",
+      "show_more_context",
+      "explain_search_terms",
+      "created_at",
+      "updated_at"
+    ],
+    "templates_settings": [
+      "id",
+      "folder",
+      "date_format",
+      "time_format",
+      "created_at",
+      "updated_at"
+    ],
+    "user_settings": [
+      "id",
+      "name",
+      "email",
+      "auto_updates_enabled",
+      "language",
+      "has_catalyst_license",
+      "has_commercial_license",
+      "created_at",
+      "updated_at",
+      "skip_delete_confirm"
+    ],
+    "vault_items": [
+      "id",
+      "path",
+      "name",
+      "parent_path",
+      "kind",
+      "content",
+      "created_at",
+      "updated_at",
+      "vault_id"
+    ],
+    "vault_property_types": [
+      "name",
+      "vault_id",
+      "type",
+      "updated_at"
+    ],
+    "vaults": [
+      "id",
+      "name",
+      "path",
+      "is_active",
+      "created_at",
+      "updated_at"
+    ],
+    "web_viewer_settings": [
+      "id",
+      "open_external_links",
+      "homepage",
+      "saved_page_folder",
+      "search_engine",
+      "enable_ad_blocker",
+      "ad_blocking_rules",
+      "ad_block_update_frequency",
+      "created_at",
+      "updated_at"
+    ]
+  }
+}

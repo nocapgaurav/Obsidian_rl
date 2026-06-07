@@ -1,0 +1,9 @@
+{
+  "instructions": "Tomorrow's Q3 planning session is on the conference room projector and the vault is a mess — dark theme, distracting indentation guides and file preview tooltips, new tabs defaulting to edit mode. Get it presentable, create a canvas called \"Q3 Roadmap\" for the visual planning board with snap-to-objects so cards line up neatly, and add a \"phase\" property to the \"Minimal Theme\" project note for timeline tracking.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Canvas File",
+  "task_additional_features": ["Add Property to Note", "Toggle Snap to Objects", "Toggle Indentation Guides", "Change Base Color Scheme", "Change Default View for New Tabs", "Toggle Files Preview"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "toggle", "dropdown", "form", "button", "tab"],
+  "task_category": "hard"
+}

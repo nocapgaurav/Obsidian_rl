@@ -1,0 +1,40 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target property was renamed to the company-standard name",
+      "eval_function_name": "eval_property_renamed"
+    },
+    {
+      "name": "Target base view group-by was set to the specified property",
+      "eval_function_name": "eval_base_view_group_by"
+    },
+    {
+      "name": "Target vault item was moved to the correct folder",
+      "eval_function_name": "eval_item_moved_to_folder"
+    },
+    {
+      "name": "Wikilinks setting was toggled to the expected state",
+      "eval_function_name": "eval_wikilinks_disabled"
+    },
+    {
+      "name": "Search/backlinks/outgoing preview was toggled to the expected state",
+      "eval_function_name": "eval_search_preview_disabled"
+    },
+    {
+      "name": "Editing mode status bar indicator was toggled to the expected state",
+      "eval_function_name": "eval_editing_mode_status_bar_hidden"
+    },
+    {
+      "name": "Default editing mode was changed to the expected value",
+      "eval_function_name": "eval_default_editing_mode"
+    },
+    {
+      "name": "Target bookmark group was created with the specified name",
+      "eval_function_name": "eval_bookmark_group_created"
+    },
+    {
+      "name": "Active vault was switched to the target vault",
+      "eval_function_name": "eval_vault_switched"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was created with the requested name", "eval_function_name": "eval_vault_created"},
+    {"name": "Right-to-left text direction was enabled in editor settings", "eval_function_name": "eval_rtl_enabled"},
+    {"name": "Default attachment location was changed to colocate with notes", "eval_function_name": "eval_attachment_location_updated"},
+    {"name": "Zoom level was set to the requested value", "eval_function_name": "eval_zoom_level_updated"},
+    {"name": "Target base file was created in the vault", "eval_function_name": "eval_base_file_created"},
+    {"name": "Snap-to-grid was enabled in canvas settings", "eval_function_name": "eval_snap_to_grid_enabled"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instructions": "We're passing the vault to the design team next week — please get it handoff-ready. The \"Minimal Theme\" project note needs the sign-off: \"Maintenance handed off to community contributors. See repository for open issues.\" The team's metadata standard calls for \"alternate-names\" instead of whatever we're using for note nicknames, they need \"All episodes\" on the \"Podcast episodes\" base down to 5 entries, font at 20 for accessibility, attachments routed to \"client-deliverables\", and bracket auto-pairing off — their notation is non-standard.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Edit Note Content",
+  "task_additional_features": ["Rename Property", "Set Base View Result Limit", "Change Font Size", "Set Attachments Folder Path", "Toggle Auto-Pair Brackets"],
+  "ui_element_types_navigated": ["sidebar", "form", "modal", "toggle", "button", "textarea"],
+  "task_category": "hard"
+}

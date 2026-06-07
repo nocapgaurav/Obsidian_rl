@@ -1,0 +1,9 @@
+{
+  "instructions": "We're setting up the vault for template authoring — templates live in \"Templates\" and daily notes belong in \"Daily\", so get those paths configured. The inline titles are mangling our template headers, auto-pair markdown keeps doubling our template syntax characters, and the bookmarks preview is making the sidebar laggy — fix those, and give the team a keyboard shortcut for the outline view to speed up template navigation.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Set Template Folder Location",
+  "task_additional_features": ["Set Daily Notes New File Location", "Toggle Inline Title", "Toggle Auto-Pair Markdown Syntax", "Toggle Bookmarks Preview", "Add Custom Hotkey Binding"],
+  "ui_element_types_navigated": ["sidebar", "toggle", "form", "button", "dialog", "tab"],
+  "task_category": "hard"
+}

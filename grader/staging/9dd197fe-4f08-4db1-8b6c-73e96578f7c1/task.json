@@ -1,0 +1,9 @@
+{
+  "instructions": "Team Voidashi has been dissolved — their vault is just clutter now, get rid of it. While we're at it, let's tidy up our main vault: \"Product usage analysis\" belongs under \"References\", our \"tags\" property goes by \"labels\" now, and the \"Movies\" base \"All\" view should be grouped by \"genre\". For the new team setup — accent color should be \"#e93147\", \"Readme\" needs to be bookmarked, and both tab header previews and always focus new tabs should be off to keep things streamlined.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Move Vault Item to Different Folder",
+  "task_additional_features": ["Delete Vault", "Create File Bookmark", "Rename Property", "Set Base View Group By", "Change Accent Color", "Toggle Tab Header Preview", "Toggle Always Focus New Tabs"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "dialog", "dropdown", "toggle", "color picker", "button"],
+  "task_category": "hard"
+}

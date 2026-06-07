@@ -1,0 +1,16 @@
+{
+  "instructions": "We're moving into review season and the vault needs to reflect that. A \"Review Sprint Tracker\" should live in Notes for tracking our reading, daily notes should pull from \"Templates/Journal Template\" with \"HH:mm:ss\" timestamps, and everything should be geared for reading: new tabs in reading view, search results collapsed, and indent width at 2. Oh, and the book by \"Kevin Kelly\" is done — it's a solid \"9\".",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Markdown Note",
+  "task_additional_features": [
+    "Update Property Value on Note",
+    "Set Daily Notes Template File Location",
+    "Change Templates Time Format",
+    "Change Default View for New Tabs",
+    "Toggle Search Collapse Results",
+    "Change Indent Visual Width"
+  ],
+  "ui_element_types_navigated": ["sidebar", "context menu", "form", "dropdown", "toggle", "button", "tab", "dialog"],
+  "task_category": "hard"
+}

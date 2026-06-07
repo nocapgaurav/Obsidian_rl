@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target folder was created in the vault", "eval_function_name": "eval_folder_created"},
+    {"name": "Target property was renamed to the specified new name", "eval_function_name": "eval_property_renamed"},
+    {"name": "Target column was added to the specified base view", "eval_function_name": "eval_base_view_column_added"},
+    {"name": "Fold heading setting was enabled in editor settings", "eval_function_name": "eval_fold_heading_enabled"},
+    {"name": "Fold indent setting was enabled in editor settings", "eval_function_name": "eval_fold_indent_enabled"},
+    {"name": "Editing view preview was enabled in page preview settings", "eval_function_name": "eval_editing_view_preview_enabled"},
+    {"name": "Template time format was updated to the specified value", "eval_function_name": "eval_templates_time_format_set"}
+  ]
+}

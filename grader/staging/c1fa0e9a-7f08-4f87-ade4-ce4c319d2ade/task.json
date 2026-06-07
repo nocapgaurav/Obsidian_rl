@@ -1,0 +1,9 @@
+{
+  "instructions": "The Greenfield engagement is wrapping up and this vault needs to go to the client. The 'Readme' should close with 'Engagement concluded - all deliverables transferred to client', the 'tags' property needs to be 'archive-tags' to match their taxonomy, and new attachments belong in 'Client-Deliverables/Greenfield'. For the walkthrough, the 'Books' view should only show 10 results, font needs to be 20 for the projector, and bracket auto-pairing should be off since they use non-standard notation.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Edit Note Content",
+  "task_additional_features": ["Rename Property", "Set Attachments Folder Path", "Set Base View Result Limit", "Change Font Size", "Toggle Auto-Pair Brackets"],
+  "ui_element_types_navigated": ["sidebar", "textarea", "form", "dialog", "toggle", "dropdown", "button", "context menu"],
+  "task_category": "hard"
+}

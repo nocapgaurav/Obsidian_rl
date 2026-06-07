@@ -1,0 +1,9 @@
+{
+  "instructions": "Hey, can you spin up a new vault called \"Reference Library\" for our shared documentation? Rename the \"Readme\" note to \"Reference Index\" as the index page and bookmark a search for \"documentation\" so the team has quick access. Configure it for technical reviews — 14px font, line numbers visible, auto-pair brackets off, and make the \"cssclasses\" property tags-based so we can multi-classify documents.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": ["Rename Vault Item", "Create Search Bookmark", "Change Font Size", "Toggle Line Numbers", "Toggle Auto-Pair Brackets", "Change Property Type"],
+  "ui_element_types_navigated": ["modal", "context menu", "sidebar", "toggle", "form", "dropdown", "button", "slider"],
+  "task_category": "hard"
+}

@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Editor strict line breaks setting is enabled", "eval_function_name": "eval_strict_line_breaks_enabled"},
+    {"name": "Editor right-to-left text direction is enabled", "eval_function_name": "eval_rtl_enabled"},
+    {"name": "Daily notes new file location set to target folder", "eval_function_name": "eval_daily_notes_location"},
+    {"name": "Attachments folder path set to target folder", "eval_function_name": "eval_attachments_folder"},
+    {"name": "Target property deleted from vault property types", "eval_function_name": "eval_property_deleted"},
+    {"name": "Search bookmark created with target query", "eval_function_name": "eval_search_bookmark_created"},
+    {"name": "New markdown note created with target name", "eval_function_name": "eval_note_created"}
+  ]
+}

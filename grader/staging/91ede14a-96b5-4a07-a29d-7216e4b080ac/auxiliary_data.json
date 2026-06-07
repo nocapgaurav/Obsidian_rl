@@ -1,0 +1,32 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target note moved to the correct folder",
+      "eval_function_name": "eval_vault_item_moved"
+    },
+    {
+      "name": "Target file bookmark created for the overview note",
+      "eval_function_name": "eval_file_bookmark_created"
+    },
+    {
+      "name": "Target property added to the reference note with correct value",
+      "eval_function_name": "eval_property_added"
+    },
+    {
+      "name": "Target search query added to search history",
+      "eval_function_name": "eval_search_history_added"
+    },
+    {
+      "name": "Target vault activated as the active vault",
+      "eval_function_name": "eval_vault_activated"
+    },
+    {
+      "name": "Ribbon visibility toggled to expected state",
+      "eval_function_name": "eval_show_ribbon_off"
+    },
+    {
+      "name": "Canvas snap-to-grid toggled to expected state",
+      "eval_function_name": "eval_snap_to_grid_off"
+    }
+  ]
+}

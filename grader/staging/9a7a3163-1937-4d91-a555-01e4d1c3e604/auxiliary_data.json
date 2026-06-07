@@ -1,0 +1,32 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target inactive vault was renamed to the new brand name",
+      "eval_function_name": "eval_vault_renamed"
+    },
+    {
+      "name": "Target note was renamed to the updated project title",
+      "eval_function_name": "eval_vault_item_renamed"
+    },
+    {
+      "name": "Target note has the requested tracking property in its frontmatter",
+      "eval_function_name": "eval_property_added"
+    },
+    {
+      "name": "A search bookmark was created with the old brand name as the query",
+      "eval_function_name": "eval_search_bookmark_created"
+    },
+    {
+      "name": "Unlinked mention in the target note was promoted to a wikilink",
+      "eval_function_name": "eval_mention_promoted"
+    },
+    {
+      "name": "Quick font size adjustment setting was enabled",
+      "eval_function_name": "eval_quick_font_size_adjustment"
+    },
+    {
+      "name": "Default file to open on startup was changed to the requested option",
+      "eval_function_name": "eval_default_file_to_open"
+    }
+  ]
+}

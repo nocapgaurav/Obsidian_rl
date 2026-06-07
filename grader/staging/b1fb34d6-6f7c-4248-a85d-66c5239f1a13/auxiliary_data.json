@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target inactive vault was renamed to the specified name", "eval_function_name": "eval_vault_renamed"},
+    {"name": "Target note content was updated with the specified goals", "eval_function_name": "eval_note_content_updated"},
+    {"name": "Daily notes new file location was set to the specified folder", "eval_function_name": "eval_daily_notes_location"},
+    {"name": "Target search query was added to search history", "eval_function_name": "eval_search_history_added"},
+    {"name": "Properties in document display was changed to the expected value", "eval_function_name": "eval_properties_in_document"},
+    {"name": "Quick switcher show existing only was enabled", "eval_function_name": "eval_show_existing_only"},
+    {"name": "Zoom level was changed to the specified value", "eval_function_name": "eval_zoom_level"}
+  ]
+}

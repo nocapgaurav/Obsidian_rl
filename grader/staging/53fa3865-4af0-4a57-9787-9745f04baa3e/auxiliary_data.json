@@ -1,0 +1,9 @@
+{
+  "evaluation_criterias": [
+    {"name": "Zoom level set to the requested value", "eval_function_name": "eval_zoom_level_changed"},
+    {"name": "Target property renamed to the shorter name", "eval_function_name": "eval_property_renamed"},
+    {"name": "Target vault item deleted from the vault", "eval_function_name": "eval_vault_item_deleted"},
+    {"name": "Line numbers enabled in the editor", "eval_function_name": "eval_line_numbers_enabled"},
+    {"name": "Quick switcher restricted to existing files only", "eval_function_name": "eval_show_existing_only_enabled"}
+  ]
+}

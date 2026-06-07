@@ -1,0 +1,9 @@
+{
+  "instructions": "We're presenting the vault to external stakeholders tomorrow and I need it looking polished — a distraction-free reading experience with no property metadata showing, no side ribbon, compact search, and free-form canvas boards. Also, we need a \"Design Review\" folder for the presentation materials, that \"cssclasses\" property should really say \"CSS Classes\", and our template timestamps need to use \"hh:mm A\".",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Folder",
+  "task_additional_features": ["Rename Property", "Change Properties in Document Display", "Change Default View for New Tabs", "Toggle Show Ribbon", "Change Templates Time Format", "Toggle Search Collapse Results", "Toggle Snap to Objects"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "dropdown", "toggle", "form", "modal", "settings page", "text input"],
+  "task_category": "hard"
+}

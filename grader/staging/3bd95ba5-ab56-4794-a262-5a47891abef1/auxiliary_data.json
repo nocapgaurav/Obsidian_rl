@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target clipping was deleted from the vault", "eval_function_name": "eval_vault_item_deleted"},
+    {"name": "Target property was removed from the specified note's frontmatter", "eval_function_name": "eval_property_removed"},
+    {"name": "Target search query was added to search history", "eval_function_name": "eval_search_history_added"},
+    {"name": "Target base view result limit was set to the expected value", "eval_function_name": "eval_base_limit_set"},
+    {"name": "Editor indent visual width was set to the expected value", "eval_function_name": "eval_indent_visual_width"},
+    {"name": "Editor auto-pair brackets was set to the expected state", "eval_function_name": "eval_auto_pair_brackets"}
+  ]
+}

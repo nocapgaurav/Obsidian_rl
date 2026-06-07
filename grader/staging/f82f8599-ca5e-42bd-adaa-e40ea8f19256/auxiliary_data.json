@@ -1,0 +1,12 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target markdown note was created", "eval_function_name": "eval_note_created"},
+    {"name": "Target note is placed in the correct folder", "eval_function_name": "eval_note_parent_path"},
+    {"name": "Right-to-left text support is enabled", "eval_function_name": "eval_rtl_enabled"},
+    {"name": "Heading folding is disabled", "eval_function_name": "eval_fold_heading_disabled"},
+    {"name": "Templates date format is set to the requested value", "eval_function_name": "eval_templates_date_format"},
+    {"name": "Ribbon display is disabled", "eval_function_name": "eval_show_ribbon_disabled"},
+    {"name": "Backlinks at bottom of notes is disabled", "eval_function_name": "eval_backlinks_at_bottom_disabled"},
+    {"name": "Search term explanations are enabled", "eval_function_name": "eval_search_explain_terms_enabled"}
+  ]
+}

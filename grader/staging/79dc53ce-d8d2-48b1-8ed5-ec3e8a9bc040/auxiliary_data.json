@@ -1,0 +1,12 @@
+{
+  "evaluation_criterias": [
+    {"name": "Cross-references enabled at the bottom of notes", "eval_function_name": "eval_backlinks_at_bottom"},
+    {"name": "Inline title heading enabled for notes", "eval_function_name": "eval_inline_title"},
+    {"name": "Strict line breaks enabled in editor", "eval_function_name": "eval_strict_line_breaks"},
+    {"name": "Daily notes file location set to target folder", "eval_function_name": "eval_daily_notes_location"},
+    {"name": "Attachments folder path set to target folder", "eval_function_name": "eval_attachments_folder"},
+    {"name": "Target property deleted from vault", "eval_function_name": "eval_property_deleted"},
+    {"name": "Search bookmark created with target query", "eval_function_name": "eval_search_bookmark_created"},
+    {"name": "Markdown note created with target name", "eval_function_name": "eval_markdown_note_created"}
+  ]
+}

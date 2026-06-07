@@ -1,0 +1,30 @@
+{
+  "instructions": "I'm setting up my second brain — that spare vault should be \"Cortex\", daily notes in \"Journal\", templates in \"Templates\", and I want it opening straight to the daily note on startup. I need a focused source-mode writing environment with 2-space indents at 120% zoom, no backlink panels at the bottom of notes, and no tab hover previews. I'll also need a \"Capture Inbox\" base file and an \"Evergreen Notes\" bookmark group for my core workflow.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": [
+    "Set Daily Notes New File Location",
+    "Set Template Folder Location",
+    "Change Default File to Open on Startup",
+    "Change Default Editing Mode",
+    "Change Indent Visual Width",
+    "Change Zoom Level",
+    "Toggle Show Backlinks at Bottom of Notes",
+    "Toggle Tab Header Preview",
+    "Create Base File",
+    "Create Bookmark Group"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "modal",
+    "context menu",
+    "dropdown",
+    "toggle",
+    "slider",
+    "form",
+    "button",
+    "tab"
+  ],
+  "task_category": "hard"
+}

@@ -1,0 +1,9 @@
+{
+  "instructions": "Summer writing workshop kicks off June 16, 2026 and my Obsidian needs a full setup — a vault called \"Summer Workshop 2026\" with a \"Session Notes\" folder, daily notes routing into \"Session Notes\", and attachments organized in \"Resources\". The editor should be presentation-ready — line numbers on, no indentation guides, no backlinks cluttering the bottom, and light mode. Make sure the \"Readme\" note is bookmarked for quick vault overview access.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": ["Create Folder", "Set Daily Notes New File Location", "Set Attachments Folder Path", "Toggle Line Numbers", "Toggle Indentation Guides", "Toggle Show Backlinks at Bottom of Notes", "Change Base Color Scheme", "Create File Bookmark"],
+  "ui_element_types_navigated": ["dialog", "modal", "toggle", "dropdown", "form", "button", "sidebar", "context menu"],
+  "task_category": "hard"
+}

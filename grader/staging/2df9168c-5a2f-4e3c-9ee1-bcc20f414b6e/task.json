@@ -1,0 +1,25 @@
+{
+  "instructions": "The operations team has been asking for a dedicated knowledge base in Obsidian — they want it called \"Operations Handbook\" with a \"Standard Operating Procedures\" folder to start. The \"cssclasses\" property is confusing everyone, it should be \"display-style\" going forward, and migrated assets should go into a \"Media\" attachments folder. Clean up the workspace too — the tab title bar, tab header previews, outline previews, and the editing mode indicator in the status bar are all distracting and need to go.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": [
+    "Create Folder",
+    "Rename Property",
+    "Set Attachments Folder Path",
+    "Toggle Tab Title Bar",
+    "Toggle Tab Header Preview",
+    "Toggle Outline Preview",
+    "Toggle Show Editing Mode in Status Bar"
+  ],
+  "ui_element_types_navigated": [
+    "modal",
+    "button",
+    "toggle",
+    "sidebar",
+    "context menu",
+    "dialog",
+    "form"
+  ],
+  "task_category": "hard"
+}

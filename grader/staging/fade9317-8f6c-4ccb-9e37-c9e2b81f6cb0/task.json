@@ -1,0 +1,9 @@
+{
+  "instructions": "Our team's documentation sprint starts Monday and the vault isn't ready. We still don't have a \"Technical Documentation Style Guide\" note in place, the editing setup isn't optimized for raw markdown work — we need source mode as default, frontmatter displayed in source format, and font at 18 for those long review sessions. Attachments keep landing in the vault root instead of in the same folder as their docs, the \"cssclasses\" property is wrongly typed as a list when it should be plain text, and canvas object snapping is interfering with precise placement on the architecture diagrams.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Change Default Editing Mode",
+  "task_additional_features": ["Create Markdown Note", "Change Properties in Document Display", "Change Font Size", "Change Default Location for New Attachments", "Change Property Type", "Toggle Snap to Objects"],
+  "ui_element_types_navigated": ["dialog", "dropdown", "slider", "toggle", "context menu", "sidebar", "form"],
+  "task_category": "hard"
+}

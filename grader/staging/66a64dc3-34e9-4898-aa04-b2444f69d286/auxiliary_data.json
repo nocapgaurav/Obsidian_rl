@@ -1,0 +1,32 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target style guide markdown note was created in the vault",
+      "eval_function_name": "eval_markdown_note_created"
+    },
+    {
+      "name": "Default editing mode was changed to the expected value",
+      "eval_function_name": "eval_default_editing_mode"
+    },
+    {
+      "name": "Font size was changed to the expected value",
+      "eval_function_name": "eval_font_size"
+    },
+    {
+      "name": "Properties in document display was set to the expected mode",
+      "eval_function_name": "eval_properties_in_document"
+    },
+    {
+      "name": "Default location for new attachments was set to the expected value",
+      "eval_function_name": "eval_default_location_new_attachments"
+    },
+    {
+      "name": "Snap to objects toggle was set to the expected state",
+      "eval_function_name": "eval_snap_to_objects"
+    },
+    {
+      "name": "Target property type was changed to the expected type",
+      "eval_function_name": "eval_property_type_changed"
+    }
+  ]
+}

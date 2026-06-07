@@ -1,0 +1,28 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target vault was removed from the vault list",
+      "eval_function_name": "eval_vault_deleted"
+    },
+    {
+      "name": "A new base file was created with the expected name",
+      "eval_function_name": "eval_base_created"
+    },
+    {
+      "name": "RTL text direction was enabled in editor settings",
+      "eval_function_name": "eval_rtl_enabled"
+    },
+    {
+      "name": "Default editing mode was changed to the expected value",
+      "eval_function_name": "eval_editing_mode_set"
+    },
+    {
+      "name": "Snap to grid was enabled in canvas settings",
+      "eval_function_name": "eval_snap_to_grid_enabled"
+    },
+    {
+      "name": "Inline title was disabled in appearance settings",
+      "eval_function_name": "eval_inline_title_disabled"
+    }
+  ]
+}

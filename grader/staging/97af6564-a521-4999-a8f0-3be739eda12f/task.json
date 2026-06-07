@@ -1,0 +1,9 @@
+{
+  "instructions": "We're presenting the Q2 review live from Obsidian on June 4, 2026 and it's not set up yet. Get rid of the inactive vault left over from last quarter, brand the workspace with our Q2 accent color \"#e93147\", and dial everything in for presenting — reading view as the default for new tabs, the \"Projects\" base limited to 10 entries, expanded search context, and the quick switcher locked to existing files.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault",
+  "task_additional_features": ["Change Accent Color", "Change Default View for New Tabs", "Set Base View Result Limit", "Toggle Search Show More Context", "Toggle Show Existing Only"],
+  "ui_element_types_navigated": ["modal", "context menu", "sidebar", "color picker", "dropdown", "toggle", "form", "button", "tab"],
+  "task_category": "hard"
+}

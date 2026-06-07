@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target base file was created with the expected name", "eval_function_name": "eval_base_created"},
+    {"name": "Target base view group by was set to the expected property", "eval_function_name": "eval_base_group_by_set"},
+    {"name": "Quick font size adjustment was toggled to the expected state", "eval_function_name": "eval_quick_font_size_adjustment"},
+    {"name": "Search collapse results was toggled to the expected state", "eval_function_name": "eval_search_collapse_results"},
+    {"name": "Wikilinks setting was changed to the expected value", "eval_function_name": "eval_use_wikilinks_disabled"},
+    {"name": "Canvas snap to grid was changed to the expected value", "eval_function_name": "eval_snap_to_grid_disabled"},
+    {"name": "Always focus new tabs was changed to the expected value", "eval_function_name": "eval_always_focus_new_tabs_disabled"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instructions": "Hey, I'm overhauling the vault for fall term — we need a \"Course Modules\" folder for the new curriculum, the \"tags\" property should really say \"topics\" since students find it confusing, and the \"Albums\" base view is missing the \"created\" column. The template time format needs to be \"hh:mm A\" for our US class schedule, and inline titles in the editor are just cluttering things up — please get rid of them.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Property",
+  "task_additional_features": ["Create Folder", "Update Base View Columns", "Change Templates Time Format", "Toggle Inline Title"],
+  "ui_element_types_navigated": ["context menu", "modal", "sidebar", "toggle", "form", "button", "tab"],
+  "task_category": "hard"
+}

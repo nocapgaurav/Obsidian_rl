@@ -1,0 +1,9 @@
+{
+  "instructions": "We're repurposing \"Voidashi\" as our dedicated market analysis hub — it needs to be the active workspace going forward. The \"aliases\" property is now \"alt_titles\" in our updated taxonomy, we need a \"Market Analysis\" folder, and the accent should be \"#2E7D32\" to set it apart visually. Search results should be collapsed for efficient scanning, and any new attachments need to land alongside the note they belong to.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Switch Active Vault",
+  "task_additional_features": ["Rename Property", "Change Accent Color", "Create Folder", "Toggle Search Collapse Results", "Change Default Location for New Attachments"],
+  "ui_element_types_navigated": ["modal", "sidebar", "context menu", "toggle", "dropdown", "color picker", "form"],
+  "task_category": "hard"
+}

@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target style guide note was created as a markdown file", "eval_function_name": "eval_markdown_note_created"},
+    {"name": "Default editing mode was set to the requested mode", "eval_function_name": "eval_default_editing_mode"},
+    {"name": "Properties in document display was changed to the requested mode", "eval_function_name": "eval_properties_display_mode"},
+    {"name": "Font size was updated to the requested value", "eval_function_name": "eval_font_size_updated"},
+    {"name": "Target property type was changed to the requested type", "eval_function_name": "eval_property_type_changed"},
+    {"name": "File explorer preview toggle was set to the requested state", "eval_function_name": "eval_files_preview_disabled"},
+    {"name": "Default location for new attachments was changed to the requested option", "eval_function_name": "eval_attachment_location"}
+  ]
+}

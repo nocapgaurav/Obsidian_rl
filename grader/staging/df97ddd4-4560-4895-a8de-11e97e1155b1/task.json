@@ -1,0 +1,22 @@
+{
+  "instructions": "Time for a vault deep clean! \"Voidashi\" was just a throwaway experiment that shouldn't be in the vault list anymore, and that \"Untitled\" junk note at the root needs a proper name — call it \"Quick Notes\". The quick switcher keeps suggesting files that don't exist which is driving me crazy, I'd rather start each session with a blank slate instead of wherever I left off, and the \"Journal\" base has no sort at all — creation date would make stale entries way easier to spot.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault",
+  "task_additional_features": [
+    "Rename Vault Item",
+    "Toggle Show Existing Only",
+    "Change Default File to Open on Startup",
+    "Update Base View Sort Order"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "modal",
+    "toggle",
+    "dropdown",
+    "button",
+    "form"
+  ],
+  "task_category": "hard"
+}

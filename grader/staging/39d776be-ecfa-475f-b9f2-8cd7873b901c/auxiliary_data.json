@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault item was deleted", "eval_function_name": "eval_vault_item_deleted"},
+    {"name": "Target property was removed from the specified note", "eval_function_name": "eval_property_removed"},
+    {"name": "Target search query was added to search history", "eval_function_name": "eval_search_history_added"},
+    {"name": "Editor indent visual width was set to the expected value", "eval_function_name": "eval_indent_visual_width"},
+    {"name": "Auto-pair brackets was toggled to the expected state", "eval_function_name": "eval_auto_pair_brackets"},
+    {"name": "New notes folder path was set to the expected location", "eval_function_name": "eval_new_notes_folder"}
+  ]
+}

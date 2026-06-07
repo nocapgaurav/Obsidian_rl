@@ -1,0 +1,9 @@
+{
+  "instructions": "We've officially pivoted to NovaPulse and the knowledge base needs to catch up — can you spin up a vault called \"NovaPulse Docs\" for the new product area, rename the \"Product usage analysis\" note to \"NovaPulse Metrics Overview\", and convert the \"aliases\" property to tags for our new classification system? The dev writers also need source mode as the default editor with auto-pair brackets off for the API spec work, templates should use \"hh:mm A\" for the US sprints, and new notes should land in the same folder as the current file.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": ["Rename Vault Item", "Change Property Type", "Change Default Editing Mode", "Toggle Auto-Pair Brackets", "Change Templates Time Format", "Change Default Location for New Notes"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "form", "dropdown", "toggle", "text input", "button", "settings panel"],
+  "task_category": "hard"
+}

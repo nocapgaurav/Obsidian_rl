@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target markdown note was created in the vault", "eval_function_name": "eval_markdown_note_created"},
+    {"name": "Target file was bookmarked for quick access", "eval_function_name": "eval_file_bookmark_created"},
+    {"name": "New notes folder path was set to the intended directory", "eval_function_name": "eval_new_notes_folder"},
+    {"name": "Templates date format was updated to the specified pattern", "eval_function_name": "eval_templates_date_format"},
+    {"name": "Target property type was changed to the expected type", "eval_function_name": "eval_property_type_changed"},
+    {"name": "Ribbon visibility was toggled to the expected state", "eval_function_name": "eval_show_ribbon"},
+    {"name": "Search context display was toggled to the expected state", "eval_function_name": "eval_search_show_more_context"}
+  ]
+}

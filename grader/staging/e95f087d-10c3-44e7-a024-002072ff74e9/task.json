@@ -1,0 +1,26 @@
+{
+  "instructions": "I'm setting up this vault as our photography portfolio hub — create a canvas called \"Street Photography Series\" with canvas snapping enabled, and clean up the \"Blade Runner\" note by removing the leftover \"imdbId\" property from the old movie database import while also adding \"cast\" to the \"All\" view in the \"Movies\" base. For the editing workspace, I need line numbers on, editing mode showing in the status bar, reading view preview enabled, the tab title bar visible, and the vault set to open to the daily note on startup.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Canvas File",
+  "task_additional_features": [
+    "Toggle Snap to Objects",
+    "Remove Property from Note",
+    "Update Base View Columns",
+    "Toggle Line Numbers",
+    "Toggle Show Editing Mode in Status Bar",
+    "Toggle Reading View Preview",
+    "Toggle Tab Title Bar",
+    "Change Default File to Open on Startup"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "toggle",
+    "dropdown",
+    "dialog",
+    "button",
+    "tab"
+  ],
+  "task_category": "hard"
+}

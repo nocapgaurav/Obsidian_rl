@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm kicking off my fall semester and need a fresh vault called \"Fall 2026 Courses\" — set it up with a \"Lecture Notes\" folder, daily notes going there, and attachments in \"Assets\". Light mode, line numbers on, no indentation guides, and bookmark the \"Welcome\" note for quick reference.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": ["Create Folder", "Set Daily Notes New File Location", "Set Attachments Folder Path", "Change Base Color Scheme", "Toggle Line Numbers", "Toggle Indentation Guides", "Create File Bookmark"],
+  "ui_element_types_navigated": ["modal", "form", "dropdown", "toggle", "button", "sidebar", "context menu", "dialog"],
+  "task_category": "hard"
+}

@@ -1,0 +1,23 @@
+{
+  "instructions": "I'm streamlining my vault for quick capture and need a few things fixed — pasted content keeps losing its line breaks, search results don't explain how queries match, and update notifications keep interrupting my flow. I also need a fresh note called \"Quick Capture Log\" for incoming ideas, the \"cssclasses\" property works better as plain text than a list, and the \"Journal\" base view should show the most recently created entries at the top.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Markdown Note",
+  "task_additional_features": [
+    "Toggle Strict Line Breaks",
+    "Toggle Automatic Updates",
+    "Change Property Type",
+    "Update Base View Sort Order",
+    "Toggle Search Explain Terms"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "toggle",
+    "dropdown",
+    "button",
+    "form",
+    "dialog"
+  ],
+  "task_category": "hard"
+}

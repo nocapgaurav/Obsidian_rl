@@ -1,0 +1,9 @@
+{
+  "instructions": "Jordan's joining the infra rotation and their Obsidian workspace is completely stock — can you get it set up? They'll need a vault called \"DevOps Runbooks\" for the runbook docs, we all use \"18\" px font, the \"cssclasses\" property from the old theme template needs to go, the \"Readme\" note shouldn't be sitting at the root — it belongs in \"Notes\", and the rotation crew will need a \"Sprint Resources\" bookmark group with \"sprint planning\" in the search history so they can hit the ground running.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": ["Change Font Size", "Delete Property", "Move Vault Item to Different Folder", "Create Bookmark Group", "Add Search History Entry"],
+  "ui_element_types_navigated": ["modal", "slider", "sidebar", "button", "context menu", "dialog", "form", "dropdown"],
+  "task_category": "hard"
+}

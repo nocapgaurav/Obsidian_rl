@@ -1,0 +1,9 @@
+{
+  "instructions": "We're launching a \"Platform Engineering\" vault as the team's new knowledge base. Get it set up end-to-end: the welcome page needs to cover our \"weekly standup process\" and \"shared templates library\", bookmark it for easy access, and wire up a keyboard shortcut for inserting templates. Configure daily notes to go in \"Daily\", templates should live in \"Playbooks\", and adopt the org standard — 2-space indents, no tab title bar.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": ["Edit Note Content", "Create File Bookmark", "Add Custom Hotkey Binding", "Set Daily Notes New File Location", "Set Template Folder Location", "Toggle Tab Title Bar", "Change Indent Visual Width"],
+  "ui_element_types_navigated": ["modal", "form", "button", "toggle", "slider", "sidebar", "context menu", "dialog", "textarea"],
+  "task_category": "hard"
+}

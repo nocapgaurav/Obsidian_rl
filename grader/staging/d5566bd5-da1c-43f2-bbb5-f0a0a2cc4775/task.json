@@ -1,0 +1,9 @@
+{
+  "instructions": "June cleanup — Q2's visual planning chapter is done. Our inactive vault should be archived as \"Voidashi Q2 2026\", and that one-off \"tags\" property can go. We're past canvas diagramming so ditch the object snapping — for Q3's reading push, I need font at \"20\" and new notes landing in \"July 2026\".",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": ["Delete Property", "Toggle Snap to Objects", "Change Font Size", "Set New Notes Folder Path"],
+  "ui_element_types_navigated": ["modal", "context menu", "dialog", "toggle", "slider", "form", "sidebar", "settings"],
+  "task_category": "hard"
+}

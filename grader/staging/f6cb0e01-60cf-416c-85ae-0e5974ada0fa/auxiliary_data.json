@@ -1,0 +1,24 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target vault was renamed to the expected name",
+      "eval_function_name": "eval_vault_renamed"
+    },
+    {
+      "name": "Search bookmark was created with the expected query",
+      "eval_function_name": "eval_search_bookmark_created"
+    },
+    {
+      "name": "Target vault item was renamed to the expected name",
+      "eval_function_name": "eval_vault_item_renamed"
+    },
+    {
+      "name": "Unlinked mention was promoted to a wikilink in the target note",
+      "eval_function_name": "eval_mention_promoted"
+    },
+    {
+      "name": "Expected property was added to the target note",
+      "eval_function_name": "eval_property_added"
+    }
+  ]
+}

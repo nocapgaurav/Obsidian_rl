@@ -1,0 +1,24 @@
+{
+  "instructions": "Property audit starts this afternoon and the vault isn't ready. I need a \"Property Audit Sandbox\" vault for safe testing, and the \"Readme\" note should serve as our schema reference — it needs to document that \"source\" is deprecated, replaced by \"url\", and that \"categories\" and \"tags\" are required fields. The \"Buy wisely\" clipping still has that deprecated \"source\" property on it so clean it off, make sure the \"Books\" base view is organized by \"genre\" to surface gaps, and I'll need raw frontmatter visible and the ribbon out of the way for the audit.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Remove Property from Note",
+  "task_additional_features": [
+    "Create New Vault",
+    "Edit Note Content",
+    "Set Base View Group By",
+    "Change Properties in Document Display",
+    "Toggle Show Ribbon"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "modal",
+    "form",
+    "textarea",
+    "context menu",
+    "dropdown",
+    "toggle",
+    "button"
+  ],
+  "task_category": "hard"
+}

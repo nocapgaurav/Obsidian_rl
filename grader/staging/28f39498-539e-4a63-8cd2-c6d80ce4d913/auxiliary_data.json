@@ -1,0 +1,9 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target scratch note removed from vault", "eval_function_name": "eval_vault_item_deleted"},
+    {"name": "Target base view sort order updated to expected property", "eval_function_name": "eval_base_sort_by_rating"},
+    {"name": "Line numbers setting enabled in editor", "eval_function_name": "eval_line_numbers_enabled"},
+    {"name": "New vault created with expected name", "eval_function_name": "eval_vault_created"},
+    {"name": "Daily notes template file location set to expected path", "eval_function_name": "eval_daily_notes_template"}
+  ]
+}

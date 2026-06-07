@@ -1,0 +1,9 @@
+{
+  "evaluation_criterias": [
+    {"name": "Right-to-left text direction was enabled", "eval_function_name": "eval_rtl_enabled"},
+    {"name": "Default editing mode was changed to the expected value", "eval_function_name": "eval_default_editing_mode"},
+    {"name": "Target vault was removed from the workspace", "eval_function_name": "eval_vault_deleted"},
+    {"name": "New base file was created with the expected name", "eval_function_name": "eval_base_created"},
+    {"name": "Target base view group-by property was set correctly", "eval_function_name": "eval_base_group_by_set"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was renamed to the expected paper title", "eval_function_name": "eval_vault_renamed"},
+    {"name": "A new base file was created with the expected name", "eval_function_name": "eval_base_file_created"},
+    {"name": "A search bookmark was created with the expected query", "eval_function_name": "eval_search_bookmark_created"},
+    {"name": "Inline title setting was toggled to the expected state", "eval_function_name": "eval_inline_title_disabled"},
+    {"name": "Graph view preview setting was toggled to the expected state", "eval_function_name": "eval_graph_view_preview_disabled"},
+    {"name": "Template date format was changed to the expected value", "eval_function_name": "eval_templates_date_format_set"}
+  ]
+}

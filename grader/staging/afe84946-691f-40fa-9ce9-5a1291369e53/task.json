@@ -1,0 +1,9 @@
+{
+  "instructions": "Just set up my new ultrawide for screen-sharing in standups — I need the zoom at 150%, line numbers visible, and source mode as my default, plus clean out that stale \"Untitled\" note at the vault root. Also rename the \"tags\" property to \"labels\" vault-wide to match the team convention, and lock down the quick switcher to existing files only.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Change Zoom Level",
+  "task_additional_features": ["Toggle Line Numbers", "Change Default Editing Mode", "Delete Vault Item", "Rename Property", "Toggle Show Existing Only"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "dialog", "toggle", "dropdown", "slider", "modal", "form"],
+  "task_category": "hard"
+}

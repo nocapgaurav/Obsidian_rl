@@ -1,0 +1,9 @@
+{
+  "instructions": "My wiki migration from \"Voidashi\" into this vault is finally done — that old vault can go now. Set things up for the new home: I need a \"Wiki\" folder for all the content, strict line breaks on to match the source formatting, page previews in reading view turned on for reviewing migrated pages, the template date format as \"DD-MM-YYYY\", and the accent color \"#e93147\" so I can tell this vault apart. One more thing — the \"status\" property on \"Evergreen notes turn ideas into objects that you can manipulate\" was just migration tracking, strip it out.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Folder",
+  "task_additional_features": ["Delete Vault", "Change Accent Color", "Change Templates Date Format", "Toggle Strict Line Breaks", "Toggle Reading View Preview", "Remove Property from Note"],
+  "ui_element_types_navigated": ["context menu", "sidebar", "modal", "toggle", "text input", "color picker", "button", "settings panel"],
+  "task_category": "hard"
+}

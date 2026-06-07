@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was renamed to the expected name", "eval_function_name": "eval_vault_renamed"},
+    {"name": "Target markdown note was created in the vault", "eval_function_name": "eval_markdown_note_created"},
+    {"name": "Accent color was changed to the expected value", "eval_function_name": "eval_accent_color_changed"},
+    {"name": "Search bookmark was created with the expected query", "eval_function_name": "eval_search_bookmark_created"},
+    {"name": "Search history entry was added with the expected query", "eval_function_name": "eval_search_history_added"},
+    {"name": "Target note property was updated to the expected value", "eval_function_name": "eval_note_rating_updated"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instructions": "I just signed on for a novel called \"The Ember Throne\" and I want to repurpose the vault I'm not currently using as my writing workspace — it should carry the book's working title, have an \"Act I\" folder for organizing chapters, and a \"Worldbuilding\" bookmark group for my reference notes. Set the template folder to \"Templates\" for quick character sheet inserts, make the accent color \"#e6a023\" for a warm amber feel, and strict line breaks need to be on for dialogue formatting.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": ["Create Folder", "Create Bookmark Group", "Set Template Folder Location", "Change Accent Color", "Toggle Strict Line Breaks"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "button", "toggle", "form", "color picker", "dropdown"],
+  "task_category": "hard"
+}

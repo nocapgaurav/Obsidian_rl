@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Backlinks display at bottom of notes set to expected state", "eval_function_name": "eval_backlinks_at_bottom_disabled"},
+    {"name": "Search more context setting set to expected state", "eval_function_name": "eval_search_more_context_enabled"},
+    {"name": "Auto-pair brackets setting set to expected state", "eval_function_name": "eval_auto_pair_brackets_disabled"},
+    {"name": "Target vault item moved to correct folder", "eval_function_name": "eval_vault_item_moved"},
+    {"name": "Custom hotkey binding added for target command", "eval_function_name": "eval_hotkey_binding_added"},
+    {"name": "Base view result limit set to expected value", "eval_function_name": "eval_base_view_limit_set"}
+  ]
+}

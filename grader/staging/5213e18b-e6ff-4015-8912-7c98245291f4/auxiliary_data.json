@@ -1,0 +1,13 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was created with the specified name", "eval_function_name": "eval_vault_created"},
+    {"name": "Right-to-left text direction was enabled in editor settings", "eval_function_name": "eval_rtl_enabled"},
+    {"name": "Zoom level was set to the requested percentage", "eval_function_name": "eval_zoom_level_set"},
+    {"name": "Default attachment location was updated to the specified option", "eval_function_name": "eval_attachment_location_updated"},
+    {"name": "Auto-pair brackets was disabled per team preference", "eval_function_name": "eval_auto_pair_brackets_disabled"},
+    {"name": "Target base file was created with the specified name", "eval_function_name": "eval_base_file_created"},
+    {"name": "Target property was added to the root-level note", "eval_function_name": "eval_property_added"},
+    {"name": "Canvas snap-to-grid was enabled", "eval_function_name": "eval_snap_to_grid_enabled"},
+    {"name": "Search show more context was enabled", "eval_function_name": "eval_search_show_more_context_enabled"}
+  ]
+}

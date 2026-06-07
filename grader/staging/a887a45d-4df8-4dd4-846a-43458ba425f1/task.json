@@ -1,0 +1,9 @@
+{
+  "instructions": "Prepping the vault for next term — we’re missing an \"Archive\" folder at the root for retired materials, and the \"cssclasses\" property has been confusing everyone so it should just be called \"styles\". The \"All\" view on the Movies base doesn’t have \"cast\" which everyone keeps asking about, template timestamps should be \"hh:mm A\" instead of 24-hour, and fold heading plus inline title are more distracting than helpful so those should be off.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Property",
+  "task_additional_features": ["Create Folder", "Update Base View Columns", "Change Templates Time Format", "Toggle Fold Heading", "Toggle Inline Title"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "dialog", "toggle", "form", "button", "dropdown"],
+  "task_category": "hard"
+}

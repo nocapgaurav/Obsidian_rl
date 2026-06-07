@@ -1,0 +1,32 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target note has the expected custom property with correct value",
+      "eval_function_name": "eval_note_type_property"
+    },
+    {
+      "name": "Plain-text mention in target note was promoted to a wikilink",
+      "eval_function_name": "eval_obsidian_mention_promoted"
+    },
+    {
+      "name": "Target base view is sorted by date in descending order",
+      "eval_function_name": "eval_journal_base_sort"
+    },
+    {
+      "name": "Search setting for additional context around matches is enabled",
+      "eval_function_name": "eval_search_show_more_context"
+    },
+    {
+      "name": "Default editing mode changed to the expected value",
+      "eval_function_name": "eval_default_editing_mode"
+    },
+    {
+      "name": "Strict line breaks setting is enabled",
+      "eval_function_name": "eval_strict_line_breaks"
+    },
+    {
+      "name": "Zoom level set to the expected percentage",
+      "eval_function_name": "eval_zoom_level"
+    }
+  ]
+}

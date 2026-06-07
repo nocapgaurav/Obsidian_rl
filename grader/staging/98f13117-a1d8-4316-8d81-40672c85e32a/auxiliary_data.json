@@ -1,0 +1,14 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target folder was created in the vault", "eval_function_name": "eval_folder_created"},
+    {"name": "Obsolete vault was removed from the vault list", "eval_function_name": "eval_vault_deleted"},
+    {"name": "Fold indent setting is enabled in the editor", "eval_function_name": "eval_fold_indent_enabled"},
+    {"name": "Wikilinks setting is enabled in files and links", "eval_function_name": "eval_use_wikilinks_enabled"},
+    {"name": "Strict line breaks setting is enabled in the editor", "eval_function_name": "eval_strict_line_breaks_enabled"},
+    {"name": "Reading view preview setting is enabled", "eval_function_name": "eval_reading_view_preview_enabled"},
+    {"name": "Automatic updates setting is disabled", "eval_function_name": "eval_auto_updates_disabled"},
+    {"name": "Templates date format was changed to the expected value", "eval_function_name": "eval_templates_date_format"},
+    {"name": "Accent color was changed to the expected value", "eval_function_name": "eval_accent_color_changed"},
+    {"name": "Target property was removed from the target note", "eval_function_name": "eval_property_removed"}
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target canvas file was created in the vault",
+      "eval_function_name": "eval_canvas_created"
+    },
+    {
+      "name": "Target search query was added to search history",
+      "eval_function_name": "eval_search_history_added"
+    },
+    {
+      "name": "Template folder location was set to the specified folder",
+      "eval_function_name": "eval_templates_folder"
+    },
+    {
+      "name": "Default location for new notes was changed to the expected value",
+      "eval_function_name": "eval_default_location_new_notes"
+    },
+    {
+      "name": "Custom hotkey binding was added for the target command",
+      "eval_function_name": "eval_hotkey_binding_added"
+    },
+    {
+      "name": "Inline title setting was toggled to the expected state",
+      "eval_function_name": "eval_inline_title_off"
+    },
+    {
+      "name": "Indentation guides setting was toggled to the expected state",
+      "eval_function_name": "eval_indentation_guides_off"
+    },
+    {
+      "name": "Always focus new tabs setting was toggled to the expected state",
+      "eval_function_name": "eval_always_focus_new_tabs_off"
+    }
+  ]
+}

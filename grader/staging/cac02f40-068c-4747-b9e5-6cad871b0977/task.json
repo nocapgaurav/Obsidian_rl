@@ -1,0 +1,9 @@
+{
+  "instructions": "Q2 is wrapped and we're heading into a reading-heavy Q3. The inactive vault should read \"Voidashi Q3 2026\" going forward, that \"aliases\" property experiment is dead and shouldn't be in there anymore, and the \"2023 Japan Trip\" note is still blank — it should capture \"Visited Fushimi Inari, explored Kyoto temples, attended local festivals.\" For the reading sprint: font at 18, no canvas snapping, and new notes into \"Daily\".",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": ["Delete Property", "Edit Note Content", "Change Font Size", "Toggle Snap to Objects", "Set New Notes Folder Path"],
+  "ui_element_types_navigated": ["modal", "context menu", "toggle", "slider", "textarea", "dialog", "sidebar", "form", "dropdown"],
+  "task_category": "hard"
+}

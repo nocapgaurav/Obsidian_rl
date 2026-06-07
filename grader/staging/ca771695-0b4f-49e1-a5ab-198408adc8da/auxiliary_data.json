@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target project note content updated with closing remarks", "eval_function_name": "eval_note_content_updated"},
+    {"name": "Target property renamed to archival name", "eval_function_name": "eval_property_renamed"},
+    {"name": "Target base view result limit set correctly", "eval_function_name": "eval_base_view_limit"},
+    {"name": "Font size changed to target value", "eval_function_name": "eval_font_size"},
+    {"name": "Attachments folder set to target path", "eval_function_name": "eval_attachments_folder"},
+    {"name": "Auto-pair brackets toggled to target state", "eval_function_name": "eval_auto_pair_brackets"}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "instructions": "I'm building a second brain out of our spare vault — it should be called \"Cortex\", with a \"Capture Log\" base for all incoming items and an \"Evergreen Notes\" bookmark group for permanent references. Templates should pull from the \"Templates\" folder, daily notes go in \"Daily\", and I want the vault to open straight to my daily note — source mode for editing, 125% zoom, and 2-space indents. I also prefer a clean reading experience with no backlink sections tacked on at the bottom of my notes.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": [
+    "Create Base File",
+    "Create Bookmark Group",
+    "Set Template Folder Location",
+    "Set Daily Notes New File Location",
+    "Change Default File to Open on Startup",
+    "Change Zoom Level",
+    "Change Indent Visual Width",
+    "Change Default Editing Mode",
+    "Toggle Show Backlinks at Bottom of Notes"
+  ],
+  "ui_element_types_navigated": ["context menu", "modal", "sidebar", "text input", "dropdown", "slider", "toggle", "button"],
+  "task_category": "hard"
+}

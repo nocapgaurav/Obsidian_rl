@@ -1,0 +1,32 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target inactive vault renamed to the paper title",
+      "eval_function_name": "eval_vault_renamed"
+    },
+    {
+      "name": "New base file created with the requested name",
+      "eval_function_name": "eval_base_file_created"
+    },
+    {
+      "name": "Search bookmark created with the specified query",
+      "eval_function_name": "eval_search_bookmark_created"
+    },
+    {
+      "name": "Templates date format updated to the requested value",
+      "eval_function_name": "eval_templates_date_format"
+    },
+    {
+      "name": "Auto-pair markdown syntax setting disabled",
+      "eval_function_name": "eval_auto_pair_markdown_disabled"
+    },
+    {
+      "name": "Wikilinks setting disabled",
+      "eval_function_name": "eval_wikilinks_disabled"
+    },
+    {
+      "name": "Target base view grouped by the requested property",
+      "eval_function_name": "eval_books_base_group_by"
+    }
+  ]
+}

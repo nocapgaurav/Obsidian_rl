@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault item moved to the correct folder", "eval_function_name": "eval_vault_item_moved"},
+    {"name": "Target property removed from the specified note", "eval_function_name": "eval_property_removed"},
+    {"name": "Target vault deleted from the workspace", "eval_function_name": "eval_vault_deleted"},
+    {"name": "Right-to-left text direction enabled in editor settings", "eval_function_name": "eval_rtl_enabled"},
+    {"name": "Quick font size adjustment enabled in appearance settings", "eval_function_name": "eval_quick_font_size_adjustment"},
+    {"name": "Automatic updates disabled in general settings", "eval_function_name": "eval_auto_updates_disabled"},
+    {"name": "Templates time format updated to the specified value", "eval_function_name": "eval_templates_time_format"}
+  ]
+}

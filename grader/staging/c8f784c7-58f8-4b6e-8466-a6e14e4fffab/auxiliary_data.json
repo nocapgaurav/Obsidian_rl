@@ -1,0 +1,32 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target canvas file was created in the vault",
+      "eval_function_name": "eval_canvas_created"
+    },
+    {
+      "name": "Target property was added to the target project note",
+      "eval_function_name": "eval_property_added_to_note"
+    },
+    {
+      "name": "Snap to objects setting was enabled in canvas settings",
+      "eval_function_name": "eval_snap_to_objects_enabled"
+    },
+    {
+      "name": "Indentation guides setting was disabled in editor settings",
+      "eval_function_name": "eval_indentation_guides_disabled"
+    },
+    {
+      "name": "Base color scheme was changed to the expected light value",
+      "eval_function_name": "eval_base_color_scheme_light"
+    },
+    {
+      "name": "Default view for new tabs was changed to the expected reading mode",
+      "eval_function_name": "eval_default_view_new_tabs_reading"
+    },
+    {
+      "name": "File preview setting was disabled in page preview settings",
+      "eval_function_name": "eval_files_preview_disabled"
+    }
+  ]
+}

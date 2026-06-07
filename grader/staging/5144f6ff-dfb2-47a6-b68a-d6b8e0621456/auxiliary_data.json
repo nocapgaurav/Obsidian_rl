@@ -1,0 +1,12 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target markdown note was created in the correct folder", "eval_function_name": "eval_resolution_note_created"},
+    {"name": "Inactive vault was renamed to the expected name", "eval_function_name": "eval_vault_renamed"},
+    {"name": "Accent color was changed to the target value", "eval_function_name": "eval_accent_color_updated"},
+    {"name": "Default location for new notes was changed to the expected setting", "eval_function_name": "eval_default_location_new_notes"},
+    {"name": "Target search query was added to search history", "eval_function_name": "eval_search_history_added"},
+    {"name": "Search bookmark was created with the expected query", "eval_function_name": "eval_search_bookmark_created"},
+    {"name": "Target note property value was updated to the expected rating", "eval_function_name": "eval_book_rating_updated"},
+    {"name": "Reading view preview was enabled in page preview settings", "eval_function_name": "eval_reading_view_preview_enabled"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm starting a morning journaling habit and need the vault set up for it — daily entries should land in \"Daily\", new notes should default to \"Notes\", and the template date format should be \"MMMM Do, YYYY\" for readable headers. I need a \"Morning Reflection\" note to get started, the \"status\" property on \"Buy wisely\" in Clippings was accidental so get rid of it, and new tabs should open in reading view by default.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Markdown Note",
+  "task_additional_features": ["Set Daily Notes New File Location", "Set New Notes Folder Path", "Change Templates Date Format", "Remove Property from Note", "Change Default View for New Tabs"],
+  "ui_element_types_navigated": ["sidebar", "modal", "form", "dropdown", "context menu", "button"],
+  "task_category": "hard"
+}

@@ -1,0 +1,36 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target vault was created with the expected name",
+      "eval_function_name": "eval_vault_created"
+    },
+    {
+      "name": "Line numbers toggle set to the expected state",
+      "eval_function_name": "eval_line_numbers_enabled"
+    },
+    {
+      "name": "Reading view preview toggle set to the expected state",
+      "eval_function_name": "eval_reading_view_preview"
+    },
+    {
+      "name": "Quick font size adjustment toggle set to the expected state",
+      "eval_function_name": "eval_quick_font_size_adjustment"
+    },
+    {
+      "name": "Automatic updates toggle set to the expected state",
+      "eval_function_name": "eval_auto_updates_disabled"
+    },
+    {
+      "name": "Search collapse results toggle set to the expected state",
+      "eval_function_name": "eval_search_collapse_results"
+    },
+    {
+      "name": "Target vault item was deleted",
+      "eval_function_name": "eval_vault_item_deleted"
+    },
+    {
+      "name": "Target base view sort order updated to expected property",
+      "eval_function_name": "eval_base_view_sort_updated"
+    }
+  ]
+}

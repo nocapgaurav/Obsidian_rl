@@ -1,0 +1,9 @@
+{
+  "instructions": "Hey, the design team needs this vault ready before their kickoff tomorrow. They want a \"Design Components\" base for component tracking, attachments under \"design-assets\", font at 18 for the big monitors, and \"rating\" as a number for their scoring. The album tracker is also getting unwieldy — only 10 items need to show at a time — and canvas elements should float free without snapping to each other.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Base File",
+  "task_additional_features": ["Change Font Size", "Set Attachments Folder Path", "Change Property Type", "Set Base View Result Limit", "Toggle Snap to Objects"],
+  "ui_element_types_navigated": ["context menu", "sidebar", "form", "slider", "toggle", "dropdown", "dialog"],
+  "task_category": "hard"
+}

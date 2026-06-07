@@ -1,0 +1,17 @@
+{
+  "instructions": "Quarterly review kickoff is Monday and this vault isn't ready — that \"Untitled\" scratch note at the root is clutter, please clean it up, and I need a \"Review Dashboard\" bookmark group for quick access to our review pages. Daily notes should land in \"Daily\" using templates from \"Templates\", new tabs should default to reading mode with properties hidden for a clean look, canvas grid snapping should be on, and please tag the \"Readme\" with a \"review-status\" property so we can track review coverage.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Bookmark Group",
+  "task_additional_features": [
+    "Delete Vault Item",
+    "Set Daily Notes New File Location",
+    "Set Template Folder Location",
+    "Change Default View for New Tabs",
+    "Change Properties in Document Display",
+    "Toggle Snap to Grid",
+    "Add Property to Note"
+  ],
+  "ui_element_types_navigated": ["sidebar", "context menu", "dialog", "dropdown", "toggle", "form", "button"],
+  "task_category": "hard"
+}

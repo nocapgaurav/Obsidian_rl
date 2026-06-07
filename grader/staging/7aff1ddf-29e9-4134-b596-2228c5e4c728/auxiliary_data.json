@@ -1,0 +1,32 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target note body contains the expected description text",
+      "eval_function_name": "eval_hub_note_content_updated"
+    },
+    {
+      "name": "Target note has the expected custom property with correct value",
+      "eval_function_name": "eval_hub_note_role_property"
+    },
+    {
+      "name": "Unlinked mention in the target article was promoted to a wikilink",
+      "eval_function_name": "eval_obsidian_mention_promoted"
+    },
+    {
+      "name": "Default editing mode changed to the expected value",
+      "eval_function_name": "eval_default_editing_mode"
+    },
+    {
+      "name": "Strict line breaks toggle set to the expected state",
+      "eval_function_name": "eval_strict_line_breaks"
+    },
+    {
+      "name": "Zoom level changed to the expected percentage",
+      "eval_function_name": "eval_zoom_level"
+    },
+    {
+      "name": "Custom hotkey binding added for the target command",
+      "eval_function_name": "eval_insert_link_hotkey"
+    }
+  ]
+}

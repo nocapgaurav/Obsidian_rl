@@ -1,0 +1,32 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "New vault was created with the specified name",
+      "eval_function_name": "eval_vault_created"
+    },
+    {
+      "name": "Base color scheme was changed to the target setting",
+      "eval_function_name": "eval_base_color_scheme"
+    },
+    {
+      "name": "Default editing mode was changed to the target setting",
+      "eval_function_name": "eval_default_editing_mode"
+    },
+    {
+      "name": "Target vault item was renamed to the specified name",
+      "eval_function_name": "eval_vault_item_renamed"
+    },
+    {
+      "name": "Target property was deleted from the vault",
+      "eval_function_name": "eval_property_deleted"
+    },
+    {
+      "name": "Search explain terms setting was toggled to the target state",
+      "eval_function_name": "eval_search_explain_terms"
+    },
+    {
+      "name": "Files preview setting was toggled to the target state",
+      "eval_function_name": "eval_files_preview_disabled"
+    }
+  ]
+}

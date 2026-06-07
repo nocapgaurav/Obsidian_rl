@@ -1,0 +1,24 @@
+{
+  "instructions": "This weekend I'm doing a long reading marathon — the vault needs a light color scheme for comfortable daylight sessions. \"The Machine Stops\" is sitting at a \"7\" but it's easily a \"9\" after rereading, and I need a \"Sci-Fi Themes\" canvas to map connections across my sci-fi collection. Templates time format should be \"hh:mm A\" for session timestamps, new attachments should go to \"Same folder as current file\" to stay organized, and those loose \"Obsidian\" text mentions in my notes should be proper wikilinks.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Update Property Value on Note",
+  "task_additional_features": [
+    "Create Canvas File",
+    "Change Base Color Scheme",
+    "Promote Unlinked Mention to Wikilink",
+    "Change Templates Time Format",
+    "Change Default Location for New Attachments"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "dropdown",
+    "form",
+    "toggle",
+    "button",
+    "modal",
+    "tab"
+  ],
+  "task_category": "hard"
+}

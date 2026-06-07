@@ -1,0 +1,22 @@
+{
+  "instructions": "Spring cleaning time for the vault — the \"Voidashi\" vault was just a sandbox, so please get rid of it. I rewatched \"Blade Runner\" the other day and it's honestly a \"9\", plus \"Product usage analysis\" really should be called \"Cost Per Use Analysis\" at this point. Also, sort the \"All files\" view in the \"Everything\" base by modification date so I can spot stale notes, and lock the quick switcher to existing files only — I keep creating ghost stubs.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault",
+  "task_additional_features": [
+    "Update Property Value on Note",
+    "Rename Vault Item",
+    "Update Base View Sort Order",
+    "Toggle Show Existing Only"
+  ],
+  "ui_element_types_navigated": [
+    "modal",
+    "context menu",
+    "sidebar",
+    "form",
+    "dropdown",
+    "toggle",
+    "button"
+  ],
+  "task_category": "hard"
+}

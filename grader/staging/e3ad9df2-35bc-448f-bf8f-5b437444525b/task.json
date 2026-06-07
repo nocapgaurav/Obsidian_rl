@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm building out a photography portfolio workflow in Obsidian — the inactive vault should be \"Lens & Light\" with accent color \"#d4a574\" for a warm gallery feel, and I need a \"Portfolio Catalog\" note as the master index. \"#portfolio\" should be in my search history and \"tag:#featured\" bookmarked for quick access to my best shots, reading view previews should be on for reviewing gallery layouts, and new notes should default to a dedicated folder rather than the vault root.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Markdown Note",
+  "task_additional_features": ["Rename Vault", "Change Accent Color", "Add Search History Entry", "Create Search Bookmark", "Toggle Reading View Preview", "Change Default Location for New Notes"],
+  "ui_element_types_navigated": ["sidebar", "modal", "context menu", "toggle", "dropdown", "form", "color picker", "button"],
+  "task_category": "hard"
+}

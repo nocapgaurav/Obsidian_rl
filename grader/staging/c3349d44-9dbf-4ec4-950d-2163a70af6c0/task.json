@@ -1,0 +1,9 @@
+{
+  "instructions": "Happy H2 — our inactive vault should be called \"H2 Strategy Hub\" going forward and we need an \"H2 Initiatives\" bookmark group for tracking key workstreams. The \"Minimal Theme\" project is fully done — every to-do is checked off — so its status should say completed, and \"2023 Japan Trip\" really belongs under \"References\" not \"Notes\". For the planning sprint: strict line breaks on in the editor, new notes should land in \"Notes\", light mode for the fresh start, and no auto-updates — we don't want anything breaking mid-transition.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": ["Create Bookmark Group", "Update Property Value on Note", "Move Vault Item to Different Folder", "Change Base Color Scheme", "Toggle Strict Line Breaks", "Set New Notes Folder Path", "Toggle Automatic Updates"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "form", "toggle", "dropdown", "button"],
+  "task_category": "hard"
+}

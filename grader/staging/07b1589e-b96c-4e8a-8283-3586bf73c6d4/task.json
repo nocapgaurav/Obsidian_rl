@@ -1,0 +1,25 @@
+{
+  "instructions": "Launch is tomorrow and this vault is our war room — I need a \"Launch Day Checklist\" note, daily notes tied to \"Templates/Daily Note Template\" for the countdown, and \"HH:mm:ss\" timestamps in the templates time format so we can track events to the second. The workspace needs to be lean too: 2-space indents for the dense checklists, new tabs defaulting to reading view since we'll mostly be following the playbook, search results collapsed for quick lookups, and outline preview off to keep the sidebar clean.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Markdown Note",
+  "task_additional_features": [
+    "Set Daily Notes Template File Location",
+    "Change Templates Time Format",
+    "Change Indent Visual Width",
+    "Toggle Search Collapse Results",
+    "Toggle Outline Preview",
+    "Change Default View for New Tabs"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "toggle",
+    "dropdown",
+    "slider",
+    "form",
+    "button",
+    "tab"
+  ],
+  "task_category": "hard"
+}

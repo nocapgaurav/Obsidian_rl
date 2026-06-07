@@ -1,0 +1,26 @@
+{
+  "instructions": "Kepano engagement is wrapped — time to rotate into the \"Voidashi\" vault and get the workspace ready for the new client. The \"Algorithm_complexity\" note ended up in the Computer subfolder but belongs directly under \"02 - Knowledge\", and we need daily notes pointing to \"03 - Meta\", attachments kept alongside the current file, spaces over tabs, search term explanations and reading view preview both active, and accent color \"#e93147\" for their brand.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Switch Active Vault",
+  "task_additional_features": [
+    "Move Vault Item to Different Folder",
+    "Set Daily Notes New File Location",
+    "Change Default Location for New Attachments",
+    "Toggle Indent Using Tabs",
+    "Toggle Search Explain Terms",
+    "Change Accent Color",
+    "Toggle Reading View Preview"
+  ],
+  "ui_element_types_navigated": [
+    "modal",
+    "sidebar",
+    "context menu",
+    "dropdown",
+    "toggle",
+    "color picker",
+    "form",
+    "button"
+  ],
+  "task_category": "hard"
+}

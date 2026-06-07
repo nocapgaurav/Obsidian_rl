@@ -1,0 +1,24 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target note moved to the correct folder",
+      "eval_function_name": "eval_vault_item_moved"
+    },
+    {
+      "name": "Search bookmark created with the expected query",
+      "eval_function_name": "eval_search_bookmark_created"
+    },
+    {
+      "name": "Base view result limit set to the expected value",
+      "eval_function_name": "eval_base_view_limit_set"
+    },
+    {
+      "name": "Application zoom level set to the expected value",
+      "eval_function_name": "eval_zoom_level_set"
+    },
+    {
+      "name": "Target property added to the specified note",
+      "eval_function_name": "eval_property_added_to_note"
+    }
+  ]
+}

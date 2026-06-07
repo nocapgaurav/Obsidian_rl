@@ -1,0 +1,9 @@
+{
+  "instructions": "Review week starts Monday — the vault should be set up for focused reading, not editing, with tighter indentation at 2 spaces for the nested review checklists. We need the daily notes going through \"Templates/Daily Note Template\" with \"HH:mm:ss\" precision, and search results should be collapsed for quick lookups. Kick things off with a \"Weekly Review Agenda\" note, and by the way — \"Blade Runner\" just got rewatched, it deserves a \"9\" now.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Change Default View for New Tabs",
+  "task_additional_features": ["Change Indent Visual Width", "Set Daily Notes Template File Location", "Change Templates Time Format", "Toggle Search Collapse Results", "Create Markdown Note", "Update Property Value on Note"],
+  "ui_element_types_navigated": ["sidebar", "dropdown", "toggle", "button", "context menu", "form", "slider", "tab"],
+  "task_category": "hard"
+}

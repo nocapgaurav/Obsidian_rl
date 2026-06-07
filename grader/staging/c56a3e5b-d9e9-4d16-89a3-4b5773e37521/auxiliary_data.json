@@ -1,0 +1,15 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target note has a file bookmark created for it", "eval_function_name": "eval_file_bookmark_created"},
+    {"name": "Target note has the specified property added to its frontmatter", "eval_function_name": "eval_property_added"},
+    {"name": "Target query was added to search history", "eval_function_name": "eval_search_history_added"},
+    {"name": "Target vault item was moved to the correct folder", "eval_function_name": "eval_vault_item_moved"},
+    {"name": "Target base view has the correct result limit set", "eval_function_name": "eval_base_view_result_limit"},
+    {"name": "Target vault is set as the active vault", "eval_function_name": "eval_vault_switched"},
+    {"name": "Show ribbon setting is set to the expected value", "eval_function_name": "eval_show_ribbon"},
+    {"name": "Smart lists setting is set to the expected value", "eval_function_name": "eval_smart_lists"},
+    {"name": "Fold indent setting is set to the expected value", "eval_function_name": "eval_fold_indent"},
+    {"name": "Properties view preview setting is set to the expected value", "eval_function_name": "eval_properties_view_preview"},
+    {"name": "Snap to grid setting is set to the expected value", "eval_function_name": "eval_snap_to_grid"}
+  ]
+}

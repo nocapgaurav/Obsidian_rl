@@ -1,0 +1,25 @@
+{
+  "instructions": "Ravi's gone — shut down \"Voidashi\" and freeze automatic updates during the transition. The Abu Dhabi team needs right-to-left support, quick font size adjustment, and \"hh:mm A\" as their template time format. Also tuck \"Readme\" into \"Notes\" where it belongs, and scrub the \"status\" property from \"Buy wisely\" — that was internal-only tracking.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault",
+  "task_additional_features": [
+    "Toggle Right-to-Left (RTL)",
+    "Toggle Automatic Updates",
+    "Toggle Quick Font Size Adjustment",
+    "Change Templates Time Format",
+    "Move Vault Item to Different Folder",
+    "Remove Property from Note"
+  ],
+  "ui_element_types_navigated": [
+    "dialog",
+    "modal",
+    "toggle",
+    "form",
+    "context menu",
+    "sidebar",
+    "button",
+    "settings panel"
+  ],
+  "task_category": "hard"
+}

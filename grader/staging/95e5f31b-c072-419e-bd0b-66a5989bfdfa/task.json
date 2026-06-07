@@ -1,0 +1,9 @@
+{
+  "instructions": "Docs sprint starts Monday and the vault isn't set up for technical writing yet. We need an \"API Style Guide\" note created, the editor switched to source mode with properties displayed as source too, font bumped to 18 for comfortable reviews, and new attachments set to land in the same folder as the current file. Also the \"cssclasses\" property should be plain text, not a list.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Change Default Editing Mode",
+  "task_additional_features": ["Create Markdown Note", "Change Properties in Document Display", "Change Font Size", "Change Default Location for New Attachments", "Change Property Type"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "dropdown", "toggle", "slider", "dialog", "button", "form"],
+  "task_category": "hard"
+}

@@ -1,0 +1,27 @@
+{
+  "instructions": "We're turning this vault into the People team's onboarding hub — they need a central \"Onboarding Master Checklist\" note, daily note templates wired to \"Templates/Daily Note Template\", and the \"Notes\" folder as the default home for new notes. The \"cssclasses\" property is dead weight — ditch it — and a \"HR Onboarding Resources\" bookmark group would make their navigation much smoother. On the editor side, the team wants note titles showing inline, the editing mode visible in the status bar, HTML auto-converting when they paste from the company wiki, and property previews turned on so they can scan onboarding metadata quickly.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Markdown Note",
+  "task_additional_features": [
+    "Set Daily Notes Template File Location",
+    "Set New Notes Folder Path",
+    "Delete Property",
+    "Create Bookmark Group",
+    "Toggle Inline Title",
+    "Toggle Show Editing Mode in Status Bar",
+    "Toggle Convert Pasted HTML",
+    "Toggle Properties View Preview"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "form",
+    "toggle",
+    "button",
+    "dialog",
+    "dropdown",
+    "tab"
+  ],
+  "task_category": "hard"
+}

@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target canvas file was created in the correct folder", "eval_function_name": "eval_canvas_created"},
+    {"name": "Target search query was added to search history", "eval_function_name": "eval_search_history_added"},
+    {"name": "Template folder location was set to the expected path", "eval_function_name": "eval_template_folder_set"},
+    {"name": "Default location for new notes was set to a specific folder option", "eval_function_name": "eval_default_notes_location"},
+    {"name": "New notes folder path was set to the expected folder", "eval_function_name": "eval_new_notes_folder_set"},
+    {"name": "Custom hotkey binding was added for the target command", "eval_function_name": "eval_hotkey_binding_added"},
+    {"name": "Inline title display was toggled to the expected state", "eval_function_name": "eval_inline_title_off"}
+  ]
+}

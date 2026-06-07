@@ -1,0 +1,9 @@
+{
+  "instructions": "Our recipe vault needs a cleanup pass — the \"Recipes\" note in Categories is missing a \"Seasonal Rotation\" section for tracking seasonal dishes, and that \"servings\" property on \"Brown butter nectarine tart\" is a leftover from the grocery list app we stopped using months ago. On the settings side, the template folder needs to point to \"Templates\", food photos should save next to the recipe they belong to, ingredient searches need more surrounding context, and switch us to spaces instead of tabs for consistent formatting.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Edit Note Content",
+  "task_additional_features": ["Remove Property from Note", "Set Template Folder Location", "Change Default Location for New Attachments", "Toggle Search Show More Context", "Toggle Indent Using Tabs"],
+  "ui_element_types_navigated": ["sidebar", "textarea", "context menu", "toggle", "dropdown", "form"],
+  "task_category": "hard"
+}

@@ -1,0 +1,24 @@
+{
+  "instructions": "The media review sprint just ended — \"Blade Runner\" is a solid \"9\" at this point, and \"The Machine Stops\" was scratch that doesn't belong in the vault anymore. I need a fresh \"Sprint 9\" workspace with daily notes pulling from \"Templates/Daily Note Template\", the board games ranked by rating, and for the retrospective walkthrough I want line numbers on and the tab title bar gone.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Update Property Value on Note",
+  "task_additional_features": [
+    "Delete Vault Item",
+    "Create New Vault",
+    "Set Daily Notes Template File Location",
+    "Update Base View Sort Order",
+    "Toggle Line Numbers",
+    "Toggle Tab Title Bar"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "modal",
+    "form",
+    "toggle",
+    "button",
+    "dropdown"
+  ],
+  "task_category": "hard"
+}

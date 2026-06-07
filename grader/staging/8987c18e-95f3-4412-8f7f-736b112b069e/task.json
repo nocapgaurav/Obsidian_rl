@@ -1,0 +1,9 @@
+{
+  "instructions": "We've pivoted to \"NovaBridge\" and the knowledge base still reflects the old product — we need a dedicated vault for it, \"Product usage analysis\" in Notes should be called \"Platform Metrics Overview\" now, and the \"aliases\" property makes more sense as tags going forward. Engineering also wants source mode as their default editing setup, search results need more context showing, and templates should use \"hh:mm A\" for timestamps.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": ["Rename Vault Item", "Change Property Type", "Change Default Editing Mode", "Toggle Search Show More Context", "Change Templates Time Format"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "dropdown", "toggle", "form", "button"],
+  "task_category": "hard"
+}

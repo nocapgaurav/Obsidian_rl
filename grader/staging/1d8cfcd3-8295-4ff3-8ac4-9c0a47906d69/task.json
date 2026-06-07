@@ -1,0 +1,27 @@
+{
+  "instructions": "Just got out of the APAC kickoff — we need a project vault called \"Global Lingua Hub\" with right-to-left support, expanded search context for multilingual lookups, and zoom at \"150\" for screen shares. Auto-bracket pairing clashes with RTL so that needs to be off, attachments belong next to their source files, and we'll need a \"Document Tracker\" base for cataloging plus a \"language\" property on the \"Readme\" for locale tracking.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": [
+    "Toggle Right-to-Left (RTL)",
+    "Toggle Search Show More Context",
+    "Change Zoom Level",
+    "Create Base File",
+    "Add Property to Note",
+    "Toggle Auto-Pair Brackets",
+    "Change Default Location for New Attachments"
+  ],
+  "ui_element_types_navigated": [
+    "dialog",
+    "form",
+    "toggle",
+    "dropdown",
+    "slider",
+    "button",
+    "sidebar",
+    "context menu",
+    "modal"
+  ],
+  "task_category": "hard"
+}

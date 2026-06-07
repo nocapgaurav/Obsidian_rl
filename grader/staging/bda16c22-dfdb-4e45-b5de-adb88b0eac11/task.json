@@ -1,0 +1,9 @@
+{
+  "instructions": "My wiki migration is wrapped up — go ahead and remove the old inactive vault from the list, and set up a \"Wiki Resources\" folder for the imported content. The \"clipped\" property on the \"Buy wisely\" note was just migration tracking, so clean that out. Also, I want this vault to feel distinct: accent color \"#e93147\", templates date format \"DD-MM-YYYY\", strict line breaks and reading view preview both on, and auto-updates off until I'm done settling in.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault",
+  "task_additional_features": ["Create Folder", "Remove Property from Note", "Change Accent Color", "Change Templates Date Format", "Toggle Strict Line Breaks", "Toggle Reading View Preview", "Toggle Automatic Updates"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "toggle", "form", "color picker", "button", "dialog"],
+  "task_category": "hard"
+}

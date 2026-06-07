@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Core plugin folder location set to the expected path", "eval_function_name": "eval_templates_folder"},
+    {"name": "New note file location setting configured to the expected path", "eval_function_name": "eval_daily_notes_location"},
+    {"name": "Inline title toggled to the expected state", "eval_function_name": "eval_inline_title_disabled"},
+    {"name": "Auto-pair markdown syntax toggled to the expected state", "eval_function_name": "eval_auto_pair_markdown_disabled"},
+    {"name": "Bookmarks preview toggled to the expected state", "eval_function_name": "eval_bookmarks_preview_disabled"},
+    {"name": "Custom hotkey binding added for the target command", "eval_function_name": "eval_hotkey_binding_added"}
+  ]
+}

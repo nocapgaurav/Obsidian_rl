@@ -1,0 +1,9 @@
+{
+  "instructions": "The daily review workflow still hasn't been wired up in the vault — dashboard quick-links should live under a \"Daily Review\" bookmark group, tabs need to open in reading mode, daily notes belong in the \"Daily\" folder pulling templates from \"03 - Meta/Templates\", and the lone note in the dashboard section is still missing a \"daily-review\" tracking property. That \"README.md\" at the vault root is leftover scaffolding — it shouldn't still be here.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Bookmark Group",
+  "task_additional_features": ["Change Default View for New Tabs", "Set Daily Notes New File Location", "Set Template Folder Location", "Add Property to Note", "Delete Vault Item"],
+  "ui_element_types_navigated": ["sidebar", "button", "dropdown", "form", "context menu", "dialog", "tab"],
+  "task_category": "hard"
+}

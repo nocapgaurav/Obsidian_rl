@@ -1,0 +1,9 @@
+{
+  "instructions": "We're prepping the vault for a debugging sprint — that \"Untitled\" file at the root is just leftover gibberish, clean it out. For hypothesis tracking, the \"tags\" property needs to be checkboxes, daily notes should land in \"Daily\" with template timestamps set to \"HH:mm:ss\" and font bumped to \"18\" for readability on dense logs. Also, the \"Obsidian\" reference in the \"Readme\" should be a proper wikilink.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault Item",
+  "task_additional_features": ["Change Property Type", "Set Daily Notes New File Location", "Change Templates Time Format", "Change Font Size", "Promote Unlinked Mention to Wikilink"],
+  "ui_element_types_navigated": ["context menu", "sidebar", "toggle", "form", "dialog", "button", "dropdown"],
+  "task_category": "hard"
+}

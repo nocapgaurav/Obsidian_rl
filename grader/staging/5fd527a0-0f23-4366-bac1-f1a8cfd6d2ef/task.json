@@ -1,0 +1,9 @@
+{
+  "instructions": "Quarterly cleanup time — get rid of that old clipping \"68 Bits of Unsolicited Advice\" and spin up a fresh vault called \"Q3 Project Notes\" for the new quarter, with daily notes pointing to \"Templates/Journal Template\". Set the workspace up for focused writing: line numbers visible, tab title bar hidden, editing view preview off. The Podcasts base needs a sort by host so I can actually browse by show.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": ["Delete Vault Item", "Toggle Tab Title Bar", "Toggle Line Numbers", "Toggle Editing View Preview", "Update Base View Sort Order", "Set Daily Notes Template File Location"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "dialog", "toggle", "button", "modal", "form", "dropdown"],
+  "task_category": "hard"
+}

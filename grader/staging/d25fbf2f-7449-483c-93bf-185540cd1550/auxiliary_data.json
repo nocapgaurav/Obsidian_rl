@@ -1,0 +1,28 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Template folder location set to the target folder",
+      "eval_function_name": "eval_template_folder_set"
+    },
+    {
+      "name": "Default location for new notes changed to the expected setting",
+      "eval_function_name": "eval_default_location_new_notes"
+    },
+    {
+      "name": "Target vault renamed to the expected name",
+      "eval_function_name": "eval_vault_renamed"
+    },
+    {
+      "name": "Target junk file deleted from vault root",
+      "eval_function_name": "eval_vault_item_deleted"
+    },
+    {
+      "name": "Search bookmark created with the expected query",
+      "eval_function_name": "eval_search_bookmark_created"
+    },
+    {
+      "name": "Quick switcher restricted to existing files only",
+      "eval_function_name": "eval_show_existing_only"
+    }
+  ]
+}

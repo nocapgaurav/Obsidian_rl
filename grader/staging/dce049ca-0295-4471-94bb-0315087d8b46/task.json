@@ -1,0 +1,9 @@
+{
+  "instructions": "The vault feels cluttered — those inline titles at the top of every note just duplicate my first heading, the properties preview pops up every time I hover, and the template dates are still in that ugly machine format. I want a clean writing setup with \"MMMM Do, YYYY\" for template dates, that mistaken \"status\" property off the \"Buy wisely\" clipping, and a fresh note called \"Deep Work Session Notes\" to kick things off.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Toggle Properties View Preview",
+  "task_additional_features": ["Toggle Inline Title", "Change Templates Date Format", "Remove Property from Note", "Create Markdown Note"],
+  "ui_element_types_navigated": ["sidebar", "toggle", "form", "dropdown", "context menu", "button"],
+  "task_category": "hard"
+}

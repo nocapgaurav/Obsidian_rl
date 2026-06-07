@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault activated as the current workspace", "eval_function_name": "eval_vault_activated"},
+    {"name": "Internal link format configured to expected setting", "eval_function_name": "eval_use_wikilinks_disabled"},
+    {"name": "Default editing mode set to expected value", "eval_function_name": "eval_default_editing_mode"},
+    {"name": "Editing mode status bar visibility configured correctly", "eval_function_name": "eval_show_editing_mode_status_bar"},
+    {"name": "Target vault item relocated to the expected folder", "eval_function_name": "eval_vault_item_moved"},
+    {"name": "New bookmark group created with expected name", "eval_function_name": "eval_bookmark_group_created"}
+  ]
+}

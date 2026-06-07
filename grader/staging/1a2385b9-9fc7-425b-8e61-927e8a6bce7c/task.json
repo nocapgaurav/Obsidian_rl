@@ -1,0 +1,27 @@
+{
+  "instructions": "I'm demoing our research vault to the design team and it needs to look clean — I want a \"Research Synthesis\" folder for session outputs, the \"cssclasses\" property is embarrassingly cryptic and should be \"style-classes\", and our timestamps should follow the \"hh:mm A\" standard. For the walkthrough, I need a stripped-down reading experience: no ribbon, no metadata visible in documents, reading view by default for new tabs, compact search results, and freeform canvas placement without snapping.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Property",
+  "task_additional_features": [
+    "Create Folder",
+    "Change Templates Time Format",
+    "Change Default View for New Tabs",
+    "Change Properties in Document Display",
+    "Toggle Show Ribbon",
+    "Toggle Snap to Objects",
+    "Toggle Search Collapse Results"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "modal",
+    "dialog",
+    "dropdown",
+    "toggle",
+    "form",
+    "button",
+    "tab"
+  ],
+  "task_category": "hard"
+}

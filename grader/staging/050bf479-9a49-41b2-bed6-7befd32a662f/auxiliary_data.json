@@ -1,0 +1,13 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault is activated", "eval_function_name": "eval_vault_switched"},
+    {"name": "Dashboard entry point renamed with locale tag", "eval_function_name": "eval_home_item_renamed"},
+    {"name": "Daily template renamed with locale tag", "eval_function_name": "eval_daily_template_renamed"},
+    {"name": "Right-to-left text direction enabled in editor", "eval_function_name": "eval_rtl_enabled"},
+    {"name": "Strict line breaks enabled in editor", "eval_function_name": "eval_strict_line_breaks_enabled"},
+    {"name": "Templates time format set to target notation", "eval_function_name": "eval_time_format_set"},
+    {"name": "Daily notes template file location configured", "eval_function_name": "eval_daily_notes_template_set"},
+    {"name": "Reading view preview enabled", "eval_function_name": "eval_reading_view_preview_enabled"},
+    {"name": "Search show more context enabled", "eval_function_name": "eval_search_show_more_context_enabled"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault item was deleted from the vault", "eval_function_name": "eval_vault_item_deleted"},
+    {"name": "Target property type was changed to the expected type", "eval_function_name": "eval_property_type_changed"},
+    {"name": "Daily notes new file location was set to the expected folder", "eval_function_name": "eval_daily_notes_location"},
+    {"name": "Templates time format was set to the expected format", "eval_function_name": "eval_templates_time_format"},
+    {"name": "Font size was changed to the expected value", "eval_function_name": "eval_font_size"},
+    {"name": "Unlinked mention was promoted to a wikilink in the target note", "eval_function_name": "eval_mention_promoted"}
+  ]
+}

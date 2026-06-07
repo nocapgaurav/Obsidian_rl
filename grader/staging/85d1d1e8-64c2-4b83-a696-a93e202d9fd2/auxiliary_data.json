@@ -1,0 +1,12 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target canvas file was created in the vault", "eval_function_name": "eval_canvas_created"},
+    {"name": "Font size was changed to the requested value", "eval_function_name": "eval_font_size"},
+    {"name": "Default view for new tabs was set to the expected mode", "eval_function_name": "eval_default_view_new_tabs"},
+    {"name": "Strict line breaks toggle was set to the expected state", "eval_function_name": "eval_strict_line_breaks"},
+    {"name": "Reading view page preview was set to the expected state", "eval_function_name": "eval_reading_view_preview"},
+    {"name": "Templates date format was set to the requested format", "eval_function_name": "eval_templates_date_format"},
+    {"name": "The target vault was removed from the vault list", "eval_function_name": "eval_vault_deleted"},
+    {"name": "Automatic updates toggle was set to the expected state", "eval_function_name": "eval_auto_updates_disabled"}
+  ]
+}

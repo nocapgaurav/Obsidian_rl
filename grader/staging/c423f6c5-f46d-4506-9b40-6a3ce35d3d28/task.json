@@ -1,0 +1,9 @@
+{
+  "instructions": "The design systems team finds the current vault setup frustrating — they prefer editing raw markdown, their wide tables get clipped by the narrow text column, and canvas snapping keeps fighting their freeform layouts. Can you get their workspace sorted? They also need a \"Design Components\" base for their component library, attachments going into \"design-assets\", the \"tags\" property switched to a checkbox for approval tracking, and the font bumped to 18px — the default's too small for all-day reviews.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Change Default Editing Mode",
+  "task_additional_features": ["Change Font Size", "Toggle Readable Line Length", "Set Attachments Folder Path", "Toggle Snap to Objects", "Create Base File", "Change Property Type"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "dropdown", "toggle", "slider", "form"],
+  "task_category": "hard"
+}

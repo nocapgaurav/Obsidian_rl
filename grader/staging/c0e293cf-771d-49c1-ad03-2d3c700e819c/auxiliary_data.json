@@ -1,0 +1,32 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Zoom level set to the requested percentage",
+      "eval_function_name": "eval_zoom_level"
+    },
+    {
+      "name": "Readable line length toggle set to target state",
+      "eval_function_name": "eval_readable_line_length"
+    },
+    {
+      "name": "Bookmarks preview toggle set to target state",
+      "eval_function_name": "eval_bookmarks_preview"
+    },
+    {
+      "name": "Indent using tabs toggle set to target state",
+      "eval_function_name": "eval_indent_using_tabs"
+    },
+    {
+      "name": "Target property type changed to expected value",
+      "eval_function_name": "eval_property_type_changed"
+    },
+    {
+      "name": "Templates date format set to expected value",
+      "eval_function_name": "eval_templates_date_format"
+    },
+    {
+      "name": "File deletion confirmation setting set to target state",
+      "eval_function_name": "eval_skip_delete_confirm"
+    }
+  ]
+}

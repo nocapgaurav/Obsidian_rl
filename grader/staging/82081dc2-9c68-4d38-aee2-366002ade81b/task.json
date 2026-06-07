@@ -1,0 +1,9 @@
+{
+  "instructions": "We're starting the Voidashi client audit, so that vault needs to be active and the workspace configured — new attachments in \"Audit Evidence\", template folder \"Audit Templates\", font at 14 for the portable display, and the \"General guide\" note should be \"General guide - AUD-2026-VDA\" for our case reference. I also need \"compliance gap\" as a search bookmark, \"ACC-VDA-7721\" in my search history, and bracket auto-pairing, markdown syntax auto-pairing, and file previews in the explorer all turned off — they slow me down during reviews.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Switch Active Vault",
+  "task_additional_features": ["Set Attachments Folder Path", "Set Template Folder Location", "Change Font Size", "Rename Vault Item", "Create Search Bookmark", "Add Search History Entry", "Toggle Auto-Pair Brackets", "Toggle Auto-Pair Markdown Syntax", "Toggle Files Preview"],
+  "ui_element_types_navigated": ["dialog", "modal", "form", "toggle", "sidebar", "context menu", "button", "slider"],
+  "task_category": "hard"
+}

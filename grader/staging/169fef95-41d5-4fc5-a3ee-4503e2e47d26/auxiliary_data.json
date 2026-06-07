@@ -1,0 +1,12 @@
+{
+  "evaluation_criterias": [
+    {"name": "Daily notes new file location set to target folder", "eval_function_name": "eval_daily_notes_location"},
+    {"name": "Templates date format updated to target format string", "eval_function_name": "eval_templates_date_format"},
+    {"name": "Editor indent visual width set to target value", "eval_function_name": "eval_indent_visual_width"},
+    {"name": "Strict line breaks enabled in editor settings", "eval_function_name": "eval_strict_line_breaks"},
+    {"name": "Custom hotkey binding added for target command", "eval_function_name": "eval_hotkey_binding_added"},
+    {"name": "Search history entry added for target query", "eval_function_name": "eval_search_history_added"},
+    {"name": "Property value updated on target note", "eval_function_name": "eval_property_value_updated"},
+    {"name": "Quick switcher show existing only setting enabled", "eval_function_name": "eval_show_existing_only"}
+  ]
+}

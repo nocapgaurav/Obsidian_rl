@@ -1,0 +1,9 @@
+{
+  "instructions": "We're done with the old documentation sprint — delete the \"68 Bits of Unsolicited Advice\" clipping and strip the \"topics\" property from the \"The Machine Stops\" reference since that review cycle is over. The \"Evergreen\" base is showing way too many items, cap it at 25, and search for \"composability\" so it's in our history for the upcoming knowledge base audit. Also update the editor settings — our new style guide calls for 2-space indent width with auto-pair brackets disabled.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault Item",
+  "task_additional_features": ["Remove Property from Note", "Add Search History Entry", "Set Base View Result Limit", "Change Indent Visual Width", "Toggle Auto-Pair Brackets"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "dialog", "button", "slider", "toggle", "form"],
+  "task_category": "hard"
+}

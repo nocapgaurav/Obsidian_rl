@@ -1,0 +1,17 @@
+{
+  "instructions": "I'm setting up for an intensive algorithms certification study sprint and my vault needs to be configured for it. Daily study logs should go into \"Study Sessions\" with \"YYYY/MM/DD ddd\" format headers, outlines need the tightest indentation, strict line breaks should be on for quiz spacing, I need a quick shortcut for highlighting, and the quick switcher should only show existing files. The Kevin Kelly book about emergence is core material — its rating should be \"9\" — and \"algorithms certification\" needs to be in my search history for quick access.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Add Custom Hotkey Binding",
+  "task_additional_features": [
+    "Set Daily Notes New File Location",
+    "Change Templates Date Format",
+    "Change Indent Visual Width",
+    "Toggle Strict Line Breaks",
+    "Add Search History Entry",
+    "Update Property Value on Note",
+    "Toggle Show Existing Only"
+  ],
+  "ui_element_types_navigated": ["dialog", "sidebar", "toggle", "slider", "button", "modal", "form"],
+  "task_category": "hard"
+}

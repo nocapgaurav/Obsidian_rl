@@ -1,0 +1,9 @@
+{
+  "instructions": "We're kicking off the \"Distributed Consensus Protocols\" paper — the spare vault should carry the paper title, and we need a \"Paper References\" base for source tracking plus a saved search for \"tag:#distributed-consensus\". Standard Markdown links only for submission portability, and dates in \"DD/MM/YYYY\" for the revision log.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Base File",
+  "task_additional_features": ["Rename Vault", "Create Search Bookmark", "Toggle Use Wikilinks", "Change Templates Date Format"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "form", "toggle", "button", "dropdown", "dialog"],
+  "task_category": "hard"
+}

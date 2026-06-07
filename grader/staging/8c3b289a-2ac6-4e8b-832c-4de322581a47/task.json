@@ -1,0 +1,9 @@
+{
+  "instructions": "The quarterly metrics review presentation is coming up and the vault's not ready. Set up a fresh workspace called \"Q3 Metrics Review\" for the demo, get rid of the \"Readme\" note at the root — it's just the old template intro — and rename the \"tags\" property to \"kpi_category\" to match our updated KPI convention. For the live walkthrough we need line numbers visible, reading view preview active, quick font zoom enabled for the projector, and auto-updates off so nothing disrupts.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": ["Delete Vault Item", "Rename Property", "Toggle Line Numbers", "Toggle Reading View Preview", "Toggle Quick Font Size Adjustment", "Toggle Automatic Updates"],
+  "ui_element_types_navigated": ["modal", "context menu", "sidebar", "toggle", "button", "form", "dialog", "tab"],
+  "task_category": "hard"
+}

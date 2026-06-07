@@ -1,0 +1,26 @@
+{
+  "instructions": "My vault settings got completely wrecked — set up a fresh vault called \"Recovery Workspace\" and fix the \"Minimal Theme\" note in Notes which got mangled during recovery, it should be \"Obsidian Minimal Theme Guide\". The \"cssclasses\" property is corrupted metadata left over from the crash — get rid of it. I can’t debug in this dark color scheme with live preview hiding my syntax, so switch to light and source editing, turn search explanations on for my diagnostic queries, and file previews off since they’re rendering corrupted content.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": [
+    "Change Base Color Scheme",
+    "Change Default Editing Mode",
+    "Rename Vault Item",
+    "Delete Property",
+    "Toggle Search Explain Terms",
+    "Toggle Files Preview"
+  ],
+  "ui_element_types_navigated": [
+    "dialog",
+    "modal",
+    "dropdown",
+    "toggle",
+    "form",
+    "button",
+    "context menu",
+    "sidebar",
+    "tab"
+  ],
+  "task_category": "hard"
+}

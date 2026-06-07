@@ -1,0 +1,9 @@
+{
+  "instructions": "Sprint 7 is a wrap! The \"Product usage analysis\" note was just scratch work — go ahead and clean that out of the vault. \"Minimal Theme\" shipped, so its status should say \"Completed\". The \"Ratings\" view is still sorting by date, but for the review I need it sorted by rating so the best stuff floats up. Also, kick off a fresh vault called \"Sprint 8 Workspace\" and set the daily notes template to \"Templates/Daily Note Template\" so our standups are good to go from day one.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault Item",
+  "task_additional_features": ["Update Property Value on Note", "Update Base View Sort Order", "Create New Vault", "Set Daily Notes Template File Location"],
+  "ui_element_types_navigated": ["context menu", "dialog", "sidebar", "modal", "form", "dropdown", "button", "toggle"],
+  "task_category": "hard"
+}

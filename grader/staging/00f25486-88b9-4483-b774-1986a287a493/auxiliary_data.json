@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target base file was created in the vault", "eval_function_name": "eval_base_created"},
+    {"name": "Target property was removed from the vault", "eval_function_name": "eval_property_deleted"},
+    {"name": "Templates date format was updated to target value", "eval_function_name": "eval_templates_date_format"},
+    {"name": "Search bookmark was saved with the target query", "eval_function_name": "eval_search_bookmark_created"},
+    {"name": "Default location for new notes was changed to target value", "eval_function_name": "eval_default_location_new_notes"},
+    {"name": "Properties in document display was set to target value", "eval_function_name": "eval_properties_in_document_hidden"}
+  ]
+}

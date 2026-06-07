@@ -1,0 +1,9 @@
+{
+  "instructions": "Getting ready for a deep dive into \"Product usage analysis\" this week. Prep the vault for a focused sprint — I'll need Obsidian opening to a fresh note each time, zoom at 120%, templates using \"YYYY/MM/DD\" format, and the \"tags\" property set to checkbox for tracking progress. While you're at it, put \"Quarterly benchmark of cost-per-use metrics and pricing model review\" in that note as today's session objectives.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Edit Note Content",
+  "task_additional_features": ["Change Default File to Open on Startup", "Change Zoom Level", "Change Templates Date Format", "Change Property Type"],
+  "ui_element_types_navigated": ["sidebar", "dropdown", "slider", "form", "textarea", "context menu"],
+  "task_category": "hard"
+}

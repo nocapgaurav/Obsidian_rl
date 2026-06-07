@@ -1,0 +1,9 @@
+{
+  "instructions": "Sprint 12 is wrapped and the retro is this afternoon — the vault needs some cleanup. The \"Product usage analysis\" note in Notes is stale and cluttering things up, the \"Albums\" base isn't ordered by \"rating\" which we need for the review, and there's no workspace yet for the next cycle — we need one called \"Sprint 13\". For the review session I need line numbers on, and going forward daily notes should use \"Templates/Daily Note Template\".",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault Item",
+  "task_additional_features": ["Update Base View Sort Order", "Toggle Line Numbers", "Create New Vault", "Set Daily Notes Template File Location"],
+  "ui_element_types_navigated": ["context menu", "dialog", "sidebar", "dropdown", "toggle", "modal", "button", "form"],
+  "task_category": "hard"
+}

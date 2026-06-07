@@ -1,0 +1,36 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "New vault was created with the specified name",
+      "eval_function_name": "eval_vault_created"
+    },
+    {
+      "name": "Welcome note content was updated with required onboarding information",
+      "eval_function_name": "eval_welcome_note_content"
+    },
+    {
+      "name": "Welcome note was bookmarked as a file bookmark",
+      "eval_function_name": "eval_welcome_bookmarked"
+    },
+    {
+      "name": "Daily notes new file location was set to the specified folder",
+      "eval_function_name": "eval_daily_notes_location"
+    },
+    {
+      "name": "Template folder location was set to the specified path",
+      "eval_function_name": "eval_template_folder_location"
+    },
+    {
+      "name": "Editor indent visual width was set to the specified value",
+      "eval_function_name": "eval_indent_visual_width"
+    },
+    {
+      "name": "Search collapse results setting was enabled",
+      "eval_function_name": "eval_search_collapse_results"
+    },
+    {
+      "name": "Custom hotkey binding was added for the target template command",
+      "eval_function_name": "eval_hotkey_template_insert"
+    }
+  ]
+}

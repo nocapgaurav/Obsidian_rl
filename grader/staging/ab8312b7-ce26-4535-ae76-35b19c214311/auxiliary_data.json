@@ -1,0 +1,13 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target note has the expected custom property with correct value", "eval_function_name": "eval_readme_note_type_property"},
+    {"name": "Target note body contains the expected keyword", "eval_function_name": "eval_readme_zettelkasten_content"},
+    {"name": "Target note has the expected unlinked mention promoted to wikilink", "eval_function_name": "eval_readme_obsidian_wikilink"},
+    {"name": "Target base view sort order updated to the expected field", "eval_function_name": "eval_albums_base_sort_created"},
+    {"name": "Default editing mode changed to the expected value", "eval_function_name": "eval_default_editing_mode_source"},
+    {"name": "Strict line breaks setting toggled to the expected state", "eval_function_name": "eval_strict_line_breaks_enabled"},
+    {"name": "Zoom level adjusted to the expected value", "eval_function_name": "eval_zoom_level_updated"},
+    {"name": "Search show more context setting enabled", "eval_function_name": "eval_search_show_more_context"},
+    {"name": "Custom hotkey binding created for the expected command", "eval_function_name": "eval_highlight_hotkey_bound"}
+  ]
+}

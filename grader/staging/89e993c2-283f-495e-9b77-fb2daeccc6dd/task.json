@@ -1,0 +1,9 @@
+{
+  "instructions": "We just inherited Marcus's research vault — \"Voidashi\" — and it needs to become our primary workspace. The dark scheme is painful for long reading sessions, the auto-bracket pairing keeps fighting our Markdown, there are no line numbers for citing passages, and search results barely show any surrounding context. That \"General guide\" note in the System folder is outdated junk — clean it out, add a shortcut for \"editor:toggle-bold\" since the whole team uses it, and make the quick switcher only surface files that actually exist.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Switch Active Vault",
+  "task_additional_features": ["Change Base Color Scheme", "Toggle Line Numbers", "Toggle Auto-Pair Brackets", "Toggle Search Show More Context", "Delete Vault Item", "Add Custom Hotkey Binding", "Toggle Show Existing Only"],
+  "ui_element_types_navigated": ["modal", "dropdown", "toggle", "context menu", "dialog", "sidebar", "button", "form"],
+  "task_category": "hard"
+}

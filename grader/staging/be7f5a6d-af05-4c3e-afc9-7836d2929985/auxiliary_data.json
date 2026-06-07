@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target markdown note was created in the vault", "eval_function_name": "eval_markdown_note_created"},
+    {"name": "Daily notes new file location set to the specified folder", "eval_function_name": "eval_daily_notes_location"},
+    {"name": "Templates date format updated to the requested pattern", "eval_function_name": "eval_templates_date_format"},
+    {"name": "New notes folder path set to the specified folder", "eval_function_name": "eval_new_notes_folder"},
+    {"name": "Stray property removed from the target clipping note", "eval_function_name": "eval_property_removed"},
+    {"name": "Canvas snap-to-objects toggled to the requested state", "eval_function_name": "eval_snap_to_objects"},
+    {"name": "Default view for new tabs changed to the requested mode", "eval_function_name": "eval_default_view_new_tabs"}
+  ]
+}

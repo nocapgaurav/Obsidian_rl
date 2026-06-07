@@ -1,0 +1,65 @@
+{
+  "task_type": "direct",
+
+  "techniques": {
+    "exploratory_discovery": {
+      "applied": 1,
+      "verified": 1,
+      "notes": "Agent must explore the vault structure (file explorer, settings pages, property types, base views, backlinks panel) before it can act on any of the 6 actions. No single page reveals all needed information."
+    },
+    "indirect_references": {
+      "applied": 1,
+      "verified": 1,
+      "notes": "Accent color referred to as 'brand primary', attachments folder as 'design assets should live under', sort as 'alphabetical sorting' rather than naming the UI controls or settings fields."
+    },
+    "chained_operations": {
+      "applied": 1,
+      "verified": 1,
+      "notes": "The promote-mention action requires discovering the Readme note, opening it, finding the Outgoing Links or Backlinks panel, locating the unlinked mention of Obsidian, then promoting it. The base sort requires finding the Companies base, opening it, then configuring sort."
+    },
+    "bulk_conditional": {
+      "applied": 0,
+      "attempted": 1,
+      "notes": "No natural way to partition entities into condition-action branches for this configuration-heavy workflow. Each feature targets a distinct entity type."
+    },
+    "cross_feature": {
+      "applied": 1,
+      "verified": 1,
+      "notes": "Task spans 6 distinct app sections: file explorer (canvas creation), Settings > Appearance (accent color), Settings > Files & Links (attachments folder), property context menu (property type), base view toolbar (sort), and Backlinks/Outgoing Links sidebar panel (promote mention)."
+    },
+    "disambiguation": {
+      "applied": 1,
+      "verified": 1,
+      "notes": "Companies exists as both a base file (Templates/Bases/Companies.base) and a markdown file (Categories/Companies.md). The instruction says 'Companies base' to disambiguate. Readme (vault 1) vs README (vault 2) are in different vaults; only active vault is visible."
+    },
+    "non_obvious_paths": {
+      "applied": 1,
+      "verified": 1,
+      "notes": "Accent color is behind Settings > Appearance. Attachments folder is behind Settings > Files & Links. Property type change requires right-click context menu on a property. Promoting unlinked mentions requires the Outgoing Links sidebar panel. Starting URL is / which is away from all target pages."
+    },
+    "state_dependent_logic": {
+      "applied": 1,
+      "verified": 1,
+      "notes": "Agent must read current cssclasses property type (list) to know it needs changing to tags. Must read Readme content to find the plain-text Obsidian mention. Must inspect Companies base view to see it lacks sort configuration."
+    }
+  },
+  "techniques_applied": 7,
+  "techniques_verified": 7,
+
+  "grader_validation": {
+    "eval_canvas_created": 0.0,
+    "eval_accent_color_set": 0.0,
+    "eval_attachments_folder_set": 0.0,
+    "eval_property_type_changed": 0.0,
+    "eval_base_sort_updated": 0.0,
+    "eval_mention_promoted": 0.0,
+    "all_initially_zero": 1,
+    "reward": 0.0
+  },
+
+  "starting_url": {
+    "url": "/",
+    "status_code": 200,
+    "valid": 1
+  }
+}

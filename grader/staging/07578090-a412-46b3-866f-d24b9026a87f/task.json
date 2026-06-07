@@ -1,0 +1,9 @@
+{
+  "instructions": "Yesterday's team sync decided we're moving to the \"Voidashi\" vault as our primary workspace — before the cutover, get the Kepano vault cleaned up: the \"cssclasses\" property doesn't match our naming convention and should be \"styles\", and the \"Product usage analysis\" note got filed with working notes but it's clearly reference material. Once you've made the switch, set up a \"Team Resources\" bookmark group and standardize the editor: source mode, standard Markdown links, no editing mode indicator in the status bar.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Switch Active Vault",
+  "task_additional_features": ["Rename Property", "Move Vault Item to Different Folder", "Create Bookmark Group", "Change Default Editing Mode", "Toggle Use Wikilinks", "Toggle Show Editing Mode in Status Bar"],
+  "ui_element_types_navigated": ["sidebar", "dialog", "modal", "dropdown", "toggle", "button", "context menu"],
+  "task_category": "hard"
+}

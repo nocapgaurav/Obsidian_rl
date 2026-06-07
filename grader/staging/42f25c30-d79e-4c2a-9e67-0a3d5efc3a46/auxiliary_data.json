@@ -1,0 +1,12 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was deleted from the vault list", "eval_function_name": "eval_vault_deleted"},
+    {"name": "Target property type was changed to the expected type", "eval_function_name": "eval_property_type_changed"},
+    {"name": "Target base view result limit was set to the expected value", "eval_function_name": "eval_base_view_limit_set"},
+    {"name": "Daily notes template file location was set to the expected path", "eval_function_name": "eval_daily_notes_template_set"},
+    {"name": "Accent color was changed to the expected value", "eval_function_name": "eval_accent_color_changed"},
+    {"name": "Default view for new tabs was changed to the expected mode", "eval_function_name": "eval_default_view_new_tabs"},
+    {"name": "Search show more context was toggled to the expected state", "eval_function_name": "eval_search_show_more_context"},
+    {"name": "Quick switcher show existing only was toggled to the expected state", "eval_function_name": "eval_quick_switcher_show_existing_only"}
+  ]
+}

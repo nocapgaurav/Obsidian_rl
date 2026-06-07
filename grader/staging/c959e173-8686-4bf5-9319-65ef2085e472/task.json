@@ -1,0 +1,9 @@
+{
+  "instructions": "We're walking the Munich team through our vault on the conference room projector tomorrow — zoom should be \"125\", text needs to run full-width, and those bookmark preview popups will be distracting so get rid of them. They use spaces for indentation and \"DD/MM/YYYY\" for dates in their templates, so match our vault to that, and have it open to a new note each time. Also put \"Q3 cost-per-use benchmarks for Munich team review\" in the \"Product usage analysis\" note so it's ready for them.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Change Zoom Level",
+  "task_additional_features": ["Toggle Readable Line Length", "Toggle Bookmarks Preview", "Toggle Indent Using Tabs", "Change Default File to Open on Startup", "Change Templates Date Format", "Edit Note Content"],
+  "ui_element_types_navigated": ["sidebar", "toggle", "dropdown", "slider", "textarea", "form", "tab"],
+  "task_category": "hard"
+}

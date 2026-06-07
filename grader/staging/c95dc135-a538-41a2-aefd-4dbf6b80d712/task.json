@@ -1,0 +1,22 @@
+{
+  "instructions": "We're transitioning the vault for the BEACON trial — the landing page in the dashboard section still has its generic import name, please rename it to \"BEACON Trial Dashboard\". The \"cssclasses\" property carried over from the pilot protocol and needs to go vault-wide. Set daily notes to save under \"Daily\", turn on line numbers and more context in search results for the team, and change the accent color to \"#E63946\" for our study branding.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault Item",
+  "task_additional_features": [
+    "Delete Property",
+    "Set Daily Notes New File Location",
+    "Toggle Line Numbers",
+    "Toggle Search Show More Context",
+    "Change Accent Color"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "dialog",
+    "toggle",
+    "form",
+    "color picker"
+  ],
+  "task_category": "hard"
+}

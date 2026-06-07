@@ -1,0 +1,9 @@
+{
+  "instructions": "Weekend project: I'm starting a vault-wide property audit. Set me up with a sandbox vault called \"Property Audit\" for testing, and switch the editor to show frontmatter in source mode so I can read raw YAML. The \"rating\" on \"Bass on Top\" is disputed — strip it out, group the \"All\" view in the \"Movies\" base by \"genre\" to catch tagging gaps, and add \"Property audit in progress - reviewing all rating fields for consistency\" to \"Product usage analysis\".",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Remove Property from Note",
+  "task_additional_features": ["Create New Vault", "Change Properties in Document Display", "Set Base View Group By", "Edit Note Content"],
+  "ui_element_types_navigated": ["modal", "form", "button", "sidebar", "dropdown", "context menu", "textarea", "popover"],
+  "task_category": "hard"
+}

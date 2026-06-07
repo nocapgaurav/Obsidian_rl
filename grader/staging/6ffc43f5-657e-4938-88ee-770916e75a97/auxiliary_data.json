@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target folder was created in the vault", "eval_function_name": "eval_folder_created"},
+    {"name": "Target property was renamed to the new descriptive name", "eval_function_name": "eval_property_renamed"},
+    {"name": "Properties in document display was changed to the expected mode", "eval_function_name": "eval_properties_in_document_hidden"},
+    {"name": "Search collapse results toggle was set to the expected state", "eval_function_name": "eval_search_collapse_results"},
+    {"name": "Templates time format was updated to the expected value", "eval_function_name": "eval_templates_time_format"},
+    {"name": "Bookmarks preview toggle was set to the expected state", "eval_function_name": "eval_bookmarks_preview_disabled"},
+    {"name": "Search/backlinks/outgoing preview toggle was set to the expected state", "eval_function_name": "eval_search_backlinks_preview_disabled"}
+  ]
+}

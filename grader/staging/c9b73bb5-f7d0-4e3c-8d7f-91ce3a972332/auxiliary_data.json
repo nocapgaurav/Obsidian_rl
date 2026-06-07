@@ -1,0 +1,32 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target bookmark group was created with the expected name",
+      "eval_function_name": "eval_bookmark_group_created"
+    },
+    {
+      "name": "Default view for new tabs set to the intended mode",
+      "eval_function_name": "eval_default_view_reading"
+    },
+    {
+      "name": "Daily notes file location configured to the target folder",
+      "eval_function_name": "eval_daily_notes_location"
+    },
+    {
+      "name": "Template folder location configured to the target path",
+      "eval_function_name": "eval_template_folder_location"
+    },
+    {
+      "name": "Base view result limit set on the target view to the expected count",
+      "eval_function_name": "eval_base_view_limit"
+    },
+    {
+      "name": "Target property added to the dashboard note",
+      "eval_function_name": "eval_property_added"
+    },
+    {
+      "name": "Target vault item was deleted from the vault",
+      "eval_function_name": "eval_vault_item_deleted"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target property was renamed to the standardized term", "eval_function_name": "eval_property_renamed"},
+    {"name": "Target column is visible in the specified base view", "eval_function_name": "eval_base_column_visible"},
+    {"name": "Target canvas file was created in the vault", "eval_function_name": "eval_canvas_created"},
+    {"name": "Default attachment location updated to the expected value", "eval_function_name": "eval_attachment_location"},
+    {"name": "Search explain terms setting is enabled", "eval_function_name": "eval_search_explain_terms"},
+    {"name": "Automatic updates setting is disabled", "eval_function_name": "eval_auto_updates_disabled"}
+  ]
+}

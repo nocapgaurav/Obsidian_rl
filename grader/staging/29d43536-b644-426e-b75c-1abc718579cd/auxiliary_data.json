@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target archived vault was removed", "eval_function_name": "eval_vault_deleted"},
+    {"name": "Default view for new tabs set to the expected mode", "eval_function_name": "eval_default_view_reading"},
+    {"name": "Automatic updates setting toggled to the expected state", "eval_function_name": "eval_auto_updates_disabled"},
+    {"name": "Target property type changed to the expected value", "eval_function_name": "eval_property_type_changed"},
+    {"name": "Target bookmark group was created with the expected name", "eval_function_name": "eval_bookmark_group_created"},
+    {"name": "Target note content updated with handover information", "eval_function_name": "eval_readme_content_updated"}
+  ]
+}

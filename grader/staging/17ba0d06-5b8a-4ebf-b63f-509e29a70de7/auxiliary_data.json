@@ -1,0 +1,12 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target scratch note at root was deleted", "eval_function_name": "eval_scratch_note_deleted"},
+    {"name": "Target bookmark group was created with expected name", "eval_function_name": "eval_bookmark_group_created"},
+    {"name": "Daily notes file location set to expected folder", "eval_function_name": "eval_daily_notes_location"},
+    {"name": "Template folder location set to expected folder", "eval_function_name": "eval_template_folder"},
+    {"name": "Default view for new tabs set to expected mode", "eval_function_name": "eval_default_view_reading"},
+    {"name": "Properties in document display set to expected value", "eval_function_name": "eval_properties_display"},
+    {"name": "Canvas snap to grid toggled to expected state", "eval_function_name": "eval_snap_to_grid"},
+    {"name": "Target property added to the specified note", "eval_function_name": "eval_review_status_property"}
+  ]
+}

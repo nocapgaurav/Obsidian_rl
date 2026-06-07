@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm making the jump to video production, so let's reshape the vault accordingly. The \"Voidashi\" vault should now be \"Vidify Studio\", and I need an \"Episode Storyboard\" canvas for mapping out episodes visually. On the Shows base, the \"All\" view is missing \"cast\" — I need that for production notes. The \"status\" property on \"Buy wisely\" is blog-era leftovers that should go, the templates time format needs to be \"hh:mm A\" for our production schedule, and new attachments should be stored in a subfolder under the current folder.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Canvas File",
+  "task_additional_features": ["Rename Vault", "Update Base View Columns", "Remove Property from Note", "Change Templates Time Format", "Change Default Location for New Attachments"],
+  "ui_element_types_navigated": ["context menu", "sidebar", "form", "dropdown", "modal", "tab", "toggle"],
+  "task_category": "hard"
+}

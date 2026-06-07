@@ -1,0 +1,32 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target base file was created with the correct name and kind",
+      "eval_function_name": "eval_base_file_created"
+    },
+    {
+      "name": "Font size was changed to the requested value",
+      "eval_function_name": "eval_font_size_changed"
+    },
+    {
+      "name": "Attachments folder path was set to the specified directory",
+      "eval_function_name": "eval_attachments_folder_set"
+    },
+    {
+      "name": "Target property type was changed to the requested type",
+      "eval_function_name": "eval_property_type_changed"
+    },
+    {
+      "name": "Target base view result limit was set to the specified value",
+      "eval_function_name": "eval_base_view_limit_set"
+    },
+    {
+      "name": "Canvas snap-to-objects setting was toggled to the expected state",
+      "eval_function_name": "eval_snap_to_objects_disabled"
+    },
+    {
+      "name": "Auto-pair markdown syntax setting was toggled to the expected state",
+      "eval_function_name": "eval_auto_pair_markdown_disabled"
+    }
+  ]
+}

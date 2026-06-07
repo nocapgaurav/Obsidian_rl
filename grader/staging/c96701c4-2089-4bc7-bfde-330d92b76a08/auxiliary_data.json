@@ -1,0 +1,36 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target vault renamed to expected production hub name",
+      "eval_function_name": "eval_vault_renamed"
+    },
+    {
+      "name": "Canvas file created with expected planning board name",
+      "eval_function_name": "eval_canvas_created"
+    },
+    {
+      "name": "File bookmark created for the target episodes page",
+      "eval_function_name": "eval_file_bookmarked"
+    },
+    {
+      "name": "Target property renamed from abbreviation to full name",
+      "eval_function_name": "eval_property_renamed"
+    },
+    {
+      "name": "Accent color changed to expected brand hex value",
+      "eval_function_name": "eval_accent_color"
+    },
+    {
+      "name": "Daily notes template path set to expected template file",
+      "eval_function_name": "eval_daily_notes_template"
+    },
+    {
+      "name": "Default attachment location changed to co-locate with source files",
+      "eval_function_name": "eval_attachment_location"
+    },
+    {
+      "name": "Search collapse results toggled to enabled state",
+      "eval_function_name": "eval_search_collapse"
+    }
+  ]
+}

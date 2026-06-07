@@ -1,0 +1,25 @@
+{
+  "instructions": "I'm kicking off my Arabic comparative literature project and this vault needs proper bilingual support — please get it configured. I'll need right-to-left text support, a \"Source Materials\" base file for tracking references, the search \"bilingual corpus\" saved as a bookmark, attachments going to \"Research/Attachments\", only existing files in the quick switcher, and no tab title bar so I have more vertical space. Also the \"Readme\" note mentions \"Obsidian\" without a wikilink — please fix that.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Toggle Right-to-Left (RTL)",
+  "task_additional_features": [
+    "Create Base File",
+    "Create Search Bookmark",
+    "Toggle Tab Title Bar",
+    "Set Attachments Folder Path",
+    "Toggle Show Existing Only",
+    "Promote Unlinked Mention to Wikilink"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "toggle",
+    "form",
+    "button",
+    "modal",
+    "dropdown",
+    "textarea"
+  ],
+  "task_category": "hard"
+}

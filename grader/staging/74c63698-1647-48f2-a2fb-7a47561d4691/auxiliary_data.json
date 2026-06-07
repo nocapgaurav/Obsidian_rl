@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target note has a file bookmark created for it", "eval_function_name": "eval_file_bookmark_created"},
+    {"name": "Template folder location set to the specified path", "eval_function_name": "eval_template_folder_set"},
+    {"name": "Target property has been deleted from the vault", "eval_function_name": "eval_property_deleted"},
+    {"name": "Target hotkey binding has been removed", "eval_function_name": "eval_hotkey_binding_removed"},
+    {"name": "Default attachment location changed to the intended setting", "eval_function_name": "eval_attachment_location_set"},
+    {"name": "Quick switcher restricted to show existing files only", "eval_function_name": "eval_show_existing_only_enabled"},
+    {"name": "Reading view preview has been enabled", "eval_function_name": "eval_reading_view_preview_enabled"}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "instructions": "I'm starting my novel \"The Amber Horizon\" and need the vault that isn't currently in use renamed to match — that'll be my dedicated writing space. For the mood, the accent color should be \"#e07a5f\", and strict line breaks should be on since I want my dialogue formatting locked in exactly as I type it. Also need a \"Lore References\" bookmark group for my worldbuilding notes, an \"Act I\" folder to begin structuring the manuscript, and templates set to pull from \"Templates\" so character sheets are a click away.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": [
+    "Create Folder",
+    "Create Bookmark Group",
+    "Set Template Folder Location",
+    "Change Accent Color",
+    "Toggle Strict Line Breaks"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "modal",
+    "toggle",
+    "color picker",
+    "form",
+    "button"
+  ],
+  "task_category": "hard"
+}

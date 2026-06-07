@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm starting a \"2026 Resolutions\" initiative and want my backup vault to be the home for it — call it \"2026 Resolutions\", give it a \"#00b386\" accent, and create a \"2026 Resolution Overview\" note to kick things off. The \"Minimal Theme\" project is finished so it should reflect completed status, and I need a saved search bookmark for \"tag:#resolution\" to track everything. Also, new notes should go next to whatever file I'm working in, and reading view page previews should be on.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": ["Change Accent Color", "Create Markdown Note", "Update Property Value on Note", "Create Search Bookmark", "Change Default Location for New Notes", "Toggle Reading View Preview"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "form", "toggle", "dropdown", "color picker", "button", "tab"],
+  "task_category": "hard"
+}

@@ -1,0 +1,9 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault renamed to the paper title", "eval_function_name": "eval_vault_renamed"},
+    {"name": "Base file created with the specified name for source tracking", "eval_function_name": "eval_base_file_created"},
+    {"name": "Search bookmark saved with the target query", "eval_function_name": "eval_search_bookmark_created"},
+    {"name": "Wikilinks setting toggled to use standard Markdown links", "eval_function_name": "eval_wikilinks_disabled"},
+    {"name": "Templates date format updated to the specified format", "eval_function_name": "eval_date_format_changed"}
+  ]
+}

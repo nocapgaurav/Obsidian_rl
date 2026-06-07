@@ -1,0 +1,9 @@
+{
+  "instructions": "The team transition is wrapping up — \"Voidashi\" is archived and should go, and the main vault needs to be handover-ready for the new hire next week who should browse in reading mode by default with auto-updates off during transition. The \"aliases\" property works better as tags for categorization, there should be a \"Handover Resources\" group in the bookmarks, and the Readme should mention the transfer — something like \"This vault has been transferred to new ownership. Contact the platform team for questions about existing notes.\"",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault",
+  "task_additional_features": ["Change Default View for New Tabs", "Toggle Automatic Updates", "Change Property Type", "Create Bookmark Group", "Edit Note Content"],
+  "ui_element_types_navigated": ["sidebar", "modal", "dropdown", "toggle", "button", "context menu", "textarea", "dialog"],
+  "task_category": "hard"
+}

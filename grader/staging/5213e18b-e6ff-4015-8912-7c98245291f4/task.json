@@ -1,0 +1,28 @@
+{
+  "instructions": "We got the green light for the international documentation project — spin up a vault called \"Global Projects\" for the global team. Half our contributors write right-to-left, attachments should live in the \"Same folder as current file\" to keep translations organized, the team can't stand auto-pair brackets, and the zoom needs to be at 150% since we'll be screensharing every standup. We also need a \"Document Tracker\" base for the multilingual catalog, a \"language\" property on the note at the vault root, snap-to-grid on the canvas for the project map, and more context in search results for cross-language reference hunting.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": [
+    "Change Default Location for New Attachments",
+    "Toggle Right-to-Left (RTL)",
+    "Toggle Auto-Pair Brackets",
+    "Change Zoom Level",
+    "Create Base File",
+    "Add Property to Note",
+    "Toggle Snap to Grid",
+    "Toggle Search Show More Context"
+  ],
+  "ui_element_types_navigated": [
+    "modal",
+    "sidebar",
+    "dropdown",
+    "toggle",
+    "slider",
+    "button",
+    "form",
+    "context menu",
+    "dialog"
+  ],
+  "task_category": "hard"
+}

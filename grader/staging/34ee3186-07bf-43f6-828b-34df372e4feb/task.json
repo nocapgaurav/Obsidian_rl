@@ -1,0 +1,25 @@
+{
+  "instructions": "I'm starting my Arabic comparative literature thesis and this vault isn't ready for bilingual work — it needs right-to-left text support, tab-based indentation for mixed scripts, tab header previews on, and the tab title bar gone for more space. Set up a base file called \"Research Sources\" for tracking sources, bookmark \"تحليل أدبي مقارن\" as a search query, point attachments to \"Research/Attachments\", and the \"Kevin Kelly\" reference note has a plain-text \"Podcast episodes\" mention that should be a proper wikilink.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Base File",
+  "task_additional_features": [
+    "Create Search Bookmark",
+    "Toggle Right-to-Left (RTL)",
+    "Toggle Indent Using Tabs",
+    "Promote Unlinked Mention to Wikilink",
+    "Set Attachments Folder Path",
+    "Toggle Tab Title Bar",
+    "Toggle Tab Header Preview"
+  ],
+  "ui_element_types_navigated": [
+    "context menu",
+    "sidebar",
+    "dialog",
+    "form",
+    "toggle",
+    "button",
+    "tab"
+  ],
+  "task_category": "hard"
+}

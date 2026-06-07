@@ -1,0 +1,24 @@
+{
+  "instructions": "Sprint 12 just wrapped and we're switching to review mode — we need a \"Sprint 12 Retrospective\" note under Notes for the team debrief, and daily notes should be pointing at \"Templates/Daily Note Template\" for retro standups. Workspace needs to be set for review: new tabs in reading view, search results collapsed, indents at 2 spaces, and template time format \"HH:mm:ss\" for precise timestamps. The \"Blade Runner\" reference should have its rating at \"9\" after last week's re-evaluation.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Markdown Note",
+  "task_additional_features": [
+    "Update Property Value on Note",
+    "Set Daily Notes Template File Location",
+    "Change Default View for New Tabs",
+    "Toggle Search Collapse Results",
+    "Change Indent Visual Width",
+    "Change Templates Time Format"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "form",
+    "dropdown",
+    "toggle",
+    "slider",
+    "tab"
+  ],
+  "task_category": "hard"
+}

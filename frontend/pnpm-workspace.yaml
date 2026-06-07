@@ -1,0 +1,2 @@
+patchedDependencies:
+  '@tiptap/react@3.23.5': patches/@tiptap__react@3.23.5.patch

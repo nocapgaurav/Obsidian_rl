@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target markdown note was created in the vault", "eval_function_name": "eval_markdown_note_created"},
+    {"name": "Daily notes file location was set to the intended folder", "eval_function_name": "eval_daily_notes_location"},
+    {"name": "Templates date format was changed to the intended format string", "eval_function_name": "eval_templates_date_format"},
+    {"name": "New notes default folder path was set to the intended folder", "eval_function_name": "eval_new_notes_folder"},
+    {"name": "Target property was removed from the specified note", "eval_function_name": "eval_property_removed"},
+    {"name": "Default view for new tabs was changed to the intended mode", "eval_function_name": "eval_default_view_new_tabs"},
+    {"name": "Canvas snap-to-objects setting was disabled", "eval_function_name": "eval_snap_to_objects_disabled"}
+  ]
+}

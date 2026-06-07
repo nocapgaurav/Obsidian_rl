@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was removed from the system", "eval_function_name": "eval_vault_deleted"},
+    {"name": "Target vault item was moved to the correct folder", "eval_function_name": "eval_vault_item_moved"},
+    {"name": "Target file was bookmarked for quick access", "eval_function_name": "eval_file_bookmark_created"},
+    {"name": "Target property was renamed to the new convention name", "eval_function_name": "eval_property_renamed"},
+    {"name": "Accent color was updated to the specified value", "eval_function_name": "eval_accent_color_changed"},
+    {"name": "Default file to open on startup was changed to the expected option", "eval_function_name": "eval_default_file_to_open_changed"}
+  ]
+}

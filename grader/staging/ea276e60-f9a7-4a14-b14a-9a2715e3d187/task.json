@@ -1,0 +1,16 @@
+{
+  "instructions": "The comparative lit seminar vault needs configuring — set up a \"Citation Index\" base file for tracking sources, a search bookmark for \"kyoto temple references\", and route all scans to \"Academic/Scans\". Editor-side, right-to-left support needs to be on for the Arabic texts, the tab title bar should go, and the quick switcher should only surface existing files. Also, the \"Kyoto\" reference note mentions \"Trips\" without linking it — fix that.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Base File",
+  "task_additional_features": [
+    "Create Search Bookmark",
+    "Toggle Right-to-Left (RTL)",
+    "Toggle Tab Title Bar",
+    "Set Attachments Folder Path",
+    "Promote Unlinked Mention to Wikilink",
+    "Toggle Show Existing Only"
+  ],
+  "ui_element_types_navigated": ["context menu", "sidebar", "form", "toggle", "button", "modal", "dropdown", "tab"],
+  "task_category": "hard"
+}

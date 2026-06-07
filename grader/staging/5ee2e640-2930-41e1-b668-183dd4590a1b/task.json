@@ -1,0 +1,9 @@
+{
+  "instructions": "The team that was using the inactive vault just got dissolved — it has no business being here anymore. In Kepano, \"Product usage analysis\" is under \"Notes\" but belongs in \"References\", and I need the person from the meeting on September 12, 2023 bookmarked for quick access. The \"Projects\" base should be grouped by \"status\", our new team color is \"#a855f7\", and I'd like the vault to always open to a fresh note.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault",
+  "task_additional_features": ["Move Vault Item to Different Folder", "Create File Bookmark", "Set Base View Group By", "Change Accent Color", "Change Default File to Open on Startup"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "dialog", "dropdown", "color picker", "toggle"],
+  "task_category": "hard"
+}

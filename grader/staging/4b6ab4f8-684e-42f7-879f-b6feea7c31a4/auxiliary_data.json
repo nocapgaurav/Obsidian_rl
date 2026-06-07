@@ -1,0 +1,12 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was activated", "eval_function_name": "eval_vault_switched"},
+    {"name": "Base color scheme changed to target value", "eval_function_name": "eval_color_scheme_light"},
+    {"name": "Line numbers enabled in editor settings", "eval_function_name": "eval_line_numbers_enabled"},
+    {"name": "Auto-pair brackets disabled in editor settings", "eval_function_name": "eval_auto_pair_brackets_disabled"},
+    {"name": "Graph view preview disabled in page preview settings", "eval_function_name": "eval_graph_view_preview_disabled"},
+    {"name": "Target vault item was deleted", "eval_function_name": "eval_template_item_deleted"},
+    {"name": "Quick switcher restricted to existing files only", "eval_function_name": "eval_show_existing_only_enabled"},
+    {"name": "Search context display expanded", "eval_function_name": "eval_search_show_more_context_enabled"}
+  ]
+}

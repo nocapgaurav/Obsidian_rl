@@ -1,0 +1,9 @@
+{
+  "instructions": "We've moved our template workflow to \"03 - Meta/Templates\" with daily entries based on \"03 - Meta/Templates/(TEMPLATE) Daily\", but the vault settings still point to the old defaults — get those aligned. The \"Table\" view in \"Templates/Bases/Templates.base\" is way too noisy without any result limit, 10 entries is plenty. I also need raw source mode for properties and line numbers visible for debugging template syntax.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Set Template Folder Location",
+  "task_additional_features": ["Set Daily Notes Template File Location", "Set Base View Result Limit", "Change Properties in Document Display", "Toggle Line Numbers"],
+  "ui_element_types_navigated": ["sidebar", "form", "toggle", "dropdown", "button", "modal"],
+  "task_category": "hard"
+}

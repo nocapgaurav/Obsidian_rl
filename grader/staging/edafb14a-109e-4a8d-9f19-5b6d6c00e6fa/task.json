@@ -1,0 +1,9 @@
+{
+  "instructions": "A colleague recently left and we need to take over their research vault — please get it set up for our team. I like a light color scheme with line numbers showing so we can reference passages in discussions, and that auto-bracket pairing drives me crazy so it needs to go. The quick switcher should only surface existing files so nobody accidentally creates stubs, and the \"(TEMPLATE) Review\" doc in the templates folder is outdated — just clean it out.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Switch Active Vault",
+  "task_additional_features": ["Change Base Color Scheme", "Toggle Line Numbers", "Toggle Auto-Pair Brackets", "Toggle Show Existing Only", "Delete Vault Item"],
+  "ui_element_types_navigated": ["modal", "sidebar", "dropdown", "toggle", "context menu", "button", "dialog"],
+  "task_category": "hard"
+}

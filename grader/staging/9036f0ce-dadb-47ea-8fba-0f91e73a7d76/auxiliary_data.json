@@ -1,0 +1,24 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target vault item moved to the correct folder",
+      "eval_function_name": "eval_vault_item_moved"
+    },
+    {
+      "name": "Template folder location set to the specified path",
+      "eval_function_name": "eval_templates_folder"
+    },
+    {
+      "name": "Font size set to the team-agreed value",
+      "eval_function_name": "eval_font_size"
+    },
+    {
+      "name": "Search collapse results toggled to the expected state",
+      "eval_function_name": "eval_search_collapse_results"
+    },
+    {
+      "name": "Properties in document display set to the intended mode",
+      "eval_function_name": "eval_properties_in_document"
+    }
+  ]
+}

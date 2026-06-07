@@ -1,0 +1,9 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target note moved to the correct folder", "eval_function_name": "eval_vault_item_moved"},
+    {"name": "Erroneous property removed from target note", "eval_function_name": "eval_property_removed"},
+    {"name": "Unlinked mention promoted to wikilink in target article", "eval_function_name": "eval_mention_promoted"},
+    {"name": "Diagnostic column added to target base view", "eval_function_name": "eval_base_column_visible"},
+    {"name": "Search bookmark created with the specified query", "eval_function_name": "eval_search_bookmark_created"}
+  ]
+}

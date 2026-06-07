@@ -1,0 +1,17 @@
+{
+  "instructions": "My vault is way too noisy for focused work — the bookmarks and search/backlinks/outgoing hover previews keep distracting me, note properties are cluttering every page, and search results are all expanded taking up too much space, so please clean all that up. Canvas objects shouldn’t be snapping to each other either — I need free placement. I also need a \"Brainstorm Outputs\" folder for my session notes, the property with the shortest name should be \"topics\" now, and timestamps should follow the \"hh:mm A\" format.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Property",
+  "task_additional_features": [
+    "Toggle Bookmarks Preview",
+    "Toggle Search/Backlinks/Outgoing Preview",
+    "Change Properties in Document Display",
+    "Toggle Search Collapse Results",
+    "Toggle Snap to Objects",
+    "Create Folder",
+    "Change Templates Time Format"
+  ],
+  "ui_element_types_navigated": ["dialog", "toggle", "dropdown", "text input", "context menu", "modal", "sidebar"],
+  "task_category": "hard"
+}

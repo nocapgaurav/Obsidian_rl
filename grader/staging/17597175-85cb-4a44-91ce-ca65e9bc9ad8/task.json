@@ -1,0 +1,25 @@
+{
+  "instructions": "We're setting up Obsidian as the ops team's shared knowledge base — we need a vault called \"Ops Handbook\", and that \"Untitled\" placeholder note should be \"Quick Start Guide\" going forward. The \"aliases\" property should be tags instead of a list for multi-classification, editor font size should be \"14\" with line numbers visible, auto-updates off so we don't get any surprises mid-sprint, and we need a search bookmark for \"deployment checklist\" so the team can pull up deploy procedures fast.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": [
+    "Rename Vault Item",
+    "Change Property Type",
+    "Change Font Size",
+    "Toggle Line Numbers",
+    "Toggle Automatic Updates",
+    "Create Search Bookmark"
+  ],
+  "ui_element_types_navigated": [
+    "modal",
+    "form",
+    "context menu",
+    "sidebar",
+    "toggle",
+    "slider",
+    "dropdown",
+    "button"
+  ],
+  "task_category": "hard"
+}

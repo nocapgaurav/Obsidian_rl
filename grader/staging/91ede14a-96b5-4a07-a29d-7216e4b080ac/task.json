@@ -1,0 +1,25 @@
+{
+  "instructions": "Our competitive intel workspace needs some love before the strategy review — in the Kepano vault, \"Product usage analysis\" is misfiled under Notes when it's really reference material, and the \"Companies\" overview needs to be bookmarked for one-click access. The \"Obsidian\" note is missing its \"market_segment\" property — should be \"Productivity Tools\" — and make sure \"competitive landscape\" is in our search history so we can rerun that query. Last thing: switch over to \"Voidashi\" for the analysis build and kill the ribbon and canvas grid snapping — I want a clean freeform workspace.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Move Vault Item to Different Folder",
+  "task_additional_features": [
+    "Create File Bookmark",
+    "Add Property to Note",
+    "Add Search History Entry",
+    "Switch Active Vault",
+    "Toggle Snap to Grid",
+    "Toggle Show Ribbon"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "modal",
+    "toggle",
+    "button",
+    "settings panel",
+    "form",
+    "dropdown"
+  ],
+  "task_category": "hard"
+}

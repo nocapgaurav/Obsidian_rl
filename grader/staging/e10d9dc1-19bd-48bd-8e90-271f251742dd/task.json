@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm starting the competitive intel deep dive — we'll be operating out of the \"Voidashi\" vault. The \"Product usage analysis\" note is misplaced, it belongs in \"References\". Our primary hub is the \"Obsidian\" company note — it should always be one click away and it's missing a \"market_segment\" property (should be \"PKM Tools\"). I want \"competitive landscape\" in my search history for quick re-access. The \"Companies\" view is way too noisy — cap it at 10. And lose the ribbon, I need a clean workspace.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Move Vault Item to Different Folder",
+  "task_additional_features": ["Create File Bookmark", "Add Property to Note", "Add Search History Entry", "Switch Active Vault", "Set Base View Result Limit", "Toggle Show Ribbon"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "form", "dropdown", "toggle", "button", "dialog"],
+  "task_category": "hard"
+}

@@ -1,0 +1,9 @@
+{
+  "instructions": "Happy Q3! We need to prep the workspace for the new quarter — the inactive vault should be \"Voidashi Q3 2026\", and we need a \"Q3 2026 Goals\" planning doc. For the transition, new notes should default to \"Notes\", templates should follow \"DD/MM/YYYY\", we need 150% zoom for the kickoff presentation, and search results should be collapsed for scanning historical notes.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": ["Create Markdown Note", "Set New Notes Folder Path", "Change Templates Date Format", "Change Zoom Level", "Toggle Search Collapse Results"],
+  "ui_element_types_navigated": ["modal", "sidebar", "context menu", "toggle", "slider", "text input", "dropdown", "button"],
+  "task_category": "hard"
+}

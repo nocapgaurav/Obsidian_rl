@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target base file was created with expected name", "eval_function_name": "eval_base_created"},
+    {"name": "Target base view group by property was set correctly", "eval_function_name": "eval_base_group_by_set"},
+    {"name": "Target property was renamed to expected new name", "eval_function_name": "eval_property_renamed"},
+    {"name": "Template folder location was set to expected path", "eval_function_name": "eval_templates_folder"},
+    {"name": "Font size was changed to expected value", "eval_function_name": "eval_font_size"},
+    {"name": "Wikilinks setting was toggled to expected state", "eval_function_name": "eval_use_wikilinks"}
+  ]
+}

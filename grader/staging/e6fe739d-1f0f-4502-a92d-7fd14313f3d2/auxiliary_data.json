@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was removed from the workspace", "eval_function_name": "eval_vault_deleted"},
+    {"name": "Target base file was created in the correct location", "eval_function_name": "eval_base_created"},
+    {"name": "Target property was removed from the registry", "eval_function_name": "eval_property_deleted"},
+    {"name": "New notes folder path was set to the expected value", "eval_function_name": "eval_new_notes_folder"},
+    {"name": "Right-to-left text direction was enabled in editor settings", "eval_function_name": "eval_rtl_enabled"},
+    {"name": "Indent visual width was set to the expected value", "eval_function_name": "eval_indent_width_set"}
+  ]
+}

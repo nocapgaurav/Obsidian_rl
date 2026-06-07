@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target base file was created with the correct name", "eval_function_name": "eval_base_file_created"},
+    {"name": "Search bookmark was created with the correct query", "eval_function_name": "eval_search_bookmark_created"},
+    {"name": "Attachments folder path was set to the expected value", "eval_function_name": "eval_attachments_folder_set"},
+    {"name": "Right-to-left editor setting was enabled", "eval_function_name": "eval_rtl_enabled"},
+    {"name": "Tab title bar was hidden", "eval_function_name": "eval_tab_title_bar_hidden"},
+    {"name": "Quick switcher was set to show existing files only", "eval_function_name": "eval_show_existing_only"},
+    {"name": "Unlinked mention in the target note was promoted to a wikilink", "eval_function_name": "eval_mention_promoted"}
+  ]
+}

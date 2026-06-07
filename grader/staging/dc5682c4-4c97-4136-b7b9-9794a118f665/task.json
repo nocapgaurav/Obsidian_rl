@@ -1,0 +1,26 @@
+{
+  "instructions": "I'm prepping for my CloudNativeCon talk on \"Kubernetes Autoscaling\" and need this vault dialed in for focused work. I'll need a canvas called \"Talk Outline\" in \"03 - Meta\" for my slide layout, the talk topic in my search history, and the \"Templates\" folder set as the template source with \"templates:insert\" on a hotkey. The editor should feel clean and minimal — no heading banners, no indent lines, and new tabs shouldn't steal focus — and any new notes I create should land in the same folder as the file I'm currently editing.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Canvas File",
+  "task_additional_features": [
+    "Add Search History Entry",
+    "Set Template Folder Location",
+    "Add Custom Hotkey Binding",
+    "Change Default Location for New Notes",
+    "Toggle Inline Title",
+    "Toggle Indentation Guides",
+    "Toggle Always Focus New Tabs"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "dialog",
+    "form",
+    "toggle",
+    "dropdown",
+    "button",
+    "tab"
+  ],
+  "task_category": "hard"
+}

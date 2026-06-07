@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm going all-in on building a second brain — the spare vault should be \"Cortex\", with a \"Capture Log\" base file for incoming material and an \"Evergreen Notes\" bookmark group for go-to references. The setup needs templates from \"Templates\", daily notes going into \"Daily\", source mode editing, 80% zoom, and a daily note as the startup view.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": ["Create Base File", "Create Bookmark Group", "Set Template Folder Location", "Set Daily Notes New File Location", "Change Default Editing Mode", "Change Zoom Level", "Change Default File to Open on Startup"],
+  "ui_element_types_navigated": ["context menu", "sidebar", "modal", "form", "dropdown", "slider", "button"],
+  "task_category": "hard"
+}

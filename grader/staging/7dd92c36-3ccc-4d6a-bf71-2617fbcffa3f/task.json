@@ -1,0 +1,9 @@
+{
+  "instructions": "Hey, we got the green light to spin up \"Platform Engineering\" as our team's new knowledge base. Get the welcome note updated to mention \"architecture decisions, runbooks, and onboarding checklists\" so people know what goes here, and bookmark it for the team. Configuration-wise: daily notes in \"Standups\", templates in \"Team Templates\", 2-space indents, and kill the tab title bar — everyone's on 13-inch screens.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": ["Edit Note Content", "Create File Bookmark", "Set Daily Notes New File Location", "Set Template Folder Location", "Change Indent Visual Width", "Toggle Tab Title Bar"],
+  "ui_element_types_navigated": ["modal", "dialog", "form", "toggle", "sidebar", "button", "context menu", "textarea", "slider"],
+  "task_category": "hard"
+}

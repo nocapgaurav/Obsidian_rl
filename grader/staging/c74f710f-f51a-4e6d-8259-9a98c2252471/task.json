@@ -1,0 +1,25 @@
+{
+  "instructions": "Getting the vault ready for a deep review session — \"2023 Japan Trip\" somehow ended up in Notes instead of with the other reference entries, and \"Steph Ango\" has an unlinked mention of \"Meetings\" that should be a proper wikilink. The stray \"type\" property on \"2023-09-12 Meeting with Steph\" needs to go, and I need a saved search for \"unlinked mentions\" to find remaining broken references. For the reading marathon: zoom to 150, strict line breaks on, and new notes should default to the same folder I'm working in.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Move Vault Item to Different Folder",
+  "task_additional_features": [
+    "Promote Unlinked Mention to Wikilink",
+    "Remove Property from Note",
+    "Create Search Bookmark",
+    "Change Zoom Level",
+    "Toggle Strict Line Breaks",
+    "Change Default Location for New Notes"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "toggle",
+    "dropdown",
+    "dialog",
+    "button",
+    "form",
+    "slider"
+  ],
+  "task_category": "hard"
+}

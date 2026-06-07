@@ -1,0 +1,16 @@
+{
+  "instructions": "We're going international — Arabic content team arrives next week, and the European writers want dates in \"DD/MM/YYYY\" for templates. The vault needs RTL support and search term explanations turned on, but I want a minimal editor — no ribbon, no heading folding, and no backlinks cluttering the bottom of notes. Start us off with a \"Multilingual Style Guide\" note in the \"Notes\" folder.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Toggle Right-to-Left (RTL)",
+  "task_additional_features": [
+    "Create Markdown Note",
+    "Toggle Fold Heading",
+    "Change Templates Date Format",
+    "Toggle Show Ribbon",
+    "Toggle Show Backlinks at Bottom of Notes",
+    "Toggle Search Explain Terms"
+  ],
+  "ui_element_types_navigated": ["sidebar", "context menu", "toggle", "form", "button", "tab"],
+  "task_category": "hard"
+}

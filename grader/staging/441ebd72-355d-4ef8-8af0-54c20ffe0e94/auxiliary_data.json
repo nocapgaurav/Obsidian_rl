@@ -1,0 +1,12 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target markdown note was created", "eval_function_name": "eval_markdown_note_created"},
+    {"name": "Default editing mode was updated to the expected value", "eval_function_name": "eval_default_editing_mode"},
+    {"name": "Properties display mode was changed to the expected value", "eval_function_name": "eval_properties_display_mode"},
+    {"name": "File preview toggle was set to the expected state", "eval_function_name": "eval_files_preview_state"},
+    {"name": "Canvas snap-to-objects toggle was set to the expected state", "eval_function_name": "eval_snap_to_objects_state"},
+    {"name": "Font size was changed to the expected value", "eval_function_name": "eval_font_size"},
+    {"name": "Default attachment location was changed to the expected value", "eval_function_name": "eval_attachment_location"},
+    {"name": "Target property type was changed to the expected type", "eval_function_name": "eval_property_type_changed"}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "instructions": "I have a client presentation coming up and my vault is a mess — the ribbon is cluttering things, document properties are visible everywhere, preview popups keep firing for bookmarks and search/backlinks, search results are all expanded, canvas objects don't snap, and new tabs open in editing mode instead of reading. I need a \"Client Deliverables\" folder for the materials, the property with the longest name should just be \"styles\" by now, and templates should use the \"h:mm A\" time format.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Property",
+  "task_additional_features": [
+    "Toggle Show Ribbon",
+    "Change Properties in Document Display",
+    "Toggle Bookmarks Preview",
+    "Toggle Search/Backlinks/Outgoing Preview",
+    "Toggle Search Collapse Results",
+    "Toggle Snap to Objects",
+    "Change Default View for New Tabs",
+    "Create Folder",
+    "Change Templates Time Format"
+  ],
+  "ui_element_types_navigated": ["sidebar", "context menu", "toggle", "dropdown", "text input", "modal", "dialog"],
+  "task_category": "hard"
+}

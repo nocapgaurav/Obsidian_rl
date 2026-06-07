@@ -1,0 +1,9 @@
+{
+  "instructions": "We’ve officially pivoted to \"NovaPulse\" and our Obsidian workspace needs to reflect the new direction. We need a \"NovaPulse\" vault, the \"Product usage analysis\" note should be \"NovaPulse Roadmap\" now, and the \"aliases\" property should be tags type for our new classification system. For the editor setup: default to source mode, template time format is \"hh:mm A\" going forward, new notes should land in the same folder as the current file, and please turn on expanded search context so the team can track down every old product reference.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": ["Rename Vault Item", "Change Property Type", "Change Default Editing Mode", "Change Templates Time Format", "Change Default Location for New Notes", "Toggle Search Show More Context"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "dropdown", "toggle", "form", "button", "tab"],
+  "task_category": "hard"
+}

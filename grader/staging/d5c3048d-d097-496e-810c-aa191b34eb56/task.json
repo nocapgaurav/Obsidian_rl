@@ -1,0 +1,9 @@
+{
+  "instructions": "Weekend mode — I'm switching over to my other vault for journaling, can you get that set up? There's a note in the knowledge section with an underscore in its name that's been bugging me — rename it to \"Algorithm Complexity\". Also for the writing environment: strict line breaks and quick font size adjustment both on, startup opens a new note, and template date format should be \"DD MMMM YYYY\".",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Switch Active Vault",
+  "task_additional_features": ["Rename Vault Item", "Toggle Strict Line Breaks", "Toggle Quick Font Size Adjustment", "Change Default File to Open on Startup", "Change Templates Date Format"],
+  "ui_element_types_navigated": ["modal", "sidebar", "toggle", "dropdown", "form", "context menu", "button"],
+  "task_category": "hard"
+}

@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault activated as the current workspace", "eval_function_name": "eval_target_vault_activated"},
+    {"name": "Base color scheme changed to the requested value", "eval_function_name": "eval_color_scheme_changed"},
+    {"name": "Line numbers enabled in editor settings", "eval_function_name": "eval_line_numbers_enabled"},
+    {"name": "Auto-pair brackets disabled in editor settings", "eval_function_name": "eval_auto_pair_brackets_disabled"},
+    {"name": "Quick switcher restricted to show existing files only", "eval_function_name": "eval_quick_switcher_show_existing_only"},
+    {"name": "Search results configured to show more context", "eval_function_name": "eval_search_more_context_enabled"},
+    {"name": "Outdated vault note removed", "eval_function_name": "eval_outdated_note_deleted"}
+  ]
+}

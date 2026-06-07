@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target bookmark group was created with the correct name", "eval_function_name": "eval_bookmark_group_created"},
+    {"name": "Default view for new tabs was set to the expected mode", "eval_function_name": "eval_default_view_new_tabs"},
+    {"name": "Daily notes file location was set to the expected folder", "eval_function_name": "eval_daily_notes_location"},
+    {"name": "Template folder location was set to the expected path", "eval_function_name": "eval_template_folder"},
+    {"name": "Tab title bar was toggled to the expected display state", "eval_function_name": "eval_tab_title_bar_off"},
+    {"name": "Target note has the expected property in its frontmatter", "eval_function_name": "eval_property_added_to_note"},
+    {"name": "Target vault item was removed from the vault", "eval_function_name": "eval_vault_item_deleted"}
+  ]
+}

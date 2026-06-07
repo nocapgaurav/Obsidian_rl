@@ -1,0 +1,9 @@
+{
+  "instructions": "Book club walkthrough is this Friday and the vault's nowhere near presentation-ready — there's no visual board yet, and a canvas called \"Reference Board\" would work for mapping out the collection. The \"Top rated\" view in Books doesn't show \"author\", and \"Out of Control\" still has that \"cover\" metadata left over from the import. For the session, we need line numbers on, reading preview enabled, canvas snap-to-objects off for freeform arrangement, and the vault should open to a new note by default.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Canvas File",
+  "task_additional_features": ["Update Base View Columns", "Remove Property from Note", "Toggle Line Numbers", "Toggle Reading View Preview", "Toggle Snap to Objects", "Change Default File to Open on Startup"],
+  "ui_element_types_navigated": ["context menu", "sidebar", "toggle", "dropdown", "button", "tab", "form"],
+  "task_category": "hard"
+}

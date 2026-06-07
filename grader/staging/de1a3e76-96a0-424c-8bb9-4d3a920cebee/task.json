@@ -1,0 +1,9 @@
+{
+  "instructions": "We wrapped up the vault cleanup retro and here are the agreed standards to roll out: 2-space indentation across the board, auto-pair brackets off since it keeps mangling our code snippet notes, and reading view preview on for the scan-and-review workflow. That scratch note \"Untitled\" sitting at the vault root shouldn't be there anymore, the \"status\" property on \"Buy wisely\" in Clippings is leftover from the old review cycle and needs to come off, and new notes should land in the \"Notes\" folder by default going forward.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault Item",
+  "task_additional_features": ["Change Indent Visual Width", "Toggle Auto-Pair Brackets", "Toggle Reading View Preview", "Set New Notes Folder Path", "Remove Property from Note"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "dialog", "toggle", "form", "dropdown", "button"],
+  "task_category": "hard"
+}

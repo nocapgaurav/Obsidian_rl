@@ -1,0 +1,36 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target base file was created",
+      "eval_function_name": "eval_base_created"
+    },
+    {
+      "name": "Target search bookmark was created with the specified query",
+      "eval_function_name": "eval_search_bookmark_created"
+    },
+    {
+      "name": "Right-to-left text direction was enabled",
+      "eval_function_name": "eval_rtl_enabled"
+    },
+    {
+      "name": "Indent using tabs was enabled",
+      "eval_function_name": "eval_indent_using_tabs_enabled"
+    },
+    {
+      "name": "Target unlinked mention was promoted to a wikilink in the source note",
+      "eval_function_name": "eval_mention_promoted"
+    },
+    {
+      "name": "Attachments folder path was set to the specified location",
+      "eval_function_name": "eval_attachments_folder_set"
+    },
+    {
+      "name": "Tab title bar was hidden",
+      "eval_function_name": "eval_tab_title_bar_hidden"
+    },
+    {
+      "name": "Tab header preview was enabled",
+      "eval_function_name": "eval_tab_header_preview_enabled"
+    }
+  ]
+}

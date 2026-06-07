@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault item moved to the correct folder", "eval_function_name": "eval_vault_item_moved"},
+    {"name": "Unlinked mention promoted to wikilink in target note", "eval_function_name": "eval_mention_promoted"},
+    {"name": "Erroneously added property removed from target note", "eval_function_name": "eval_property_removed"},
+    {"name": "Search bookmark created with the specified query", "eval_function_name": "eval_search_bookmark_created"},
+    {"name": "Application zoom level set to the requested value", "eval_function_name": "eval_zoom_level"},
+    {"name": "Strict line breaks setting enabled", "eval_function_name": "eval_strict_line_breaks"},
+    {"name": "Default location for new notes changed to the requested option", "eval_function_name": "eval_default_location_new_notes"}
+  ]
+}

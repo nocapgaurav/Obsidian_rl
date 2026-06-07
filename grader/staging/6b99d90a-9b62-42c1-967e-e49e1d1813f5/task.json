@@ -1,0 +1,26 @@
+{
+  "instructions": "I'm projecting Obsidian for the first time next week for our quarterly ratings review — I'll need a sandbox vault called \"Q3 Metrics Review\" and the app set for presenting: line numbers for referencing, page previews in reading view, quick font size adjustment for the projector, no auto-update interruptions, and search collapsed to just file names. The retired \"Board games\" base in Templates needs to go, and the \"Ratings\" view should sort by \"rating\" so top items surface first.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": [
+    "Toggle Line Numbers",
+    "Toggle Reading View Preview",
+    "Toggle Quick Font Size Adjustment",
+    "Toggle Automatic Updates",
+    "Toggle Search Collapse Results",
+    "Delete Vault Item",
+    "Update Base View Sort Order"
+  ],
+  "ui_element_types_navigated": [
+    "dialog",
+    "modal",
+    "toggle",
+    "sidebar",
+    "button",
+    "context menu",
+    "dropdown",
+    "form"
+  ],
+  "task_category": "hard"
+}

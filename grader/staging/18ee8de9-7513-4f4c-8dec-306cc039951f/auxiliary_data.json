@@ -1,0 +1,24 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Search results context is expanded",
+      "eval_function_name": "eval_search_more_context_enabled"
+    },
+    {
+      "name": "Editor auto-pair brackets is disabled",
+      "eval_function_name": "eval_auto_pair_brackets_disabled"
+    },
+    {
+      "name": "Sidebar ribbon is hidden",
+      "eval_function_name": "eval_ribbon_hidden"
+    },
+    {
+      "name": "Target vault item is moved to the correct folder",
+      "eval_function_name": "eval_vault_item_moved"
+    },
+    {
+      "name": "Hotkey binding is added for the target command",
+      "eval_function_name": "eval_hotkey_binding_added"
+    }
+  ]
+}

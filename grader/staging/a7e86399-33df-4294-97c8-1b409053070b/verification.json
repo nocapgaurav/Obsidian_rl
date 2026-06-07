@@ -1,0 +1,35 @@
+{
+  "task_type": "direct",
+
+  "techniques": {
+    "exploratory_discovery":   {"applied": 0, "attempted": 1},
+    "indirect_references":     {"applied": 0, "attempted": 1},
+    "chained_operations":      {"applied": 1, "verified": 1},
+    "bulk_conditional":        {"applied": 0, "attempted": 1},
+    "cross_feature":           {"applied": 1, "verified": 1},
+    "disambiguation":          {"applied": 0, "attempted": 1},
+    "non_obvious_paths":       {"applied": 1, "verified": 1},
+    "state_dependent_logic":   {"applied": 0, "attempted": 1}
+  },
+  "techniques_applied": 3,
+  "techniques_verified": 3,
+
+  "grader_validation": {
+    "eval_vault_created": 0.0,
+    "eval_folder_created": 0.0,
+    "eval_daily_notes_location": 0.0,
+    "eval_attachments_folder": 0.0,
+    "eval_base_color_scheme": 0.0,
+    "eval_line_numbers_on": 0.0,
+    "eval_indentation_guides_off": 0.0,
+    "eval_backlinks_at_bottom_off": 0.0,
+    "all_initially_zero": 1,
+    "reward": 0.0
+  },
+
+  "starting_url": {
+    "url": "/",
+    "status_code": 200,
+    "valid": 1
+  }
+}

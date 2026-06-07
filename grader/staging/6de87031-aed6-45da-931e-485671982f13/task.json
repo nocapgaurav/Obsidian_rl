@@ -1,0 +1,23 @@
+{
+  "instructions": "We're standing up the vault for the MERIDIAN-3 clinical trial — that root-level placeholder still reads \"Untitled\" but it should say \"Study Protocol Overview\", the \"aliases\" property was carried over from the prior study and doesn't belong here, and daily data collection logs should live under \"Notes\". The validation team also needs line numbers and expanded search context for their reviews, and make sure the accent reflects our trial brand color \"#e93147\".",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault Item",
+  "task_additional_features": [
+    "Delete Property",
+    "Set Daily Notes New File Location",
+    "Toggle Line Numbers",
+    "Toggle Search Show More Context",
+    "Change Accent Color"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "modal",
+    "toggle",
+    "form",
+    "color picker",
+    "tab"
+  ],
+  "task_category": "hard"
+}

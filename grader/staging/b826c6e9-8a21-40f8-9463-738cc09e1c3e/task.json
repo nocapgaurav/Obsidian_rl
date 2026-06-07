@@ -1,0 +1,9 @@
+{
+  "instructions": "We're prepping the vault for the Khalil international arbitration — lots of dense legal filings that need strict line breaks for formatting, and the outline previews and inline titles are just noise for this kind of work. The old \"aliases\" property is leftover from a prior case taxonomy, daily research logs should go in \"Daily\", and the team needs \"force majeure\" bookmarked since everyone keeps searching for it. Please start a note called \"Khalil v. Meridian Analysis\" for today's intake session.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Markdown Note",
+  "task_additional_features": ["Toggle Inline Title", "Toggle Outline Preview", "Delete Property", "Set Daily Notes New File Location", "Create Search Bookmark", "Toggle Strict Line Breaks"],
+  "ui_element_types_navigated": ["sidebar", "toggle", "form", "dropdown", "dialog", "context menu", "button"],
+  "task_category": "hard"
+}

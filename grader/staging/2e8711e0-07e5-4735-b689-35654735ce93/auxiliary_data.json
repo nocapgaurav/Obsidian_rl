@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target note has the expected property added with the correct value", "eval_function_name": "eval_property_added"},
+    {"name": "Target note has a file bookmark created", "eval_function_name": "eval_file_bookmark_created"},
+    {"name": "Target note was moved to the correct folder", "eval_function_name": "eval_vault_item_moved"},
+    {"name": "Target search query was added to search history", "eval_function_name": "eval_search_history_added"},
+    {"name": "Target vault was switched to active", "eval_function_name": "eval_vault_activated"},
+    {"name": "Canvas snap-to-grid setting was toggled to the expected state", "eval_function_name": "eval_snap_to_grid_disabled"},
+    {"name": "Properties view preview setting was toggled to the expected state", "eval_function_name": "eval_properties_view_preview_disabled"}
+  ]
+}

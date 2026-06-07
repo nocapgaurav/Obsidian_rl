@@ -1,0 +1,9 @@
+{
+  "instructions": "Strategy offsite is tomorrow and I'll be presenting from the vault on a projector — \"Product usage analysis\" should be in \"References\" with the other reference docs, not sitting in \"Notes\", and I need \"initiatives\" as a search bookmark since I search that constantly. For the projector, we need 150% zoom and 2-space indentation to keep things readable, the \"Projects\" base view should show at most 10 results so it isn't a wall of text, and the \"Minimal Theme\" project note needs a \"pillar\" property since we're starting to track strategic alignment per project.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Move Vault Item to Different Folder",
+  "task_additional_features": ["Create Search Bookmark", "Add Property to Note", "Set Base View Result Limit", "Change Zoom Level", "Change Indent Visual Width"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "form", "dropdown", "slider", "button", "dialog", "toggle"],
+  "task_category": "hard"
+}

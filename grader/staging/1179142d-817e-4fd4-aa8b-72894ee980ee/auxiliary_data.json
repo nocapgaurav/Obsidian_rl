@@ -1,0 +1,12 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was activated", "eval_function_name": "eval_vault_activated"},
+    {"name": "Target note was moved to the correct parent folder", "eval_function_name": "eval_vault_item_moved"},
+    {"name": "Daily notes file location was set to the expected path", "eval_function_name": "eval_daily_notes_location"},
+    {"name": "Default attachment location was changed to the expected setting", "eval_function_name": "eval_attachment_location"},
+    {"name": "Indent using tabs setting matches the expected value", "eval_function_name": "eval_indent_using_tabs"},
+    {"name": "Search explain terms setting matches the expected value", "eval_function_name": "eval_search_explain_terms"},
+    {"name": "Accent color was changed to the expected value", "eval_function_name": "eval_accent_color"},
+    {"name": "Reading view preview setting matches the expected value", "eval_function_name": "eval_reading_view_preview"}
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target markdown note was created in the vault",
+      "eval_function_name": "eval_onboarding_note_created"
+    },
+    {
+      "name": "Daily notes template file location was set to the specified path",
+      "eval_function_name": "eval_daily_notes_template_set"
+    },
+    {
+      "name": "New notes folder path was set to the specified folder",
+      "eval_function_name": "eval_new_notes_folder_set"
+    },
+    {
+      "name": "Target property was deleted from the vault",
+      "eval_function_name": "eval_property_deleted"
+    },
+    {
+      "name": "Target bookmark group was created with the expected name",
+      "eval_function_name": "eval_bookmark_group_created"
+    },
+    {
+      "name": "Inline title setting was enabled",
+      "eval_function_name": "eval_inline_title_enabled"
+    },
+    {
+      "name": "Show editing mode in status bar setting was enabled",
+      "eval_function_name": "eval_editing_mode_status_bar_enabled"
+    },
+    {
+      "name": "Convert pasted HTML setting was enabled",
+      "eval_function_name": "eval_convert_html_enabled"
+    },
+    {
+      "name": "Properties view preview setting was enabled",
+      "eval_function_name": "eval_properties_view_preview_enabled"
+    }
+  ]
+}

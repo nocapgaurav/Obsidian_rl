@@ -1,0 +1,9 @@
+{
+  "instructions": "Hey, I just got handed a colleague's vault called \"Voidashi\" and need to start working out of it — also that stale \"Untitled\" note in our current vault is just scratch, get rid of it. I much prefer working in light mode, I need line numbers for referencing passages with the team, the auto bracket-pairing drives me nuts, I'm constantly toggling bold but there's no shortcut for it, and the quick switcher keeps suggesting non-existent files — please get all of this sorted.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Switch Active Vault",
+  "task_additional_features": ["Change Base Color Scheme", "Toggle Line Numbers", "Toggle Auto-Pair Brackets", "Delete Vault Item", "Add Custom Hotkey Binding", "Toggle Show Existing Only"],
+  "ui_element_types_navigated": ["sidebar", "dropdown", "toggle", "button", "context menu", "dialog", "form"],
+  "task_category": "hard"
+}

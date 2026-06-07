@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target base file was created in the vault", "eval_function_name": "eval_base_created"},
+    {"name": "Target property was removed from the vault", "eval_function_name": "eval_property_deleted"},
+    {"name": "Target search query was saved as a bookmark", "eval_function_name": "eval_search_bookmark_created"},
+    {"name": "Templates date format was updated to the expected value", "eval_function_name": "eval_templates_date_format"},
+    {"name": "Quick font size adjustment setting was toggled to the expected state", "eval_function_name": "eval_quick_font_size_adjustment"},
+    {"name": "Auto-pair brackets setting was toggled to the expected state", "eval_function_name": "eval_auto_pair_brackets"}
+  ]
+}

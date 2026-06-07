@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target property was renamed to the standardized name", "eval_function_name": "eval_property_renamed"},
+    {"name": "Target canvas file was created with the correct name", "eval_function_name": "eval_canvas_created"},
+    {"name": "Automatic updates setting was configured as required", "eval_function_name": "eval_auto_updates_disabled"},
+    {"name": "Default attachment location was changed to the expected value", "eval_function_name": "eval_attachment_location"},
+    {"name": "Search explain terms setting was configured as required", "eval_function_name": "eval_search_explain_terms"},
+    {"name": "Indentation mode was changed to the expected setting", "eval_function_name": "eval_indent_using_tabs"}
+  ]
+}

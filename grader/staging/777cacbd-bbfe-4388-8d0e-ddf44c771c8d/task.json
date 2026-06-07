@@ -1,0 +1,9 @@
+{
+  "instructions": "My vault needs a full makeover for the research sprint — I work in source mode with a light color scheme, search explanations always on, and I find inline backlinks at the bottom of notes distracting. The \"aliases\" property is creating confusion in the metadata panel, and that \"Well Made\" note in References should really be \"Podcast Archive\". Also I’ll need a vault called \"Field Notes\" for my field work.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": ["Change Base Color Scheme", "Change Default Editing Mode", "Toggle Search Explain Terms", "Toggle Show Backlinks at Bottom of Notes", "Delete Property", "Rename Vault Item"],
+  "ui_element_types_navigated": ["sidebar", "dropdown", "toggle", "context menu", "modal", "form", "button", "dialog"],
+  "task_category": "hard"
+}

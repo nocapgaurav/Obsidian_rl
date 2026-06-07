@@ -1,0 +1,68 @@
+{
+  "task_type": "direct",
+
+  "techniques": {
+    "exploratory_discovery": {
+      "applied": 1,
+      "verified": 1,
+      "details": "Agent must explore the Properties panel to find 'tags' among multiple properties, locate the Albums base file among 30 base files, and find 'Product usage analysis' among many vault items to determine it is in the wrong folder."
+    },
+    "indirect_references": {
+      "applied": 1,
+      "verified": 1,
+      "details": "The instruction refers to 'the Albums base' (not 'Templates/Bases/Albums.base'), requiring the agent to locate the correct base file by name. The move target 'References' requires the agent to find the folder by name in the file explorer."
+    },
+    "chained_operations": {
+      "applied": 1,
+      "verified": 1,
+      "details": "The agent must complete vault-specific operations (rename property, set group by, move file) in Kepano before switching to Voidashi. The vault switch at the end chains with all prior operations, and the bookmark group is created in the new vault context."
+    },
+    "bulk_conditional": {
+      "applied": 0,
+      "attempted": 1,
+      "details": "The task involves distinct operations on different entities, not conditional branching on similar items. No natural set of items requiring different actions based on their properties exists in this scenario."
+    },
+    "cross_feature": {
+      "applied": 1,
+      "verified": 1,
+      "details": "Agent must navigate between: Properties panel (right sidebar), Base view (file explorer + base toolbar), File explorer (drag-drop move), Settings > Files and links (wikilinks), Settings > Page preview (search preview), Settings > Editor (editing mode, status bar), Bookmarks panel, and Vault management (bottom-left). At least 6 distinct application sections."
+    },
+    "disambiguation": {
+      "applied": 1,
+      "verified": 1,
+      "details": "There are multiple base files (30 total) sharing a similar location under Templates/Bases/. The agent must select specifically the 'Albums' base file. Similarly, 'Product usage analysis' must be distinguished from other notes in the Notes folder."
+    },
+    "non_obvious_paths": {
+      "applied": 1,
+      "verified": 1,
+      "details": "Several actions require navigating nested settings pages: Settings > Files and links > Use Wikilinks toggle, Settings > Page preview (under Core plugins), Settings > Editor for editing mode and status bar indicator. Vault switching requires the bottom-left vault menu > Manage vaults modal. Properties panel is in the right sidebar with a right-click context menu for rename."
+    },
+    "state_dependent_logic": {
+      "applied": 1,
+      "verified": 1,
+      "details": "The toggle actions (wikilinks, search preview, editing mode status bar) require the agent to check the current state of each toggle before deciding which direction to toggle. The instruction says 'disabled' and 'hidden', so the agent must verify the current state and toggle accordingly."
+    }
+  },
+  "techniques_applied": 7,
+  "techniques_verified": 7,
+
+  "grader_validation": {
+    "eval_property_renamed": 0.0,
+    "eval_base_view_group_by": 0.0,
+    "eval_item_moved_to_folder": 0.0,
+    "eval_wikilinks_disabled": 0.0,
+    "eval_search_preview_disabled": 0.0,
+    "eval_editing_mode_status_bar_hidden": 0.0,
+    "eval_default_editing_mode": 0.0,
+    "eval_bookmark_group_created": 0.0,
+    "eval_vault_switched": 0.0,
+    "all_initially_zero": 1,
+    "reward": 0.0
+  },
+
+  "starting_url": {
+    "url": "/",
+    "status_code": 200,
+    "valid": 1
+  }
+}

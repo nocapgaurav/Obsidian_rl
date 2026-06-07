@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Default view for new tabs set to the expected mode", "eval_function_name": "eval_default_view_new_tabs"},
+    {"name": "Editor indent visual width set to the expected value", "eval_function_name": "eval_indent_visual_width"},
+    {"name": "Daily notes template file location set to the expected path", "eval_function_name": "eval_daily_notes_template_location"},
+    {"name": "Templates time format set to the expected format", "eval_function_name": "eval_templates_time_format"},
+    {"name": "Search collapse results toggled to the expected state", "eval_function_name": "eval_search_collapse_results"},
+    {"name": "Target markdown note was created", "eval_function_name": "eval_markdown_note_created"},
+    {"name": "Target note property value updated to the expected rating", "eval_function_name": "eval_property_value_updated"}
+  ]
+}

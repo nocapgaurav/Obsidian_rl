@@ -1,0 +1,9 @@
+{
+  "instructions": "Hey, new semester cleanup — the \"Readme\" note still has the old vault template intro and needs to reflect our \"Fall 2026\" \"study group\" plan with the \"weekly review\" schedule, the \"Voidashi\" vault from the member who dropped out needs to go, and daily notes should use \"Templates/Meeting Template\" for our meeting notes. On the settings side, font size should be 18 for the shared laptop, editing view previews are distracting when we're writing raw markdown, the Arabic course notes need right-to-left support, search results should be collapsed by default, and automatic updates keep interrupting our sessions.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Edit Note Content",
+  "task_additional_features": ["Toggle Editing View Preview", "Change Font Size", "Set Daily Notes Template File Location", "Toggle Right-to-Left (RTL)", "Toggle Search Collapse Results", "Delete Vault", "Toggle Automatic Updates"],
+  "ui_element_types_navigated": ["sidebar", "textarea", "toggle", "slider", "form", "modal", "context menu", "button"],
+  "task_category": "hard"
+}

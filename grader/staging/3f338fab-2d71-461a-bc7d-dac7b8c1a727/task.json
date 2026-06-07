@@ -1,0 +1,9 @@
+{
+  "instructions": "We just landed the Henderson international case and the vault isn't set up for it at all — Arabic court filings are starting to arrive and the text direction isn't supported, plus our legal briefs need precise paragraph formatting that won't get mangled on export. I need a \"Henderson v. State - Case Brief\" note, a saved search for \"Henderson precedent rulings\" so the team can re-run case law lookups weekly, daily research logs going to \"Daily\", scanned exhibits routed to \"Legal/Exhibits\", and please clean out the \"cssclasses\" property — that's leftover from the old design project and it's just noise in our property list now.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Markdown Note",
+  "task_additional_features": ["Create Search Bookmark", "Toggle Strict Line Breaks", "Toggle Right-to-Left (RTL)", "Set Attachments Folder Path", "Set Daily Notes New File Location", "Delete Property"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "form", "toggle", "button", "tab", "textarea"],
+  "task_category": "hard"
+}

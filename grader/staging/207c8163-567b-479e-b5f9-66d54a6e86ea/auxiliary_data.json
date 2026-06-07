@@ -1,0 +1,28 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Inline title setting toggled to the expected state",
+      "eval_function_name": "eval_inline_title_off"
+    },
+    {
+      "name": "Properties view preview setting toggled to the expected state",
+      "eval_function_name": "eval_properties_view_preview_off"
+    },
+    {
+      "name": "Canvas snap-to-objects setting toggled to the expected state",
+      "eval_function_name": "eval_snap_to_objects_on"
+    },
+    {
+      "name": "Templates date format set to the specified value",
+      "eval_function_name": "eval_templates_date_format"
+    },
+    {
+      "name": "Target property removed from the specified reference note",
+      "eval_function_name": "eval_property_removed_from_note"
+    },
+    {
+      "name": "Target markdown note created in the vault",
+      "eval_function_name": "eval_markdown_note_created"
+    }
+  ]
+}

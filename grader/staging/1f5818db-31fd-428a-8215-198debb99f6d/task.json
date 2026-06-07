@@ -1,0 +1,23 @@
+{
+  "instructions": "I'm doing a deep reading sprint through our clippings this week — set the vault up for it. I need a \"Reading Sprint\" folder for my notes, and the \"Clippings\" base should be grouped by \"author\" so I can work through one writer at a time. For the reading environment: on-the-fly font resizing for my different screens, no update interruptions, the file switcher limited to what already exists, and search results collapsed for quick lookups.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Set Base View Group By",
+  "task_additional_features": [
+    "Create Folder",
+    "Toggle Quick Font Size Adjustment",
+    "Toggle Automatic Updates",
+    "Toggle Show Existing Only",
+    "Toggle Search Collapse Results"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "dropdown",
+    "toggle",
+    "button",
+    "tab",
+    "settings panel"
+  ],
+  "task_category": "hard"
+}

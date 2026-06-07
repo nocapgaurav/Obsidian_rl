@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was set as the active primary vault", "eval_function_name": "eval_vault_activated"},
+    {"name": "Target property was renamed to the new standard name", "eval_function_name": "eval_property_renamed"},
+    {"name": "Target note was moved to the correct folder", "eval_function_name": "eval_vault_item_moved"},
+    {"name": "Target bookmark group was created", "eval_function_name": "eval_bookmark_group_created"},
+    {"name": "Default editing mode was changed to the expected value", "eval_function_name": "eval_default_editing_mode"},
+    {"name": "Wikilinks setting was toggled to the expected value", "eval_function_name": "eval_wikilinks_disabled"},
+    {"name": "Editing mode status bar indicator was set to the expected state", "eval_function_name": "eval_editing_mode_status_bar_hidden"}
+  ]
+}

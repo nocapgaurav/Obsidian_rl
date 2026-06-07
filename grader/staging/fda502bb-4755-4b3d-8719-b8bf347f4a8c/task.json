@@ -1,0 +1,9 @@
+{
+  "instructions": "We're fully consolidated onto Kepano now — the \"Voidashi\" vault is just dead weight at this point. The \"Brown butter nectarine tart\" note got filed under References but it's really a clipping, and I keep having to hunt for \"Paul Chambers\" — that should be in my bookmarks. The \"aliases\" property needs to be \"alt_names\" going forward for the new naming convention, the accent color should be \"#e93147\" to match the team rebrand, and for this restructuring I need tab header previews and always-focus-new-tabs both turned off — too distracting when I'm comparing notes side by side.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault",
+  "task_additional_features": ["Move Vault Item to Different Folder", "Create File Bookmark", "Rename Property", "Change Accent Color", "Toggle Tab Header Preview", "Toggle Always Focus New Tabs"],
+  "ui_element_types_navigated": ["modal", "sidebar", "toggle", "color picker", "context menu", "form", "dialog", "button", "dropdown"],
+  "task_category": "hard"
+}

@@ -1,0 +1,9 @@
+{
+  "instructions": "We're moving our industry analysis work to \"Voidashi\" — it should be the active vault going forward, with a new \"Generative AI\" folder for the emerging trend. In the current vault, the \"tags\" property should be called \"topics\" to match our updated taxonomy. Finish setting up the research environment: accent color \"#e93147\" so it's visually distinct, search results collapsed for quick scanning, and new attachments should go to \"Same folder as current file\".",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Switch Active Vault",
+  "task_additional_features": ["Rename Property", "Create Folder", "Change Accent Color", "Toggle Search Collapse Results", "Change Default Location for New Attachments"],
+  "ui_element_types_navigated": ["sidebar", "modal", "context menu", "dropdown", "toggle", "color picker", "form", "button"],
+  "task_category": "hard"
+}

@@ -1,0 +1,9 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target note content updated with welcome message", "eval_function_name": "eval_note_content_updated"},
+    {"name": "Target property renamed to the specified name", "eval_function_name": "eval_property_renamed"},
+    {"name": "Target base view result limit set to expected value", "eval_function_name": "eval_base_view_limit"},
+    {"name": "Font size changed to expected value", "eval_function_name": "eval_font_size_changed"},
+    {"name": "Attachments folder path set to expected location", "eval_function_name": "eval_attachments_folder_path"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instructions": "The Meridian consulting engagement is wrapped up and the vault needs to be prepped for handoff. Our only active project note needs closure with \"Engagement complete - final deliverables handed off to client\", the \"tags\" property should become \"archive-tags\" per our archival standard, and the \"Books\" base view should cap at 10 results. For the final review, we need font size at 20, attachments routed to \"Clippings\", and bracket auto-pairing off.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Edit Note Content",
+  "task_additional_features": ["Rename Property", "Set Base View Result Limit", "Change Font Size", "Set Attachments Folder Path", "Toggle Auto-Pair Brackets"],
+  "ui_element_types_navigated": ["sidebar", "textarea", "modal", "form", "toggle", "slider", "context menu", "button"],
+  "task_category": "hard"
+}

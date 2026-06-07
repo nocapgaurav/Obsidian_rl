@@ -1,0 +1,9 @@
+{
+  "instructions": "We're kicking off the \"Al-Rashid Jurisdiction Review\" this week — the team will be handling Arabic source documents and formal legal briefs where every line break matters, so make sure the editor is configured for both. Research session logs should land in \"Daily\" and scanned court filings in \"References\", the stale \"cssclasses\" property from the old taxonomy needs to go, save \"Al-Rashid statutory compliance\" as a search bookmark for recurring lookups, and create a note called \"Al-Rashid Jurisdiction Review\" to get us started.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Toggle Strict Line Breaks",
+  "task_additional_features": ["Toggle Right-to-Left (RTL)", "Set Daily Notes New File Location", "Set Attachments Folder Path", "Create Search Bookmark", "Delete Property", "Create Markdown Note"],
+  "ui_element_types_navigated": ["toggle", "sidebar", "form", "button", "context menu", "modal", "dialog", "tab"],
+  "task_category": "hard"
+}

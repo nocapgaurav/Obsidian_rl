@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault renamed to the specified title", "eval_function_name": "eval_vault_renamed"},
+    {"name": "Target folder created with the specified name", "eval_function_name": "eval_folder_created"},
+    {"name": "Target bookmark group created with the specified name", "eval_function_name": "eval_bookmark_group_created"},
+    {"name": "Template folder location set to the specified path", "eval_function_name": "eval_template_folder_set"},
+    {"name": "Accent color changed to the specified hex value", "eval_function_name": "eval_accent_color_changed"},
+    {"name": "Strict line breaks toggle enabled", "eval_function_name": "eval_strict_line_breaks_enabled"}
+  ]
+}

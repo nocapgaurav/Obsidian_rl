@@ -1,0 +1,9 @@
+{
+  "instructions": "Just got out of the workspace standards sync — the team agreed that \"Voidashi\" should be our primary vault, \"cssclasses\" needs to be \"styles\" everywhere per the new naming convention, and the \"People\" base should be organized by \"tags\". We're going with source mode — no need for the editing mode indicator in the status bar — and standard markdown links instead of wikilinks. Oh, and please set up a \"Key Resources\" bookmark group for the team.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Switch Active Vault",
+  "task_additional_features": ["Rename Property", "Set Base View Group By", "Toggle Use Wikilinks", "Change Default Editing Mode", "Toggle Show Editing Mode in Status Bar", "Create Bookmark Group"],
+  "ui_element_types_navigated": ["modal", "sidebar", "dropdown", "toggle", "form", "context menu", "button", "dialog"],
+  "task_category": "hard"
+}

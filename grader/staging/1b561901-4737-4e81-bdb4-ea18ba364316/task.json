@@ -1,0 +1,9 @@
+{
+  "instructions": "We're kicking off a team content sprint and the vault needs prep — the recipe catalog should group entries by \"cuisine\" for divvying up work, the \"tags\" property needs to become \"labels\" as our standard going forward, and \"Futurama\" is the focus project so move it from References into \"Notes\". Also, create an \"Onboarding Resources\" bookmark group for new reviewers, and align the editor to our publishing workflow — source mode by default, wikilinks off since we push to GitHub, and the search/backlinks/outgoing preview cleared out for a cleaner sidebar.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Property",
+  "task_additional_features": ["Set Base View Group By", "Move Vault Item to Different Folder", "Create Bookmark Group", "Change Default Editing Mode", "Toggle Use Wikilinks", "Toggle Search/Backlinks/Outgoing Preview"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "dialog", "dropdown", "toggle", "button", "settings panel"],
+  "task_category": "hard"
+}

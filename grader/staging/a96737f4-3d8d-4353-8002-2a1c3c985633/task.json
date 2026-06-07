@@ -1,0 +1,9 @@
+{
+  "instructions": "We're kicking off an accessibility push and the vault isn't configured for it yet — the editor needs RTL support and source editing for screen-reader compatibility, so get that sorted. We also need a base called \"Accessibility Tracker\" for tracking issues, and the \"Projects\" \"Table\" view should be organized by \"status\" for visibility. The \"Voidashi\" vault is dead weight — clean it up.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Toggle Right-to-Left (RTL)",
+  "task_additional_features": ["Change Default Editing Mode", "Delete Vault", "Create Base File", "Set Base View Group By"],
+  "ui_element_types_navigated": ["toggle", "dropdown", "context menu", "sidebar", "modal", "button"],
+  "task_category": "hard"
+}

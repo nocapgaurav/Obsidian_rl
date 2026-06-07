@@ -1,0 +1,12 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target inactive vault was renamed to the specified title", "eval_function_name": "eval_vault_renamed"},
+    {"name": "First act folder was created in the vault", "eval_function_name": "eval_folder_act_i"},
+    {"name": "Second act folder was created in the vault", "eval_function_name": "eval_folder_act_ii"},
+    {"name": "Third act folder was created in the vault", "eval_function_name": "eval_folder_act_iii"},
+    {"name": "Target bookmark group was created with the specified name", "eval_function_name": "eval_bookmark_group_created"},
+    {"name": "Accent color was changed to the specified warm tone", "eval_function_name": "eval_accent_color"},
+    {"name": "Strict line breaks toggle was enabled", "eval_function_name": "eval_strict_line_breaks"},
+    {"name": "Template folder location was set to the specified path", "eval_function_name": "eval_template_folder"}
+  ]
+}

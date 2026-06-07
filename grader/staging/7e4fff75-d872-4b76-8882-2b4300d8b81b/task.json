@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm about to start a deep analysis sprint — the \"Product usage analysis\" note needs a proper outline with sections for \"methodology\", \"key metrics\", and \"recommendations\" before I dig in. My ultrawide monitor needs 125% zoom and text filling the full width instead of being pinched into a narrow column, and the vault should open to my daily note on startup. Template dates should use \"DD/MM/YYYY\" format, and the \"tags\" property needs to be checkbox type for my tracking workflow.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Edit Note Content",
+  "task_additional_features": ["Change Zoom Level", "Toggle Readable Line Length", "Change Default File to Open on Startup", "Change Templates Date Format", "Change Property Type"],
+  "ui_element_types_navigated": ["sidebar", "editor", "textarea", "dropdown", "toggle", "slider", "text input", "context menu", "submenu", "settings gear icon"],
+  "task_category": "hard"
+}

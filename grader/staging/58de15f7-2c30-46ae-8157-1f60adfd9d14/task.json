@@ -1,0 +1,9 @@
+{
+  "instructions": "Fresh start — the spare vault should be \"2026 Goals Vault\" going forward, and a \"#2ecc71\" accent would be a nice touch. I need a \"Resolution Tracker\" note to get started and want \"tag:#resolution\" bookmarked for easy tracking. Oh, and \"The Legend of Zelda Breath of the Wild\" finally deserves a \"10\" after my latest replay — also, I'd rather new notes end up in the same folder I'm already working in.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": ["Change Accent Color", "Create Markdown Note", "Create Search Bookmark", "Update Property Value on Note", "Change Default Location for New Notes"],
+  "ui_element_types_navigated": ["modal", "context menu", "color picker", "sidebar", "form", "dropdown", "button", "toggle"],
+  "task_category": "hard"
+}

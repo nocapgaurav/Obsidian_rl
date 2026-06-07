@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm launching a media curation project and need the vault configured — I want a new workspace called \"Media Review\" for experimenting, the editor needs to show raw frontmatter source so I can audit property formatting, and the readable line length wrapping is getting in the way. The \"Blade Runner\" entry has a deprecated \"imdbId\" field that shouldn't be there anymore and should reference our \"media property standardization\" effort; the \"Movies\" base would be much more useful organized by \"director\" for this audit.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Change Properties in Document Display",
+  "task_additional_features": ["Create New Vault", "Toggle Readable Line Length", "Remove Property from Note", "Set Base View Group By", "Edit Note Content"],
+  "ui_element_types_navigated": ["modal", "dropdown", "toggle", "sidebar", "context menu", "textarea", "button", "form"],
+  "task_category": "hard"
+}

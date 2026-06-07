@@ -1,0 +1,9 @@
+{
+  "instructions": "The international docs initiative just got approved — we need a \"GlobalDocs\" vault configured for the distributed team. Fatima's group in Dubai writes in Arabic, the weekly standup screen-shares need 150% zoom, and attachments should live alongside their source files instead of the vault root. Please also set up a \"Language Tracker\" base to catalog docs by region, make sure search shows fuller context for multilingual lookups, and lock the canvas to a grid for the shared project map.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": ["Toggle Right-to-Left (RTL)", "Change Zoom Level", "Change Default Location for New Attachments", "Create Base File", "Toggle Search Show More Context", "Toggle Snap to Grid"],
+  "ui_element_types_navigated": ["sidebar", "modal", "dialog", "dropdown", "toggle", "button", "form", "slider"],
+  "task_category": "hard"
+}

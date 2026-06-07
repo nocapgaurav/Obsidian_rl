@@ -1,0 +1,28 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target base file was created with the expected name",
+      "eval_function_name": "eval_base_created"
+    },
+    {
+      "name": "Font size was changed to the requested value",
+      "eval_function_name": "eval_font_size"
+    },
+    {
+      "name": "Attachments folder path was set to the specified directory",
+      "eval_function_name": "eval_attachments_folder"
+    },
+    {
+      "name": "Canvas snap-to-objects setting was enabled",
+      "eval_function_name": "eval_snap_to_objects"
+    },
+    {
+      "name": "Target property type was changed to the expected type",
+      "eval_function_name": "eval_property_type_changed"
+    },
+    {
+      "name": "Target base view result limit was set to the requested count",
+      "eval_function_name": "eval_base_limit_set"
+    }
+  ]
+}

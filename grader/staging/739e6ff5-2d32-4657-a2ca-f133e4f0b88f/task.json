@@ -1,0 +1,9 @@
+{
+  "instructions": "The pivot to \"NexusAI\" is official and the knowledge base needs to catch up. Set up a fresh vault called \"NexusAI\", rename \"Product usage analysis\" to \"NexusAI Usage Analysis\", and switch the \"aliases\" property over to tags. Also, our standups are going 12-hour so update the template time format to \"hh:mm A\", have new notes default to the same folder as the current file, and expand the search context so we can sweep for legacy references.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": ["Rename Vault Item", "Change Property Type", "Change Templates Time Format", "Change Default Location for New Notes", "Toggle Search Show More Context"],
+  "ui_element_types_navigated": ["modal", "sidebar", "context menu", "dropdown", "toggle", "form", "button"],
+  "task_category": "hard"
+}

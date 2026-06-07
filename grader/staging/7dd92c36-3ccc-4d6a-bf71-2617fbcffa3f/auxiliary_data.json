@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was created with the specified name", "eval_function_name": "eval_vault_created"},
+    {"name": "Seeded note in the target vault contains the expected onboarding keywords", "eval_function_name": "eval_welcome_note_content"},
+    {"name": "Seeded note in the target vault has a file bookmark", "eval_function_name": "eval_welcome_note_bookmarked"},
+    {"name": "Daily notes new file location set to the specified folder path", "eval_function_name": "eval_daily_notes_location"},
+    {"name": "Template folder location set to the specified folder path", "eval_function_name": "eval_template_folder_location"},
+    {"name": "Indent visual width changed to the specified value", "eval_function_name": "eval_indent_visual_width"},
+    {"name": "Tab title bar visibility toggled to the expected state", "eval_function_name": "eval_tab_title_bar_hidden"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instructions": "Our new principal designer has a very specific way she works — she's old-school source mode, needs font at 18 for her ultrawide, can't stand readable line length or markdown auto-pairing, and finds canvas snapping more annoying than helpful. Get her workspace configured, route attachments to \"design-assets\", and create a \"Design Components\" base for the component library handoff. Also, whichever existing base has the most views is getting unwieldy — cap its first view at 10 items.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Set Base View Result Limit",
+  "task_additional_features": ["Change Font Size", "Toggle Readable Line Length", "Set Attachments Folder Path", "Toggle Snap to Objects", "Change Default Editing Mode", "Create Base File", "Toggle Auto-Pair Markdown Syntax"],
+  "ui_element_types_navigated": ["dialog", "dropdown", "toggle", "slider", "form", "button", "tab", "context menu", "sidebar"],
+  "task_category": "hard"
+}

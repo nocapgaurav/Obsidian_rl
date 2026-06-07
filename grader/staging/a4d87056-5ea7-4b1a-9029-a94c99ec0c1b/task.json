@@ -1,0 +1,9 @@
+{
+  "instructions": "We're launching the \"Weekly Signal\" newsletter and the vault needs to be set up for our writing workflow — I need a \"Weekly Signal Draft\" note in place, \"Steph Ango\" bookmarked for subscriber feedback reference, and new notes should land in the \"Notes\" folder. The template date format should be \"DD MMMM YYYY\", the \"tags\" property needs to be a date type for our publication schedule, the ribbon should be off for more writing space, and I want expanded context in search results to dig through past issues.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Markdown Note",
+  "task_additional_features": ["Create File Bookmark", "Set New Notes Folder Path", "Change Templates Date Format", "Change Property Type", "Toggle Show Ribbon", "Toggle Search Show More Context"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "toggle", "form", "dropdown", "button"],
+  "task_category": "hard"
+}

@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault item moved to the correct folder", "eval_function_name": "eval_vault_item_moved"},
+    {"name": "Search bookmark created with the correct query", "eval_function_name": "eval_search_bookmark_created"},
+    {"name": "Target property added to the correct note", "eval_function_name": "eval_property_added"},
+    {"name": "Base view result limit set to the correct value", "eval_function_name": "eval_base_view_limit_set"},
+    {"name": "Application zoom level set to the correct value", "eval_function_name": "eval_zoom_level_changed"},
+    {"name": "Editor indent visual width set to the correct value", "eval_function_name": "eval_indent_width_changed"}
+  ]
+}

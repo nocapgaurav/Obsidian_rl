@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was renamed to the expected name", "eval_function_name": "eval_vault_renamed"},
+    {"name": "A canvas file was created with the expected name", "eval_function_name": "eval_canvas_created"},
+    {"name": "A file bookmark was created for the target file", "eval_function_name": "eval_file_bookmark_created"},
+    {"name": "The accent color was changed to the expected value", "eval_function_name": "eval_accent_color_set"},
+    {"name": "The daily notes template file location was set to the expected path", "eval_function_name": "eval_daily_notes_template_set"},
+    {"name": "The target property was renamed to the expected name", "eval_function_name": "eval_property_renamed"}
+  ]
+}

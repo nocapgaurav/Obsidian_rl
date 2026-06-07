@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target canvas file was created with the correct name", "eval_function_name": "eval_canvas_created"},
+    {"name": "Target property was added to the specified note's frontmatter", "eval_function_name": "eval_property_added"},
+    {"name": "Canvas snap-to-objects setting was enabled", "eval_function_name": "eval_snap_to_objects_enabled"},
+    {"name": "Editor indentation guides setting was disabled", "eval_function_name": "eval_indentation_guides_disabled"},
+    {"name": "Appearance base color scheme was changed to a light mode", "eval_function_name": "eval_base_color_scheme_changed"},
+    {"name": "Default view for new tabs was changed to reading mode", "eval_function_name": "eval_default_view_new_tabs_changed"},
+    {"name": "Page preview files setting was disabled", "eval_function_name": "eval_files_preview_disabled"}
+  ]
+}

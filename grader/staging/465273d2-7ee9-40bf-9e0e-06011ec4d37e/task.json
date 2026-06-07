@@ -1,0 +1,9 @@
+{
+  "instructions": "The \"Voidashi\" vault experiment is dead — nuke it from the workspace and scrap the \"cssclasses\" property that only existed for that project. I’m going to triage what’s worth saving, so set me up with a \"Salvaged\" folder, a \"Keepers\" bookmark group, attachments pointing to \"clean-attachments\", and accent color \"#a855f7\" to mark this as the cleanup workspace.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault",
+  "task_additional_features": ["Delete Property", "Create Folder", "Create Bookmark Group", "Set Attachments Folder Path", "Change Accent Color"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "dialog", "modal", "form", "dropdown", "color picker", "button"],
+  "task_category": "hard"
+}

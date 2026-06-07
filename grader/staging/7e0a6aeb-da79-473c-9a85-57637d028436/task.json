@@ -1,0 +1,9 @@
+{
+  "instructions": "Our design lead says the vault isn't working for her technical documentation workflow — she prefers raw markdown over the rendered view, needs the font at 18px with text running edge-to-edge on her widescreen, and wants all attachments going into \"design-assets\". We also need a \"Design Components\" base for tracking the component library, and the music-tracking base in Templates is flooding the screen — cap it at 10 results.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Base File",
+  "task_additional_features": ["Change Font Size", "Change Default Editing Mode", "Toggle Readable Line Length", "Set Attachments Folder Path", "Set Base View Result Limit"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "dialog", "dropdown", "toggle", "form", "button", "tab", "slider"],
+  "task_category": "hard"
+}

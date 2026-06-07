@@ -1,0 +1,25 @@
+{
+  "instructions": "I'm retooling my vault for a bilingual comparative literature project — I'll be writing and annotating in Arabic alongside English, so make sure the editor handles that properly. I need a \"Sources\" base for cataloging all reference materials, a bookmarked search for \"bilingual corpus analysis\" to quickly surface cross-language findings, and all new attachments should land in \"Research/PDFs\". Slim down the UI by losing the tab title bar, lock the quick switcher to existing files only, and fix the plain-text mention of \"Obsidian\" in that Steph Ango post about evergreen notes — it should be a proper wikilink.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Toggle Right-to-Left (RTL)",
+  "task_additional_features": [
+    "Create Base File",
+    "Create Search Bookmark",
+    "Set Attachments Folder Path",
+    "Toggle Tab Title Bar",
+    "Toggle Show Existing Only",
+    "Promote Unlinked Mention to Wikilink"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "toggle",
+    "button",
+    "form",
+    "context menu",
+    "modal",
+    "tab",
+    "dropdown"
+  ],
+  "task_category": "hard"
+}

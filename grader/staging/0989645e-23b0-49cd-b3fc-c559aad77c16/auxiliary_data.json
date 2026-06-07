@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was renamed to the expected name", "eval_function_name": "eval_vault_renamed"},
+    {"name": "Target note content was updated with the expected keywords", "eval_function_name": "eval_note_content_updated"},
+    {"name": "Target property was removed from the vault", "eval_function_name": "eval_property_deleted"},
+    {"name": "Font size was changed to the expected value", "eval_function_name": "eval_font_size_changed"},
+    {"name": "Readable line length setting was toggled to the expected state", "eval_function_name": "eval_readable_line_length"},
+    {"name": "Canvas snap-to-objects setting was toggled to the expected state", "eval_function_name": "eval_snap_to_objects"},
+    {"name": "New notes folder path was set to the expected location", "eval_function_name": "eval_new_notes_folder"}
+  ]
+}

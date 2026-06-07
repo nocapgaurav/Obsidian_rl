@@ -1,0 +1,9 @@
+{
+  "instructions": "Hey, we're running a team workshop on the projector next week using Obsidian. Clean out the old \"Voidashi\" vault from last time, and set up a canvas called \"Workshop Agenda\" for the visual agenda. The vault needs to be presentation-ready for the big screen — \"DD-MM-YYYY\" timestamps, font at 22, reading view by default for new tabs, strict line breaks for the activity cards, and no auto-updates disrupting us mid-session.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Canvas File",
+  "task_additional_features": ["Delete Vault", "Change Font Size", "Change Default View for New Tabs", "Change Templates Date Format", "Toggle Strict Line Breaks", "Toggle Automatic Updates"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "dropdown", "toggle", "form", "button", "slider"],
+  "task_category": "hard"
+}

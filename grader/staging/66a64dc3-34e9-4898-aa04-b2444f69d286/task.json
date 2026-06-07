@@ -1,0 +1,16 @@
+{
+  "instructions": "We're kicking off the API docs sprint and need the vault ready for the team. Drop a style guide called \"API Documentation Standards\" in Notes, and configure everything for docs work — source editing, larger text (18px), document properties hidden, attachments next to their files, canvas snap-to-objects off for freeform diagrams, and the \"aliases\" field should be tag-based.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Markdown Note",
+  "task_additional_features": [
+    "Change Default Editing Mode",
+    "Change Font Size",
+    "Change Properties in Document Display",
+    "Change Default Location for New Attachments",
+    "Toggle Snap to Objects",
+    "Change Property Type"
+  ],
+  "ui_element_types_navigated": ["context menu", "dropdown", "slider", "toggle", "sidebar", "dialog", "form"],
+  "task_category": "hard"
+}

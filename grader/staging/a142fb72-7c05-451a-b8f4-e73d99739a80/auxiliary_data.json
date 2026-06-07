@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "New vault was created with the specified name", "eval_function_name": "eval_vault_created"},
+    {"name": "Target vault item was renamed to the intended name", "eval_function_name": "eval_vault_item_renamed"},
+    {"name": "Search bookmark was created with the expected query", "eval_function_name": "eval_search_bookmark_created"},
+    {"name": "Font size was changed to the requested value", "eval_function_name": "eval_font_size_changed"},
+    {"name": "Line numbers were enabled in editor settings", "eval_function_name": "eval_line_numbers_enabled"},
+    {"name": "Auto-pair brackets was disabled in editor settings", "eval_function_name": "eval_auto_pair_brackets_disabled"},
+    {"name": "Target property type was changed to the expected type", "eval_function_name": "eval_property_type_changed"}
+  ]
+}

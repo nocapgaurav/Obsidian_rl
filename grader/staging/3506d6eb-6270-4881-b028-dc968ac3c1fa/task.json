@@ -1,0 +1,24 @@
+{
+  "instructions": "We just imported a public vault template for our CARDIO-7 clinical study but it still needs tailoring before the team can start data collection — that placeholder \"Readme\" note should be \"CARDIO-7 Protocol Summary\", daily collection logs belong in the \"Daily\" folder, and the \"cssclasses\" property carried over from the old template needs to go. For the data entry team, we need line numbers visible and the search context expanded, the accent color should be \"#4a90d9\" to match our study branding, and the \"Meetings\" base view needs the \"org\" column showing so we can track which organizations attend each review.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault Item",
+  "task_additional_features": [
+    "Set Daily Notes New File Location",
+    "Delete Property",
+    "Toggle Line Numbers",
+    "Toggle Search Show More Context",
+    "Change Accent Color",
+    "Update Base View Columns"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "form",
+    "toggle",
+    "color picker",
+    "button",
+    "dialog"
+  ],
+  "task_category": "hard"
+}

@@ -1,0 +1,15 @@
+{
+  "instructions": "I'm heading into a weekend of journaling and poetry in \"Voidashi\" — get it set up for prose work. I need strict line breaks for my poetry, quick font size zoom, daily note on startup, and the templates date format as \"DD MMMM YYYY\". Oh, and \"Algorithm_complexity\" in the Knowledge folder should now be \"Weekend Writing Ideas\".",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Switch Active Vault",
+  "task_additional_features": [
+    "Toggle Strict Line Breaks",
+    "Toggle Quick Font Size Adjustment",
+    "Change Default File to Open on Startup",
+    "Change Templates Date Format",
+    "Rename Vault Item"
+  ],
+  "ui_element_types_navigated": ["modal", "sidebar", "toggle", "dropdown", "form", "context menu", "button"],
+  "task_category": "hard"
+}

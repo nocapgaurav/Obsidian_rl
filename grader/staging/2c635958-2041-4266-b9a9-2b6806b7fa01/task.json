@@ -1,0 +1,25 @@
+{
+  "instructions": "We're kicking off the \"Synaptic Mechanisms in Learning\" paper — the secondary vault needs to reflect that name. I need a \"Reference Tracker\" base for managing sources, a saved search for \"tag:#neuroscience\", and the templates date format set to \"DD-MMM-YYYY\" for our revision log. Markdown auto-pairing wrecks my LaTeX and wikilinks are a no-go for journal submissions — and the \"Books\" base should be grouped by \"genre\" for browsing background reading.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": [
+    "Create Base File",
+    "Create Search Bookmark",
+    "Change Templates Date Format",
+    "Toggle Auto-Pair Markdown Syntax",
+    "Toggle Use Wikilinks",
+    "Set Base View Group By"
+  ],
+  "ui_element_types_navigated": [
+    "modal",
+    "context menu",
+    "sidebar",
+    "toggle",
+    "form",
+    "dropdown",
+    "button",
+    "dialog"
+  ],
+  "task_category": "hard"
+}

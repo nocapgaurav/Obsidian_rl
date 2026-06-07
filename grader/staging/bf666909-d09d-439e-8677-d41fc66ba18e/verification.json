@@ -1,0 +1,66 @@
+{
+  "task_type": "direct",
+
+  "techniques": {
+    "exploratory_discovery": {
+      "applied": 1,
+      "verified": 1,
+      "details": "Agent must scan root-level vault items to identify the junk test note (Untitled.md with gibberish content vs Readme.md with real docs). Agent must also find the Journal base file to set its limit."
+    },
+    "indirect_references": {
+      "applied": 1,
+      "verified": 1,
+      "details": "Untitled.md is never named — referred to as 'junk test note cluttering the root'. Agent must identify which of 2 root markdown files (Readme.md vs Untitled.md) is the junk one based on content."
+    },
+    "chained_operations": {
+      "applied": 1,
+      "verified": 1,
+      "details": "Agent discovers folder structure (Daily and Templates folders) in the file explorer, then uses those names to configure daily notes and template settings. Discovery feeds into settings configuration."
+    },
+    "bulk_conditional": {
+      "applied": 0,
+      "attempted": 1,
+      "details": "No natural set of items with branching conditions — each action targets a different entity/table type."
+    },
+    "cross_feature": {
+      "applied": 1,
+      "verified": 1,
+      "details": "Task spans 6+ distinct app areas: file explorer (delete item), bookmarks panel (create group), Settings > Editor (default view), Settings > Daily notes (location), Settings > Templates (folder), base view (set limit), and note editor (add property)."
+    },
+    "disambiguation": {
+      "applied": 1,
+      "verified": 1,
+      "details": "Two markdown files at root: Readme.md (legitimate documentation) and Untitled.md (junk test content). Agent must distinguish which is the 'junk test note' by examining content."
+    },
+    "non_obvious_paths": {
+      "applied": 1,
+      "verified": 1,
+      "details": "Daily notes settings, template settings, and editor settings are behind Settings gear → specific subsections. Adding a property requires opening a specific note and using the Properties UI. Journal.base is nested under Templates/Bases/ folder."
+    },
+    "state_dependent_logic": {
+      "applied": 1,
+      "verified": 1,
+      "details": "Agent must check existing vault folder structure to determine correct values for daily notes location ('Daily') and template folder ('Templates'). Must examine root file contents to identify which is junk."
+    }
+  },
+  "techniques_applied": 7,
+  "techniques_verified": 7,
+
+  "grader_validation": {
+    "eval_vault_item_deleted": 0.0,
+    "eval_bookmark_group_created": 0.0,
+    "eval_daily_notes_location": 0.0,
+    "eval_templates_folder": 0.0,
+    "eval_default_view_new_tabs": 0.0,
+    "eval_base_view_limit": 0.0,
+    "eval_property_added": 0.0,
+    "all_initially_zero": 1,
+    "reward": 0.0
+  },
+
+  "starting_url": {
+    "url": "/",
+    "status_code": 200,
+    "valid": 1
+  }
+}

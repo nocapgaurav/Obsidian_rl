@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target folder was created in the vault", "eval_function_name": "eval_folder_created"},
+    {"name": "Target base view group-by property was set correctly", "eval_function_name": "eval_base_group_by_set"},
+    {"name": "Quick font size adjustment was enabled", "eval_function_name": "eval_quick_font_size_enabled"},
+    {"name": "Automatic updates were disabled", "eval_function_name": "eval_auto_updates_disabled"},
+    {"name": "Quick switcher show existing only was enabled", "eval_function_name": "eval_show_existing_only_enabled"},
+    {"name": "Search collapse results was enabled", "eval_function_name": "eval_search_collapse_results"}
+  ]
+}

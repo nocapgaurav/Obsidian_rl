@@ -1,0 +1,9 @@
+{
+  "instructions": "We're presenting the vault at Thursday's design sprint — need a \"Workshop Agenda\" canvas for the visual board, 20px font for the projector, new tabs defaulting to reading view, strict line breaks on, page previews enabled in reading view, and template dates formatted as \"DD/MM/YYYY\" for the international team. The other vault from our pilot run is still in the list — drop it, and kill auto-updates so nothing interrupts mid-session.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Canvas File",
+  "task_additional_features": ["Change Font Size", "Change Default View for New Tabs", "Toggle Strict Line Breaks", "Toggle Reading View Preview", "Change Templates Date Format", "Delete Vault", "Toggle Automatic Updates"],
+  "ui_element_types_navigated": ["context menu", "sidebar", "slider", "dropdown", "toggle", "form", "modal", "button"],
+  "task_category": "hard"
+}

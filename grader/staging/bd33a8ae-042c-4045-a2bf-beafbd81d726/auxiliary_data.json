@@ -1,0 +1,28 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target vault was removed from the vault list",
+      "eval_function_name": "eval_vault_deleted"
+    },
+    {
+      "name": "Accent color was set to the specified hex value",
+      "eval_function_name": "eval_accent_color"
+    },
+    {
+      "name": "Target property type was changed to the expected type",
+      "eval_function_name": "eval_property_type_changed"
+    },
+    {
+      "name": "Daily notes template file location was set to the expected path",
+      "eval_function_name": "eval_daily_notes_template"
+    },
+    {
+      "name": "Quick switcher show existing only was enabled",
+      "eval_function_name": "eval_show_existing_only"
+    },
+    {
+      "name": "Search show more context was enabled",
+      "eval_function_name": "eval_search_show_more_context"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target experiment vault was removed from the vault list",
+      "eval_function_name": "eval_vault_deleted"
+    },
+    {
+      "name": "Target root note was renamed to the specified name",
+      "eval_function_name": "eval_vault_item_renamed"
+    },
+    {
+      "name": "Quick switcher configured to show existing files only",
+      "eval_function_name": "eval_show_existing_only"
+    },
+    {
+      "name": "Default file to open on startup changed to the expected option",
+      "eval_function_name": "eval_default_file_to_open"
+    },
+    {
+      "name": "Target base view sort order updated to the expected property",
+      "eval_function_name": "eval_base_sort_updated"
+    }
+  ]
+}

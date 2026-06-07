@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target canvas file was created in the vault", "eval_function_name": "eval_canvas_created"},
+    {"name": "Target vault was removed from the vault list", "eval_function_name": "eval_vault_deleted"},
+    {"name": "Font size was changed to the specified value", "eval_function_name": "eval_font_size"},
+    {"name": "Default view for new tabs was set to the expected mode", "eval_function_name": "eval_default_view_new_tabs"},
+    {"name": "Templates date format was updated to the specified pattern", "eval_function_name": "eval_templates_date_format"},
+    {"name": "Strict line breaks setting was toggled to the expected state", "eval_function_name": "eval_strict_line_breaks"},
+    {"name": "Automatic updates setting was changed to the expected state", "eval_function_name": "eval_auto_updates_disabled"}
+  ]
+}

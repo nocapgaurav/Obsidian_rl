@@ -1,0 +1,12 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was created with the expected name", "eval_function_name": "eval_vault_created"},
+    {"name": "Welcome note content includes the required onboarding topics", "eval_function_name": "eval_welcome_note_content"},
+    {"name": "Welcome note in the new vault was bookmarked", "eval_function_name": "eval_welcome_note_bookmarked"},
+    {"name": "Custom hotkey binding was added for the target command", "eval_function_name": "eval_hotkey_binding_added"},
+    {"name": "Daily notes file location was configured to the target folder", "eval_function_name": "eval_daily_notes_location_set"},
+    {"name": "Template folder location was set to the target path", "eval_function_name": "eval_template_folder_set"},
+    {"name": "Tab title bar visibility was updated to the expected state", "eval_function_name": "eval_tab_title_bar_hidden"},
+    {"name": "Editor indent width was changed to the target value", "eval_function_name": "eval_indent_width_changed"}
+  ]
+}

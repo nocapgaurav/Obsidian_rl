@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault is activated as primary", "eval_function_name": "eval_vault_activated"},
+    {"name": "Target property was renamed to the new standard name", "eval_function_name": "eval_property_renamed"},
+    {"name": "Target base view group-by is set to the specified property", "eval_function_name": "eval_base_group_by_set"},
+    {"name": "Wikilinks setting is disabled", "eval_function_name": "eval_use_wikilinks_disabled"},
+    {"name": "Default editing mode is set to the specified mode", "eval_function_name": "eval_default_editing_mode"},
+    {"name": "Editing mode status bar indicator is hidden", "eval_function_name": "eval_editing_mode_status_bar_hidden"},
+    {"name": "Target bookmark group was created with the expected name", "eval_function_name": "eval_bookmark_group_created"}
+  ]
+}

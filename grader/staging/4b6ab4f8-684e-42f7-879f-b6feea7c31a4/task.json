@@ -1,0 +1,17 @@
+{
+  "instructions": "Marcus left and I just inherited his \"Voidashi\" research vault — get me set up in there. I can’t work in dark mode, need line numbers for standup references, bracket auto-pairing drives me insane, and graph preview is just noise. His \"(TEMPLATE) Task\" template is dead weight since we use Linear, the quick switcher keeps suggesting nonexistent files, and search results don’t show enough surrounding context — sort all that out.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Switch Active Vault",
+  "task_additional_features": [
+    "Change Base Color Scheme",
+    "Toggle Line Numbers",
+    "Toggle Auto-Pair Brackets",
+    "Toggle Graph View Preview",
+    "Delete Vault Item",
+    "Toggle Show Existing Only",
+    "Toggle Search Show More Context"
+  ],
+  "ui_element_types_navigated": ["sidebar", "modal", "toggle", "dropdown", "context menu", "button", "dialog"],
+  "task_category": "hard"
+}

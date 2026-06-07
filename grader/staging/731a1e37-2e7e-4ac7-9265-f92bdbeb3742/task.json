@@ -1,0 +1,9 @@
+{
+  "instructions": "We've repurposed this vault for the \"HERALD-3\" clinical trial but it's still set up for personal use. The placeholder note at the root needs to be called \"HERALD-3 Protocol Overview\", the \"cssclasses\" property carried over from the old study protocol needs to go vault-wide, and daily data collection logs should go in the \"Daily\" folder. Brand the vault with \"#4a90d9\" as the accent color, and since clinicians will be doing line-by-line data entry checks, make sure line numbers are showing in the editor and search results show more surrounding context.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault Item",
+  "task_additional_features": ["Delete Property", "Set Daily Notes New File Location", "Change Accent Color", "Toggle Line Numbers", "Toggle Search Show More Context"],
+  "ui_element_types_navigated": ["context menu", "text input", "sidebar", "toggle", "settings", "color picker"],
+  "task_category": "hard"
+}

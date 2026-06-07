@@ -1,0 +1,22 @@
+{
+  "instructions": "My media vault is way too noisy for focused review — inline titles and the properties hover preview need to go, and the canvas should be snapping elements together for concept mapping but it's not. Templates are still on the default date format instead of \"MMM D, YYYY\", the \"Bass on Top\" reference has a stale \"created\" property from the initial import that doesn't belong, and I need a \"Listening Log\" note ready to go.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Toggle Inline Title",
+  "task_additional_features": [
+    "Toggle Properties View Preview",
+    "Toggle Snap to Objects",
+    "Change Templates Date Format",
+    "Remove Property from Note",
+    "Create Markdown Note"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "toggle",
+    "form",
+    "context menu",
+    "button",
+    "modal"
+  ],
+  "task_category": "hard"
+}

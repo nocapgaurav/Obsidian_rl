@@ -1,0 +1,9 @@
+{
+  "instructions": "We're spinning up the industry trends initiative and need the other vault as our primary workspace — accent color '#14b8a6' so we can tell it apart at a glance. The 'tags' property should be 'themes' to match our research taxonomy, we need a 'Generative AI' folder for the first trend, attachments should land in 'Same folder as current file', and search results need to be collapsed for scanning.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Switch Active Vault",
+  "task_additional_features": ["Rename Property", "Create Folder", "Change Accent Color", "Toggle Search Collapse Results", "Change Default Location for New Attachments"],
+  "ui_element_types_navigated": ["sidebar", "modal", "context menu", "dropdown", "color picker", "toggle", "button", "form"],
+  "task_category": "hard"
+}

@@ -1,0 +1,32 @@
+{
+  "task_type": "direct",
+
+  "techniques": {
+    "exploratory_discovery":   {"applied": 1, "verified": 1},
+    "indirect_references":     {"applied": 1, "verified": 1},
+    "chained_operations":      {"applied": 0, "attempted": 1},
+    "bulk_conditional":        {"applied": 0, "attempted": 1},
+    "cross_feature":           {"applied": 1, "verified": 1},
+    "disambiguation":          {"applied": 1, "verified": 1},
+    "non_obvious_paths":       {"applied": 1, "verified": 1},
+    "state_dependent_logic":   {"applied": 0, "attempted": 1}
+  },
+  "techniques_applied": 5,
+  "techniques_verified": 5,
+
+  "grader_validation": {
+    "eval_base_color_scheme": 0.0,
+    "eval_default_view_new_tabs": 0.0,
+    "eval_search_collapse_results": 0.0,
+    "eval_property_added_to_note": 0.0,
+    "eval_base_group_by_set": 0.0,
+    "all_initially_zero": 1,
+    "reward": 0.0
+  },
+
+  "starting_url": {
+    "url": "/",
+    "status_code": 200,
+    "valid": 1
+  }
+}

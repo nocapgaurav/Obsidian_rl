@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Zoom level set to the target value", "eval_function_name": "eval_zoom_level"},
+    {"name": "Readable line length setting adjusted as requested", "eval_function_name": "eval_readable_line_length"},
+    {"name": "Indentation mode updated to match requirements", "eval_function_name": "eval_indent_using_tabs"},
+    {"name": "Bookmarks page preview setting updated as requested", "eval_function_name": "eval_bookmarks_preview"},
+    {"name": "Default file to open on startup updated as requested", "eval_function_name": "eval_default_file_to_open"},
+    {"name": "Templates date format updated to target value", "eval_function_name": "eval_templates_date_format"},
+    {"name": "Target note content includes required keywords", "eval_function_name": "eval_note_content_updated"}
+  ]
+}

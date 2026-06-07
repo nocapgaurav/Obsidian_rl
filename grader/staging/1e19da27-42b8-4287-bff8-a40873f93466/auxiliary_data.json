@@ -1,0 +1,9 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target sandbox vault was created with the expected name", "eval_function_name": "eval_vault_created"},
+    {"name": "Target note content was updated with the expected audit notice phrase", "eval_function_name": "eval_readme_content_updated"},
+    {"name": "Deprecated property was removed from the target project note", "eval_function_name": "eval_property_removed"},
+    {"name": "Base view group-by was set to the expected property", "eval_function_name": "eval_base_group_by_set"},
+    {"name": "Editor properties display mode was changed to the expected value", "eval_function_name": "eval_properties_display_source"}
+  ]
+}

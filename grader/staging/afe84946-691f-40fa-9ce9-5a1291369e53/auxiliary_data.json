@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target zoom level set to the requested percentage", "eval_function_name": "eval_zoom_level_set"},
+    {"name": "Line numbers toggled to the requested state", "eval_function_name": "eval_line_numbers_enabled"},
+    {"name": "Default editing mode changed to the requested mode", "eval_function_name": "eval_default_editing_mode_set"},
+    {"name": "Target vault item deleted from the vault", "eval_function_name": "eval_vault_item_deleted"},
+    {"name": "Target property renamed to the requested name", "eval_function_name": "eval_property_renamed"},
+    {"name": "Quick switcher restricted to show existing files only", "eval_function_name": "eval_show_existing_only_enabled"}
+  ]
+}

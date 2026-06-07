@@ -1,0 +1,9 @@
+{
+  "instructions": "I’m wrapping up the \"Minimal Theme\" project and archiving this vault — the note needs \"Project completed - archived\" as its final line, \"tags\" should become \"archive-tags\" for long-term storage, and the Projects view should be capped to the same limit as the Movies \"Last seen\" view. Attachments should go to \"Archived/Assets\", text should be 18px for my final review, and auto-pairing brackets should be off since the vault uses custom notation.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Property",
+  "task_additional_features": ["Edit Note Content", "Set Base View Result Limit", "Set Attachments Folder Path", "Change Font Size", "Toggle Auto-Pair Brackets"],
+  "ui_element_types_navigated": ["textarea", "context menu", "modal", "sidebar", "toggle", "slider", "form", "popover"],
+  "task_category": "hard"
+}

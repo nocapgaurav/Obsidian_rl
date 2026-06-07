@@ -1,0 +1,32 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target vault was created with the correct name",
+      "eval_function_name": "eval_vault_created"
+    },
+    {
+      "name": "Target vault item was renamed to the expected name",
+      "eval_function_name": "eval_vault_item_renamed"
+    },
+    {
+      "name": "Target property type was changed to the expected type",
+      "eval_function_name": "eval_property_type_changed"
+    },
+    {
+      "name": "Editor font size was set to the expected value",
+      "eval_function_name": "eval_font_size_changed"
+    },
+    {
+      "name": "Line numbers setting was enabled",
+      "eval_function_name": "eval_line_numbers_enabled"
+    },
+    {
+      "name": "Automatic updates setting was disabled",
+      "eval_function_name": "eval_auto_updates_disabled"
+    },
+    {
+      "name": "Search bookmark was created with the expected query",
+      "eval_function_name": "eval_search_bookmark_created"
+    }
+  ]
+}

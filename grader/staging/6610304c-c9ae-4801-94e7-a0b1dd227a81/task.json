@@ -1,0 +1,9 @@
+{
+  "instructions": "HR is onboarding a new batch of hires and needs the vault set up for them. They'll need a note called \"Onboarding Master Checklist\" in the \"References\" folder, a \"HR Quick Links\" bookmark group, daily notes using \"Templates/Daily Note Template\" as their template, and new notes going to \"References\" by default - also the \"tags\" property is leftover from the old tracking system so please remove it. The bold formatting shortcut clashes with the HR portal so clear that binding, and cap the \"Meetings\" view in the \"Meetings\" base at 10 results to keep things focused.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Markdown Note",
+  "task_additional_features": ["Create Bookmark Group", "Set Daily Notes Template File Location", "Set New Notes Folder Path", "Delete Property", "Set Base View Result Limit", "Remove Hotkey Binding"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "form", "text input", "tab", "modal", "button", "dialog"],
+  "task_category": "hard"
+}

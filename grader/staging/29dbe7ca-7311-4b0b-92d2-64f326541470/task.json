@@ -1,0 +1,9 @@
+{
+  "instructions": "Just signed the deal for \"Midnight at Harrowgate\" and my vault is completely unprepared for this mystery. I'll be structuring the book around \"Suspects\", \"Crime Scenes\", and \"Red Herrings\" folders, and I need an \"Evidence Board\" bookmark group for tracking clues across chapters. Character profiles should come from the root \"Templates\" folder, the look needs to be \"#c06040\" — something moody — and my interrogation dialogue keeps losing its line breaks, so that formatting needs to hold.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Folder",
+  "task_additional_features": ["Create Bookmark Group", "Set Template Folder Location", "Change Accent Color", "Toggle Strict Line Breaks"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "button", "form", "toggle", "color picker", "dialog"],
+  "task_category": "hard"
+}

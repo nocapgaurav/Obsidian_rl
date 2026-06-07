@@ -1,0 +1,36 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "New notes folder set to specified directory",
+      "eval_function_name": "eval_new_notes_folder"
+    },
+    {
+      "name": "Default editing mode set to expected value",
+      "eval_function_name": "eval_default_editing_mode"
+    },
+    {
+      "name": "Indent visual width set to expected size",
+      "eval_function_name": "eval_indent_visual_width"
+    },
+    {
+      "name": "Quick font size adjustment toggle enabled",
+      "eval_function_name": "eval_quick_font_size_adjustment"
+    },
+    {
+      "name": "Canvas snap to objects toggle enabled",
+      "eval_function_name": "eval_snap_to_objects"
+    },
+    {
+      "name": "Target note updated with required protocol content",
+      "eval_function_name": "eval_note_content_protocol"
+    },
+    {
+      "name": "Target note has expected property in frontmatter",
+      "eval_function_name": "eval_property_added"
+    },
+    {
+      "name": "Search bookmark created with expected query",
+      "eval_function_name": "eval_search_bookmark"
+    }
+  ]
+}

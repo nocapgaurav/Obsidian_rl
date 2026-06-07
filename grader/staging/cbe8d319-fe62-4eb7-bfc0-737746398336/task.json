@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm adopting a weekly review habit and the vault needs to support it — please create a \"Weekly Review\" note, make sure daily notes land in \"Daily\", and set the template date format to \"MMMM Do, YYYY\" for clean headings. Default new notes to \"Notes\" and switch new tabs to reading mode since I'm doing more reviewing than writing. Oh, and that meeting note about Steph from September has an empty \"type\" property — clean it up.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Markdown Note",
+  "task_additional_features": ["Set Daily Notes New File Location", "Change Templates Date Format", "Set New Notes Folder Path", "Remove Property from Note", "Change Default View for New Tabs"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "form", "toggle", "dropdown", "button", "dialog"],
+  "task_category": "hard"
+}

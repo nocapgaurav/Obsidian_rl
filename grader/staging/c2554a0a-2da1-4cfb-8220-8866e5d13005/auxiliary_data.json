@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was activated as the primary workspace", "eval_function_name": "eval_vault_activated"},
+    {"name": "Target property was renamed to the new convention name", "eval_function_name": "eval_property_renamed"},
+    {"name": "Target base view grouping was set to the specified property", "eval_function_name": "eval_base_view_group_by_set"},
+    {"name": "Target bookmark group was created", "eval_function_name": "eval_bookmark_group_created"},
+    {"name": "Target vault item was moved to the correct folder", "eval_function_name": "eval_vault_item_moved"},
+    {"name": "Default editing mode was changed to the requested mode", "eval_function_name": "eval_default_editing_mode"}
+  ]
+}

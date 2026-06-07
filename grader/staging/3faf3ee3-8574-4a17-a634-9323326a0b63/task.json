@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm starting my new novel \"Crimson Meridian\" and the other vault needs to carry that title — it's going to be my dedicated writing space. I'll need a \"Worldbuilding\" folder for my lore notes, a \"Plot Threads\" bookmark group for quick reference, and templates pulling from \"Templates\" for character sheets. The accent color should be \"#e6a058\" for a warm feel, and strict line breaks need to be on so dialogue formatting stays intact.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": ["Create Folder", "Create Bookmark Group", "Set Template Folder Location", "Change Accent Color", "Toggle Strict Line Breaks"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "toggle", "color picker", "form", "button"],
+  "task_category": "hard"
+}

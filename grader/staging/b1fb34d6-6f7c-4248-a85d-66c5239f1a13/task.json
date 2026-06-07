@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm converting my Obsidian into a sabbatical journal for Japan — the vault I'm not currently using should become \"Sabbatical Reflections\", daily notes should go to \"Daily/Sabbatical\", and I need \"Kyoto temples\" in my search history so my research is queued up. My sabbatical goals — \"daily meditation, photography walks, and temple sketching\" — should go in the Japan trip note, properties in the editor should be hidden for distraction-free journaling, the quick switcher should only show existing files, and the zoom should be at 150 for my tablet.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": ["Edit Note Content", "Set Daily Notes New File Location", "Add Search History Entry", "Change Properties in Document Display", "Toggle Show Existing Only", "Change Zoom Level"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "form", "dropdown", "toggle", "slider", "textarea"],
+  "task_category": "hard"
+}

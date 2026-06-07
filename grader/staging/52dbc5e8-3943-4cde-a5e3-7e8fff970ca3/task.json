@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm switching from blogging to video production and the vault needs to match. \"Voidashi\" should become \"Video Production Hub\", I'll need an \"Episode Storyboard\" canvas for storyboarding, and the \"status\" property on the \"Buy wisely\" note is leftover blog tracking that needs to go. Also templates should use \"HH:mm:ss\" for timecodes and attachments should default to a subfolder under the current folder.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Canvas File",
+  "task_additional_features": ["Rename Vault", "Remove Property from Note", "Change Templates Time Format", "Change Default Location for New Attachments"],
+  "ui_element_types_navigated": ["context menu", "sidebar", "modal", "form", "dropdown", "toggle", "button", "tab"],
+  "task_category": "hard"
+}

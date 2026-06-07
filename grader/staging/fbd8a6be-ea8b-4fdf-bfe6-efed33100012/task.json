@@ -1,0 +1,23 @@
+{
+  "instructions": "I'm going all-in on Zettelkasten. The \"Evergreen\" category note should serve as the hub — please add a \"role\" property to it and work \"entry point to the knowledge graph\" into its description. The \"Journal\" base is a mess with no sorting, the \"Readme\" mentions \"Obsidian\" without a proper graph link, and the editor still needs strict line breaks and source mode for serious writing.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Edit Note Content",
+  "task_additional_features": [
+    "Add Property to Note",
+    "Update Base View Sort Order",
+    "Promote Unlinked Mention to Wikilink",
+    "Toggle Strict Line Breaks",
+    "Change Default Editing Mode"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "form",
+    "dropdown",
+    "toggle",
+    "button",
+    "context menu",
+    "textarea"
+  ],
+  "task_category": "hard"
+}

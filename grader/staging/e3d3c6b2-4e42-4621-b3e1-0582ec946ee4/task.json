@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm doing a taxonomy overhaul of the vault this week. We need a \"Taxonomy\" folder for the new intake area and new notes should default to landing there. The \"Jazz\" note is missing a \"category\" property, \"Paul Chambers\" mentions \"Albums\" in plain text without linking it, and the \"Games\" base would be much easier to browse sorted by \"rating\". Please also make sure search term explanations are turned on for the overhaul.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Folder",
+  "task_additional_features": ["Add Property to Note", "Promote Unlinked Mention to Wikilink", "Update Base View Sort Order", "Change Default Location for New Notes", "Toggle Search Explain Terms"],
+  "ui_element_types_navigated": ["context menu", "sidebar", "form", "dropdown", "toggle", "button", "tab", "picker"],
+  "task_category": "hard"
+}

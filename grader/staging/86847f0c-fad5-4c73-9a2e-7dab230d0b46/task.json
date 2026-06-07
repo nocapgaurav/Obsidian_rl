@@ -1,0 +1,24 @@
+{
+  "instructions": "I'm pivoting from blogging to video production and the vault needs a full overhaul — rename \"Voidashi\" to \"Voidashi Studios\" for the new channel, create an \"Episode Storyboard\" canvas for visual episode planning, and clean the blog-era \"status\" property off the \"Minimal Theme\" note. I also want the \"cast\" column visible in the \"All\" view on the \"Shows\" base for casting reference, templates time format set to \"HH:mm:ss\" for frame timestamps, and new attachments routed to a subfolder under the current file to keep episode media organized.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Canvas File",
+  "task_additional_features": [
+    "Rename Vault",
+    "Remove Property from Note",
+    "Update Base View Columns",
+    "Change Templates Time Format",
+    "Change Default Location for New Attachments"
+  ],
+  "ui_element_types_navigated": [
+    "context menu",
+    "sidebar",
+    "modal",
+    "dialog",
+    "form",
+    "dropdown",
+    "toggle",
+    "button"
+  ],
+  "task_category": "hard"
+}

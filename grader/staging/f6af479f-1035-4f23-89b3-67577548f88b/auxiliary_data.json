@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was activated", "eval_function_name": "eval_vault_activated"},
+    {"name": "Target vault item was renamed to the expected name", "eval_function_name": "eval_vault_item_renamed"},
+    {"name": "Strict line breaks setting was toggled to the expected state", "eval_function_name": "eval_strict_line_breaks"},
+    {"name": "Quick font size adjustment setting was toggled to the expected state", "eval_function_name": "eval_quick_font_size_adjustment"},
+    {"name": "Templates date format was changed to the expected value", "eval_function_name": "eval_templates_date_format"},
+    {"name": "Default file to open on startup was changed to the expected value", "eval_function_name": "eval_default_file_to_open"}
+  ]
+}

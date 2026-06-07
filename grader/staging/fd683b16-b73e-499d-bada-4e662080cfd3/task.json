@@ -1,0 +1,26 @@
+{
+  "instructions": "My Japan trip notes are finally turning into a proper post series — get the vault ready for it. I need a note called \"Japan Travel Series\" for the first draft, the meeting note with Steph bookmarked for reference, and the \"aliases\" property needs to be date type for publication tracking. Template dates should be \"YYYY/MM/DD\", new notes should default to \"Clippings\", and for writing, lose the ribbon and auto-pairing but give me more context in search results.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Markdown Note",
+  "task_additional_features": [
+    "Create File Bookmark",
+    "Change Property Type",
+    "Change Templates Date Format",
+    "Set New Notes Folder Path",
+    "Toggle Show Ribbon",
+    "Toggle Auto-Pair Markdown Syntax",
+    "Toggle Search Show More Context"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "modal",
+    "form",
+    "toggle",
+    "dropdown",
+    "button",
+    "dialog"
+  ],
+  "task_category": "hard"
+}

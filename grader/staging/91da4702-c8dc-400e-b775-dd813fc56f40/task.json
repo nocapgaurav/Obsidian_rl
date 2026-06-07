@@ -1,0 +1,9 @@
+{
+  "instructions": "We're wrapping up the Kepano consulting engagement and the vault needs to be ready for client handoff. The \"Readme\" note should close with \"Engagement complete. All deliverables transferred to client.\" and our archival standard requires the \"tags\" property to be called \"archive-tags\" going forward. For the review walkthrough, the \"Table\" view in the \"Projects\" base should be capped at 5 entries, new attachments should land in \"Handoff/Deliverables\", and the font size should be 20.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Edit Note Content",
+  "task_additional_features": ["Rename Property", "Set Base View Result Limit", "Set Attachments Folder Path", "Change Font Size"],
+  "ui_element_types_navigated": ["sidebar", "textarea", "context menu", "modal", "form", "slider", "button"],
+  "task_category": "hard"
+}

@@ -1,0 +1,27 @@
+{
+  "instructions": "We're launching our weekly newsletter and I need the vault ready — a note called \"Weekly Digest - June Edition\" for this week's draft, all new notes going into \"Notes\" from now on, and templates using \"MMMM DD, YYYY\" for the date format. Search should show expanded context so I can research past issues, that analysis note sitting in Notes needs to be bookmarked for easy reference, and the \"tags\" property should be a date field for tracking our publication schedule. I also prefer a stripped-down writing interface — no ribbon, no outline preview, no file previews.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Markdown Note",
+  "task_additional_features": [
+    "Set New Notes Folder Path",
+    "Change Templates Date Format",
+    "Toggle Search Show More Context",
+    "Create File Bookmark",
+    "Change Property Type",
+    "Toggle Show Ribbon",
+    "Toggle Outline Preview",
+    "Toggle Files Preview"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "modal",
+    "toggle",
+    "dropdown",
+    "form",
+    "button",
+    "tab"
+  ],
+  "task_category": "hard"
+}

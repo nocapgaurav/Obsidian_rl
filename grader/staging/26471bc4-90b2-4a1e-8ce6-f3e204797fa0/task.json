@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm kicking off a bilingual Arabic-English research project and the vault needs to be ready — I'll need a \"Research Sources\" base for cataloging materials, a bookmarked search for \"lang:ar OR lang:en\" so I can pull up cross-language references instantly, and all new attachments routed to \"Research/Attachments\" for the PDFs and scans. Since half my writing will be in Arabic the editor needs right-to-left support, the tab title bar needs to go for more vertical space, lock the quick switcher to existing files only, and fix the plain-text mention of \"Obsidian\" in the \"Readme\" so it's a proper wikilink.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Base File",
+  "task_additional_features": ["Create Search Bookmark", "Set Attachments Folder Path", "Toggle Right-to-Left (RTL)", "Toggle Tab Title Bar", "Toggle Show Existing Only", "Promote Unlinked Mention to Wikilink"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "form", "toggle", "button", "modal", "dialog", "tab"],
+  "task_category": "hard"
+}

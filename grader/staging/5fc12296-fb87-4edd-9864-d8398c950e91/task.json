@@ -1,0 +1,9 @@
+{
+  "instructions": "I just got confirmed to speak at a conference on \"composability\" and I need my Obsidian vault set up for talk prep. I'll need a canvas called \"Talk Roadmap\" in \"03 - Meta\" for the presentation layout, templates should come from the \"Templates\" folder, and new notes should default to the \"Notes\" folder. I also need \"composability\" in my search history for quick access, a keyboard shortcut for the insert template command since I'll be drafting nonstop, and the inline title turned off for a cleaner editing view.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Canvas File",
+  "task_additional_features": ["Add Search History Entry", "Set Template Folder Location", "Change Default Location for New Notes", "Add Custom Hotkey Binding", "Toggle Inline Title"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "toggle", "dropdown", "form", "button", "tab"],
+  "task_category": "hard"
+}

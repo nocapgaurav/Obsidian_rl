@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm starting a property audit sprint this week and the vault needs prep. Create a sandbox called \"Property Audit Sandbox\" for testing, update \"Practical Usage Guide\" with a \"Property Audit Checklist\" section noting that \"cover\" is deprecated, and clean \"cover\" off \"The Machine Stops\" since it was never populated. I need the \"Albums\" base grouped by \"artist\" to spot gaps, and the editor should show raw frontmatter source instead of the rendered properties view for the audit.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Remove Property from Note",
+  "task_additional_features": ["Create New Vault", "Edit Note Content", "Set Base View Group By", "Change Properties in Document Display"],
+  "ui_element_types_navigated": ["sidebar", "modal", "form", "context menu", "dropdown", "settings panel", "button"],
+  "task_category": "hard"
+}

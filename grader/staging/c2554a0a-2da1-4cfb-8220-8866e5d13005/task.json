@@ -1,0 +1,9 @@
+{
+  "instructions": "Q3 onboarding prep is falling behind — \"Voidashi\" should be our active vault by now, the \"tags\" property was supposed to be renamed to \"labels\" weeks ago, and \"In good hands\" is still filed under Clippings when it’s clearly a \"Notes\" item. The \"Favorites\" view on Movies needs entries grouped by \"director\", we still don’t have a \"Standards Library\" bookmark group, and the team wants source mode as the default editor — please get all of this sorted.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Switch Active Vault",
+  "task_additional_features": ["Rename Property", "Set Base View Group By", "Create Bookmark Group", "Move Vault Item to Different Folder", "Change Default Editing Mode"],
+  "ui_element_types_navigated": ["sidebar", "modal", "dropdown", "context menu", "dialog", "button", "toggle", "tab"],
+  "task_category": "hard"
+}

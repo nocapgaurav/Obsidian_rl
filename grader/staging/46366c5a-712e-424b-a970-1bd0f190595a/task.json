@@ -1,0 +1,9 @@
+{
+  "instructions": "That trip to Kyoto has me rethinking things — bump \"Fushimi Inari\" up to an \"8\" in my notes. I'm also switching over to \"Voidashi\" as my main vault, so set it up for comfortable long sessions — light theme, reading preview enabled, attachments stored with their notes, template timestamps in \"hh:mm A\", and a fresh \"Knowledge Map\" canvas to start mapping out ideas visually.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Switch Active Vault",
+  "task_additional_features": ["Update Property Value on Note", "Create Canvas File", "Change Base Color Scheme", "Toggle Reading View Preview", "Change Templates Time Format", "Change Default Location for New Attachments"],
+  "ui_element_types_navigated": ["sidebar", "modal", "dropdown", "toggle", "form", "context menu", "button"],
+  "task_category": "hard"
+}

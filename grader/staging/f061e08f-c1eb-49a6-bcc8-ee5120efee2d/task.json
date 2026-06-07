@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm starting a knowledge graph optimization sprint and need a \"Note Connectivity\" base for link analysis, plus the \"Movies\" base grouped by \"director\" in its \"All\" view to surface connection patterns. The audit workspace needs Markdown links instead of wikilinks, quick font sizing for zooming, compact search results, no canvas grid snapping, and new tabs opening in the background so reference notes don't steal my focus.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Base File",
+  "task_additional_features": ["Set Base View Group By", "Toggle Use Wikilinks", "Toggle Quick Font Size Adjustment", "Toggle Search Collapse Results", "Toggle Snap to Grid", "Toggle Always Focus New Tabs"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "dropdown", "toggle", "button", "modal"],
+  "task_category": "hard"
+}

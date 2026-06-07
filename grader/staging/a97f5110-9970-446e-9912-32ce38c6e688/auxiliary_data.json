@@ -1,0 +1,28 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target vault is now the active vault",
+      "eval_function_name": "eval_vault_activated"
+    },
+    {
+      "name": "Target reference note moved to the correct folder",
+      "eval_function_name": "eval_vault_item_moved"
+    },
+    {
+      "name": "Accent color updated to the specified brand color",
+      "eval_function_name": "eval_accent_color_changed"
+    },
+    {
+      "name": "Daily notes new file location set to the specified folder",
+      "eval_function_name": "eval_daily_notes_location"
+    },
+    {
+      "name": "Default attachment location changed to save alongside current file",
+      "eval_function_name": "eval_attachment_location"
+    },
+    {
+      "name": "Reading view preview is enabled",
+      "eval_function_name": "eval_reading_view_preview"
+    }
+  ]
+}

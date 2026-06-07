@@ -1,0 +1,9 @@
+{
+  "instructions": "We're prepping for competitive analysis — the \"Companies\" note needs to be bookmarked for quick access, and the \"Obsidian\" entry needs a \"market_segment\" property for segment tracking. \"Product usage analysis\" is filed under Notes but it belongs in \"References\", and I want \"emergence\" saved as a search query so I can get back to it. Switch us to the \"Voidashi\" vault, and clean up the workspace — ribbon hidden, properties view preview off.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create File Bookmark",
+  "task_additional_features": ["Add Property to Note", "Move Vault Item to Different Folder", "Add Search History Entry", "Switch Active Vault", "Toggle Show Ribbon", "Toggle Properties View Preview"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "toggle", "form", "button", "dropdown"],
+  "task_category": "hard"
+}

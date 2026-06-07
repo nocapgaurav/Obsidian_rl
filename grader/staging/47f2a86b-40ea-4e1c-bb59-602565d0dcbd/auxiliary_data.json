@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault activated as primary workspace", "eval_function_name": "eval_vault_activated"},
+    {"name": "Target property renamed to the new taxonomy term", "eval_function_name": "eval_property_renamed"},
+    {"name": "Target folder created for the new trend category", "eval_function_name": "eval_folder_created"},
+    {"name": "Accent color set to the specified value", "eval_function_name": "eval_accent_color_set"},
+    {"name": "Search collapse results toggled to the expected state", "eval_function_name": "eval_search_collapse_results"},
+    {"name": "Default attachment location changed to the specified setting", "eval_function_name": "eval_default_attachment_location"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target note content updated with session objectives", "eval_function_name": "eval_note_content_updated"},
+    {"name": "Default file to open on startup changed to intended option", "eval_function_name": "eval_default_file_to_open"},
+    {"name": "Zoom level set to target percentage", "eval_function_name": "eval_zoom_level"},
+    {"name": "Templates date format changed to target format", "eval_function_name": "eval_templates_date_format"},
+    {"name": "Target property type changed to intended type", "eval_function_name": "eval_property_type_changed"}
+  ]
+}

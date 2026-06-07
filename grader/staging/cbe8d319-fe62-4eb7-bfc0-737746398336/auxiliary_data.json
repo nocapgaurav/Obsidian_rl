@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target markdown note was created", "eval_function_name": "eval_weekly_review_note_created"},
+    {"name": "Daily notes new file location was set to the specified folder", "eval_function_name": "eval_daily_notes_location"},
+    {"name": "Templates date format was updated to the specified format", "eval_function_name": "eval_templates_date_format"},
+    {"name": "New notes folder path was set to the specified folder", "eval_function_name": "eval_new_notes_folder"},
+    {"name": "Target property was removed from the specified note", "eval_function_name": "eval_property_removed"},
+    {"name": "Default view for new tabs was changed to the expected mode", "eval_function_name": "eval_default_view_new_tabs"}
+  ]
+}

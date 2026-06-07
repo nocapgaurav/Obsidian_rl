@@ -1,0 +1,9 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was removed from the vault list", "eval_function_name": "eval_vault_deleted"},
+    {"name": "Target note was moved to the correct folder", "eval_function_name": "eval_item_moved_to_correct_folder"},
+    {"name": "A file bookmark was created for the target note", "eval_function_name": "eval_file_bookmark_created"},
+    {"name": "Default file to open on startup was changed to the expected value", "eval_function_name": "eval_default_file_to_open"},
+    {"name": "Canvas snap-to-grid setting was enabled", "eval_function_name": "eval_snap_to_grid_enabled"}
+  ]
+}

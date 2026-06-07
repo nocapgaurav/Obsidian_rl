@@ -1,0 +1,9 @@
+{
+  "instructions": "Lyra starts Monday and needs her own workspace ready — a vault called \"Lyra Workspace\" with our 14px font standard, a \"Quick Reference\" bookmark group, \"Project Atlas\" in the search history since that's her team, and opening to a fresh note by default. The Kepano vault still has the previous occupant's \"aliases\" property cluttering things up — get rid of it.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": ["Change Font Size", "Create Bookmark Group", "Add Search History Entry", "Delete Property", "Change Default File to Open on Startup"],
+  "ui_element_types_navigated": ["modal", "slider", "dropdown", "button", "sidebar", "dialog", "form", "context menu"],
+  "task_category": "hard"
+}

@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was created with the expected name", "eval_function_name": "eval_vault_created"},
+    {"name": "Target folder was created in the vault", "eval_function_name": "eval_folder_created"},
+    {"name": "Daily notes new file location set to the expected path", "eval_function_name": "eval_daily_notes_location"},
+    {"name": "Attachments folder path set to the expected value", "eval_function_name": "eval_attachments_folder"},
+    {"name": "Line numbers toggled to the expected state", "eval_function_name": "eval_line_numbers"},
+    {"name": "Base color scheme changed to the expected value", "eval_function_name": "eval_base_color_scheme"}
+  ]
+}

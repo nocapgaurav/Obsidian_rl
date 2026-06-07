@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm starting my \"Computational Linguistics Survey\" paper for a European conference submission. That unused vault is just sitting there — make it my dedicated paper workspace with a \"Citation Tracker\" base to organize sources and a saved search for \"#comp-linguistics\" to find related notes. For the revision log use \"DD/MM/YYYY\" date format, and everything should be plain markdown — no wikilink syntax or inline title headers, since the journal requires standard formatting.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": ["Create Base File", "Create Search Bookmark", "Change Templates Date Format", "Toggle Inline Title", "Toggle Use Wikilinks"],
+  "ui_element_types_navigated": ["context menu", "modal", "sidebar", "toggle", "form", "button", "tab"],
+  "task_category": "hard"
+}

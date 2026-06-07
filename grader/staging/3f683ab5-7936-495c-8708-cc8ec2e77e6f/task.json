@@ -1,0 +1,9 @@
+{
+  "instructions": "End of year archive time — I need a \"Year-End Research Index\" base to catalog our research outputs, the \"cssclasses\" property that no notes are even using can go now that the review cycle is done, and there should be a search bookmark for \"status: draft\" to track unpublished drafts. For the new year, template dates should be \"DD/MM/YYYY\", scroll-wheel font sizing should be on, and bracket auto-pairing off — it keeps getting in the way during raw markdown review.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Base File",
+  "task_additional_features": ["Delete Property", "Create Search Bookmark", "Change Templates Date Format", "Toggle Quick Font Size Adjustment", "Toggle Auto-Pair Brackets"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "form", "toggle", "dropdown", "button", "dialog"],
+  "task_category": "hard"
+}

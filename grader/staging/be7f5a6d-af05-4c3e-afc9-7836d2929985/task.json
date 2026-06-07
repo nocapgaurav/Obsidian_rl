@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm setting up for a morning journaling practice — daily entries should land in \"Daily\" and new notes in \"Notes\", with \"MMMM Do, YYYY\" as the templates date format for readable headers. I also want tabs opening in reading mode by default and canvas snap-to-objects off. Get me started with a note called \"Morning Reflections\", and clean up the stray \"clipped\" property on the \"Buy wisely\" clipping.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Markdown Note",
+  "task_additional_features": ["Set Daily Notes New File Location", "Set New Notes Folder Path", "Change Templates Date Format", "Change Default View for New Tabs", "Toggle Snap to Objects", "Remove Property from Note"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "toggle", "dropdown", "form", "button", "modal"],
+  "task_category": "hard"
+}

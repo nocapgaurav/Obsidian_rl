@@ -1,0 +1,59 @@
+{
+  "task_type": "direct",
+
+  "techniques": {
+    "exploratory_discovery": {
+      "applied": 1,
+      "verified": 1
+    },
+    "indirect_references": {
+      "applied": 1,
+      "verified": 1
+    },
+    "chained_operations": {
+      "applied": 1,
+      "verified": 1
+    },
+    "bulk_conditional": {
+      "applied": 0,
+      "attempted": 1
+    },
+    "cross_feature": {
+      "applied": 1,
+      "verified": 1
+    },
+    "disambiguation": {
+      "applied": 1,
+      "verified": 1
+    },
+    "non_obvious_paths": {
+      "applied": 1,
+      "verified": 1
+    },
+    "state_dependent_logic": {
+      "applied": 1,
+      "verified": 1
+    }
+  },
+  "techniques_applied": 7,
+  "techniques_verified": 7,
+
+  "grader_validation": {
+    "eval_markdown_note_created": 0.0,
+    "eval_file_bookmark_created": 0.0,
+    "eval_property_type_changed": 0.0,
+    "eval_templates_date_format": 0.0,
+    "eval_new_notes_folder": 0.0,
+    "eval_show_ribbon": 0.0,
+    "eval_auto_pair_markdown_syntax": 0.0,
+    "eval_search_show_more_context": 0.0,
+    "all_initially_zero": 1,
+    "reward": 0.0
+  },
+
+  "starting_url": {
+    "url": "/",
+    "status_code": 200,
+    "valid": 1
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was removed from the vault list", "eval_function_name": "eval_vault_deleted"},
+    {"name": "Target note property value was updated to the requested status", "eval_function_name": "eval_property_value_updated"},
+    {"name": "Target vault item was renamed to the expected name", "eval_function_name": "eval_vault_item_renamed"},
+    {"name": "Quick switcher setting was updated to restrict to existing files", "eval_function_name": "eval_show_existing_only"},
+    {"name": "Target base view sort order was updated with the expected field", "eval_function_name": "eval_base_sort_updated"}
+  ]
+}

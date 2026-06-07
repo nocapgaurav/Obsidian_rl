@@ -1,0 +1,14 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target markdown note was created in the vault", "eval_function_name": "eval_markdown_note_created"},
+    {"name": "Always focus new tabs setting was toggled to the expected state", "eval_function_name": "eval_always_focus_new_tabs"},
+    {"name": "Strict line breaks setting was toggled to the expected state", "eval_function_name": "eval_strict_line_breaks"},
+    {"name": "Backlinks at bottom of notes setting was toggled to the expected state", "eval_function_name": "eval_show_backlinks_at_bottom"},
+    {"name": "Target base view sort order was updated with the expected property", "eval_function_name": "eval_base_sort_updated"},
+    {"name": "Target property type was changed to the expected type", "eval_function_name": "eval_property_type_changed"},
+    {"name": "Canvas snap to grid setting was toggled to the expected state", "eval_function_name": "eval_snap_to_grid"},
+    {"name": "Search explain terms setting was toggled to the expected state", "eval_function_name": "eval_search_explain_terms"},
+    {"name": "Bookmarks preview setting was toggled to the expected state", "eval_function_name": "eval_page_preview_bookmarks"},
+    {"name": "Automatic updates setting was toggled to the expected state", "eval_function_name": "eval_auto_updates"}
+  ]
+}

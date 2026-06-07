@@ -1,0 +1,9 @@
+{
+  "instructions": "We're onboarding three new technical writers next week and our vault is nowhere close to the documentation standards we agreed on. The \"tags\" property needs to be \"labels\" per the team vocabulary, and we're missing a \"System Architecture\" canvas for the architecture overview. On the settings side, auto-updates should be off during sprints, attachments should live next to their source notes, search explanations need to be visible for newcomers, and indentation should use spaces to match our code formatter.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Property",
+  "task_additional_features": ["Create Canvas File", "Toggle Automatic Updates", "Change Default Location for New Attachments", "Toggle Search Explain Terms", "Toggle Indent Using Tabs"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "dialog", "toggle", "dropdown", "button", "form"],
+  "task_category": "hard"
+}

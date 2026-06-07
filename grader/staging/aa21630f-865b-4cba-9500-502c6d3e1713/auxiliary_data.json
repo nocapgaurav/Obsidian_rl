@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target canvas file was created with the correct name", "eval_function_name": "eval_canvas_created"},
+    {"name": "Target vault was renamed to the intended name", "eval_function_name": "eval_vault_renamed"},
+    {"name": "Target column is visible in the specified base view", "eval_function_name": "eval_base_column_visible"},
+    {"name": "Target property was removed from the specified note", "eval_function_name": "eval_property_removed"},
+    {"name": "Templates time format was updated to the intended value", "eval_function_name": "eval_templates_time_format"},
+    {"name": "Default location for new attachments was changed to the intended setting", "eval_function_name": "eval_default_attachment_location"}
+  ]
+}

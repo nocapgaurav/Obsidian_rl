@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target canvas file was created with the expected name", "eval_function_name": "eval_canvas_created"},
+    {"name": "Target column is visible in the specified base view", "eval_function_name": "eval_base_view_author_column"},
+    {"name": "Target property was removed from the specified note", "eval_function_name": "eval_property_cover_removed"},
+    {"name": "Line numbers are enabled in editor settings", "eval_function_name": "eval_line_numbers_enabled"},
+    {"name": "Reading view preview is enabled in page preview settings", "eval_function_name": "eval_reading_view_enabled"},
+    {"name": "Snap to objects is disabled in canvas settings", "eval_function_name": "eval_snap_to_objects_disabled"},
+    {"name": "Default file to open on startup was changed to the expected value", "eval_function_name": "eval_default_file_new_note"}
+  ]
+}

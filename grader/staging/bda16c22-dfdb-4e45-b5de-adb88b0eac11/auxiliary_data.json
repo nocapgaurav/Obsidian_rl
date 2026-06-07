@@ -1,0 +1,12 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target inactive vault was removed from the vault list", "eval_function_name": "eval_vault_deleted"},
+    {"name": "Target folder was created in the vault", "eval_function_name": "eval_folder_created"},
+    {"name": "Target migration-tracking property was removed from the target note", "eval_function_name": "eval_property_removed"},
+    {"name": "Accent color was changed to the requested value", "eval_function_name": "eval_accent_color"},
+    {"name": "Templates date format was changed to the requested value", "eval_function_name": "eval_templates_date_format"},
+    {"name": "Strict line breaks setting was enabled", "eval_function_name": "eval_strict_line_breaks"},
+    {"name": "Reading view preview setting was enabled", "eval_function_name": "eval_reading_view_preview"},
+    {"name": "Automatic updates setting was disabled", "eval_function_name": "eval_auto_updates_disabled"}
+  ]
+}

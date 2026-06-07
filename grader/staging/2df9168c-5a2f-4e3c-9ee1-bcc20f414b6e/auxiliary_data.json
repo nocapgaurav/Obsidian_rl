@@ -1,0 +1,12 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was created with the expected name", "eval_function_name": "eval_vault_created"},
+    {"name": "Target folder was created in the vault", "eval_function_name": "eval_folder_created"},
+    {"name": "Target property was renamed to the intended name", "eval_function_name": "eval_property_renamed"},
+    {"name": "Attachments folder path was set to the expected location", "eval_function_name": "eval_attachments_folder_set"},
+    {"name": "Tab title bar was disabled", "eval_function_name": "eval_tab_title_bar_disabled"},
+    {"name": "Tab header preview was disabled", "eval_function_name": "eval_tab_header_preview_disabled"},
+    {"name": "Outline preview was disabled", "eval_function_name": "eval_outline_preview_disabled"},
+    {"name": "Editing mode indicator in status bar was disabled", "eval_function_name": "eval_editing_mode_status_bar_disabled"}
+  ]
+}

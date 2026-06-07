@@ -1,0 +1,14 @@
+{
+  "instructions": "We're organizing the team retreat and I need the vault ready — the \"Kyoto\" reference has raw \"coordinates\" data from the old mapping import, clean that out, and the \"Type\" view on the \"Events\" base is missing the \"end\" column so we can't see when events wrap up. We need a \"Retreat Planning Board\" canvas in \"Notes\" for visual brainstorming, line numbers visible in the editor for collaborative referencing, and the vault starting on a fresh note by default.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Canvas File",
+  "task_additional_features": [
+    "Remove Property from Note",
+    "Update Base View Columns",
+    "Toggle Line Numbers",
+    "Change Default File to Open on Startup"
+  ],
+  "ui_element_types_navigated": ["sidebar", "context menu", "toggle", "dropdown", "button", "tab"],
+  "task_category": "hard"
+}

@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target inactive vault was renamed to the requested name", "eval_function_name": "eval_vault_renamed"},
+    {"name": "A new markdown note was created with the specified name", "eval_function_name": "eval_markdown_note_created"},
+    {"name": "A search bookmark was created with the specified query", "eval_function_name": "eval_search_bookmark_created"},
+    {"name": "The accent color was changed to the specified value", "eval_function_name": "eval_accent_color_changed"},
+    {"name": "Reading view preview was enabled in page preview settings", "eval_function_name": "eval_reading_view_preview_enabled"},
+    {"name": "Default location for new notes was changed to the specified option", "eval_function_name": "eval_default_location_new_notes"}
+  ]
+}

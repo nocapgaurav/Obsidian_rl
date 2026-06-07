@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm running a writing workshop next week and need my vault prepped — create a canvas called \"Workshop Flow\" for the session layout, make sure \"narrative techniques\" is in my search history, and set the template folder to \"Templates\" with a hotkey on \"templates:insert\" for quick access. New notes keep landing in the vault root when they should stay in whatever folder I'm working from, and the inline title headers are eating too much screen space for presenting.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Canvas File",
+  "task_additional_features": ["Add Search History Entry", "Set Template Folder Location", "Add Custom Hotkey Binding", "Change Default Location for New Notes", "Toggle Inline Title"],
+  "ui_element_types_navigated": ["context menu", "sidebar", "form", "toggle", "dropdown", "button", "dialog", "tab"],
+  "task_category": "hard"
+}

@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target note moved to the correct folder", "eval_function_name": "eval_vault_item_moved"},
+    {"name": "Target company note has been bookmarked", "eval_function_name": "eval_file_bookmark_created"},
+    {"name": "Target property added to the company note", "eval_function_name": "eval_property_added"},
+    {"name": "Target search query saved to search history", "eval_function_name": "eval_search_history_added"},
+    {"name": "Target vault activated", "eval_function_name": "eval_vault_activated"},
+    {"name": "Base view result limit set to expected value", "eval_function_name": "eval_base_limit_set"},
+    {"name": "Ribbon visibility toggled to expected state", "eval_function_name": "eval_show_ribbon"}
+  ]
+}

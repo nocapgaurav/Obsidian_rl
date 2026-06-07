@@ -1,0 +1,26 @@
+{
+  "instructions": "The \"Voidashi\" vault has been dead weight since the team was dissolved — please get rid of it. Over in Kepano, \"Minimal Theme\" is filed under Notes but really belongs in \"References\", I keep losing track of \"Blade Runner\" so it needs to be bookmarked, and the \"cssclasses\" property should be \"styles\" going forward for the new naming convention. Also, the albums base should be grouped by \"artist\", the accent color is \"#059669\" for the rebrand, and set startup to open a new note.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault",
+  "task_additional_features": [
+    "Move Vault Item to Different Folder",
+    "Create File Bookmark",
+    "Rename Property",
+    "Set Base View Group By",
+    "Change Accent Color",
+    "Change Default File to Open on Startup"
+  ],
+  "ui_element_types_navigated": [
+    "modal",
+    "sidebar",
+    "context menu",
+    "dialog",
+    "button",
+    "dropdown",
+    "color picker",
+    "form",
+    "toggle"
+  ],
+  "task_category": "hard"
+}

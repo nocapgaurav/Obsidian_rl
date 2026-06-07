@@ -1,0 +1,9 @@
+{
+  "instructions": "Year's wrapping up — time to get the vault archive-ready. We need a \"Research Archive 2026\" base to catalog everything, and the \"tags\" property from the old peer review cycle needs to go since it's just clutter now. For the archive process, templates should use \"DD/MM/YYYY\" going forward, we'll need a saved \"status:unpublished\" search to track down unpublished work, new notes should land next to the file being edited, and document properties should be tucked away since the metadata pass is done.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Base File",
+  "task_additional_features": ["Delete Property", "Change Templates Date Format", "Create Search Bookmark", "Change Default Location for New Notes", "Change Properties in Document Display"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "form", "dropdown", "toggle", "dialog", "button", "tab"],
+  "task_category": "hard"
+}

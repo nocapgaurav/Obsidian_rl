@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target sandbox vault was created", "eval_function_name": "eval_vault_created"},
+    {"name": "Target base view group-by was set to the expected property", "eval_function_name": "eval_base_group_by_set"},
+    {"name": "Deprecated property was removed from the target note", "eval_function_name": "eval_property_removed"},
+    {"name": "Target note content was updated with the expected schema reference", "eval_function_name": "eval_readme_content_updated"},
+    {"name": "Properties in document display mode was changed to the expected value", "eval_function_name": "eval_properties_in_document"},
+    {"name": "Readable line length setting was toggled to the expected state", "eval_function_name": "eval_readable_line_length"},
+    {"name": "Show ribbon setting was toggled to the expected state", "eval_function_name": "eval_show_ribbon"}
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "instructions": "I'm building out a proper Zettelkasten in this vault. The note \"Evergreen notes turn ideas into objects that you can manipulate\" is going to be the master index — it needs a \"zettel-role\" property, and the plain-text \"Obsidian\" reference in there should be a proper wiki link so the graph stays connected. Get the editor dialed in for heavy markdown work — source mode, strict line breaks, more context in search results, and 110% zoom for readability.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Add Property to Note",
+  "task_additional_features": [
+    "Promote Unlinked Mention to Wikilink",
+    "Change Default Editing Mode",
+    "Toggle Strict Line Breaks",
+    "Change Zoom Level",
+    "Toggle Search Show More Context"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "form",
+    "dropdown",
+    "toggle",
+    "slider",
+    "button",
+    "context menu",
+    "modal"
+  ],
+  "task_category": "hard"
+}

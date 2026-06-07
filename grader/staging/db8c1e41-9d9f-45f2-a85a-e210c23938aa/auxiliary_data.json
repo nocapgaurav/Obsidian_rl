@@ -1,0 +1,9 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target base file was created in the correct folder", "eval_function_name": "eval_base_created"},
+    {"name": "Target base view group-by property was set correctly", "eval_function_name": "eval_base_group_by_set"},
+    {"name": "Target property was renamed to the expected name", "eval_function_name": "eval_property_renamed"},
+    {"name": "Font size was changed to the expected value", "eval_function_name": "eval_font_size_changed"},
+    {"name": "Template folder location was set to the expected path", "eval_function_name": "eval_template_folder_set"}
+  ]
+}

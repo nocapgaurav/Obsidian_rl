@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "New base file was created with the correct name", "eval_function_name": "eval_base_created"},
+    {"name": "Font size was changed to the target value", "eval_function_name": "eval_font_size_changed"},
+    {"name": "Default editing mode was set to the expected mode", "eval_function_name": "eval_editing_mode_changed"},
+    {"name": "Readable line length setting was updated to the expected value", "eval_function_name": "eval_readable_line_length"},
+    {"name": "Attachments folder path was set to the target location", "eval_function_name": "eval_attachments_folder"},
+    {"name": "Target base view result limit was set to the expected count", "eval_function_name": "eval_base_limit_set"}
+  ]
+}

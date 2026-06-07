@@ -1,0 +1,24 @@
+{
+  "instructions": "I'm diving into algorithms study on the big screen this afternoon — set my vault up with 150% zoom, have it always open to a fresh note, and drop \"Amortized analysis of dynamic arrays and hash table collision strategies\" into my \"Algorithm_complexity\" note as today's objectives. Also, switch templates to \"DD/MM/YYYY\" date format since the team standardized on European dates, make the \"aliases\" property plain text type, and flip the editor to spaces instead of tabs.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Edit Note Content",
+  "task_additional_features": [
+    "Change Zoom Level",
+    "Change Default File to Open on Startup",
+    "Change Templates Date Format",
+    "Change Property Type",
+    "Toggle Indent Using Tabs"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "dialog",
+    "dropdown",
+    "toggle",
+    "slider",
+    "form",
+    "textarea",
+    "context menu"
+  ],
+  "task_category": "hard"
+}

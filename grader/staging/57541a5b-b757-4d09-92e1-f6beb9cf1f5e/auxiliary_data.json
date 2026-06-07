@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Accent color updated to the specified project color", "eval_function_name": "eval_accent_color"},
+    {"name": "Right-to-left text direction enabled in editor settings", "eval_function_name": "eval_rtl_enabled"},
+    {"name": "Target base file created for cataloging", "eval_function_name": "eval_base_file_created"},
+    {"name": "Target property added to the specified note's frontmatter", "eval_function_name": "eval_property_added"},
+    {"name": "Templates time format updated to the specified format", "eval_function_name": "eval_templates_time_format"},
+    {"name": "Target search query added to search history", "eval_function_name": "eval_search_history_entry"}
+  ]
+}

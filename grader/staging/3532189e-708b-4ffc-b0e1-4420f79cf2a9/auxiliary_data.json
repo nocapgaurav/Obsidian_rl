@@ -1,0 +1,12 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target folder was created in the vault", "eval_function_name": "eval_folder_created"},
+    {"name": "Target bookmark group was created with the expected name", "eval_function_name": "eval_bookmark_group_created"},
+    {"name": "Attachments folder path was set to the expected location", "eval_function_name": "eval_attachments_folder_set"},
+    {"name": "Target property was deleted from the vault", "eval_function_name": "eval_property_deleted"},
+    {"name": "Search collapse results setting was enabled", "eval_function_name": "eval_search_collapse_results"},
+    {"name": "Accent color was changed to the expected value", "eval_function_name": "eval_accent_color_changed"},
+    {"name": "Custom hotkey binding was added for the target command", "eval_function_name": "eval_hotkey_binding_added"},
+    {"name": "Target vault was deleted from the vault list", "eval_function_name": "eval_vault_deleted"}
+  ]
+}

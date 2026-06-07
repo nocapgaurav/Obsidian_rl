@@ -1,0 +1,9 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target canvas file was created in the correct folder", "eval_function_name": "eval_canvas_created"},
+    {"name": "Target property was removed from the specified note", "eval_function_name": "eval_property_removed"},
+    {"name": "Target column was added to the specified base view", "eval_function_name": "eval_base_column_visible"},
+    {"name": "Line numbers setting was enabled in the editor", "eval_function_name": "eval_line_numbers_enabled"},
+    {"name": "Default file to open on startup was changed to the expected value", "eval_function_name": "eval_default_file_to_open"}
+  ]
+}

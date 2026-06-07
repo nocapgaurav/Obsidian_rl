@@ -1,0 +1,32 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target markdown note was created in the vault",
+      "eval_function_name": "eval_markdown_note_created"
+    },
+    {
+      "name": "Daily notes template file location was set to the specified path",
+      "eval_function_name": "eval_daily_notes_template_location"
+    },
+    {
+      "name": "Templates time format was updated to the specified format string",
+      "eval_function_name": "eval_templates_time_format"
+    },
+    {
+      "name": "Editor indent visual width was set to the expected value",
+      "eval_function_name": "eval_indent_visual_width"
+    },
+    {
+      "name": "Search collapse results preference was enabled",
+      "eval_function_name": "eval_search_collapse_results"
+    },
+    {
+      "name": "Outline page preview was disabled",
+      "eval_function_name": "eval_outline_preview_off"
+    },
+    {
+      "name": "Default view for new tabs was changed to the expected mode",
+      "eval_function_name": "eval_default_view_new_tabs"
+    }
+  ]
+}

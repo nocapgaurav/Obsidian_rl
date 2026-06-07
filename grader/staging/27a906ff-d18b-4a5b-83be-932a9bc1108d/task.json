@@ -1,0 +1,23 @@
+{
+  "instructions": "We're converting this vault into our editorial team's home — they'll need an \"Editorial Calendar\" base for content scheduling, attachments routed to \"media-library\", font size 20 for the big monitors, and snap-to-objects enabled in canvas for their planning boards. The \"published\" property works better as a checkbox since it's binary, and the \"Clippings\" view in the \"Clippings\" base should be capped at 15 — nobody scrolls past that.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Base File",
+  "task_additional_features": [
+    "Change Font Size",
+    "Set Attachments Folder Path",
+    "Toggle Snap to Objects",
+    "Change Property Type",
+    "Set Base View Result Limit"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "dropdown",
+    "toggle",
+    "form",
+    "button",
+    "dialog"
+  ],
+  "task_category": "hard"
+}

@@ -1,0 +1,23 @@
+{
+  "instructions": "I'm going to spend all afternoon refactoring our messy vault — I'll need strict line breaks and zoom at 120 for that, and bookmark an \"orphan\" search so I can keep tracking down stray notes. Before I dig in, a few things need sorting: \"Product usage analysis\" is in Notes when it clearly belongs in \"References\", the \"Readme\" page mentions \"Obsidian\" in plain text without actually linking to it, and that erroneous \"status\" property on \"Minimal Theme\" needs to go.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Move Vault Item to Different Folder",
+  "task_additional_features": [
+    "Promote Unlinked Mention to Wikilink",
+    "Remove Property from Note",
+    "Toggle Strict Line Breaks",
+    "Change Zoom Level",
+    "Create Search Bookmark"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "modal",
+    "toggle",
+    "form",
+    "button",
+    "dropdown"
+  ],
+  "task_category": "hard"
+}

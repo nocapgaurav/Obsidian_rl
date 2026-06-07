@@ -1,0 +1,26 @@
+{
+  "instructions": "We're rolling out sprint retrospectives and the vault needs work — I need a \"Sprint Retrospective Notes\" page, and bookmark that meeting note with Steph sitting in the Notes folder as our template for future retros. The \"cssclasses\" property needs to be plain text instead of a list, templates should use \"DD-MM-YYYY\" for dates, and new notes should land in \"Daily\" going forward. For the editing setup, expanded search context, no auto-pair markdown, and no ribbon.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Markdown Note",
+  "task_additional_features": [
+    "Create File Bookmark",
+    "Change Property Type",
+    "Change Templates Date Format",
+    "Set New Notes Folder Path",
+    "Toggle Search Show More Context",
+    "Toggle Auto-Pair Markdown Syntax",
+    "Toggle Show Ribbon"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "modal",
+    "toggle",
+    "dropdown",
+    "form",
+    "button",
+    "tab"
+  ],
+  "task_category": "hard"
+}

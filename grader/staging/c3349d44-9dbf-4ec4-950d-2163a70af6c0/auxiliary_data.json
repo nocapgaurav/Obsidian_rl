@@ -1,0 +1,12 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was renamed to the intended name", "eval_function_name": "eval_vault_renamed"},
+    {"name": "Target bookmark group was created with the intended name", "eval_function_name": "eval_bookmark_group_created"},
+    {"name": "Target note property value was updated to the intended value", "eval_function_name": "eval_property_value_updated"},
+    {"name": "Target vault item was moved to the intended folder", "eval_function_name": "eval_vault_item_moved"},
+    {"name": "Base color scheme was changed to the intended value", "eval_function_name": "eval_base_color_scheme"},
+    {"name": "Strict line breaks setting was toggled to the intended state", "eval_function_name": "eval_strict_line_breaks"},
+    {"name": "New notes folder path was set to the intended location", "eval_function_name": "eval_new_notes_folder"},
+    {"name": "Automatic updates setting was toggled to the intended state", "eval_function_name": "eval_auto_updates"}
+  ]
+}

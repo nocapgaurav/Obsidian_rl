@@ -1,0 +1,36 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target vault was created with the expected name",
+      "eval_function_name": "eval_vault_created"
+    },
+    {
+      "name": "Welcome note content was updated with onboarding information",
+      "eval_function_name": "eval_welcome_content_updated"
+    },
+    {
+      "name": "Welcome note was bookmarked as a file bookmark",
+      "eval_function_name": "eval_welcome_bookmarked"
+    },
+    {
+      "name": "Daily notes new file location set to the expected folder",
+      "eval_function_name": "eval_daily_notes_location"
+    },
+    {
+      "name": "Template folder location set to the expected path",
+      "eval_function_name": "eval_template_folder"
+    },
+    {
+      "name": "Indent visual width changed to the expected value",
+      "eval_function_name": "eval_indent_width"
+    },
+    {
+      "name": "Tab title bar visibility toggled to the expected state",
+      "eval_function_name": "eval_tab_title_bar_hidden"
+    },
+    {
+      "name": "Search collapse results toggled to the expected state",
+      "eval_function_name": "eval_search_collapse_enabled"
+    }
+  ]
+}

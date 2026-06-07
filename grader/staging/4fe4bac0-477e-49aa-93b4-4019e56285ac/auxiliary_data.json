@@ -1,0 +1,12 @@
+{
+  "evaluation_criterias": [
+    {"name": "Daily notes file location set to target folder", "eval_function_name": "eval_daily_notes_location"},
+    {"name": "Templates date format updated to target format", "eval_function_name": "eval_templates_date_format"},
+    {"name": "Strict line breaks enabled in editor settings", "eval_function_name": "eval_strict_line_breaks"},
+    {"name": "Indent visual width changed to target value", "eval_function_name": "eval_indent_visual_width"},
+    {"name": "Quick switcher show existing only enabled", "eval_function_name": "eval_show_existing_only"},
+    {"name": "Target note property value updated to expected rating", "eval_function_name": "eval_property_value_updated"},
+    {"name": "Target base view result limit set to expected count", "eval_function_name": "eval_base_view_limit"},
+    {"name": "Target search query added to search history", "eval_function_name": "eval_search_history_added"}
+  ]
+}

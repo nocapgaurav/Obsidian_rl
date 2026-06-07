@@ -1,0 +1,9 @@
+{
+  "instructions": "The Q3 quarterly review is June 5, 2026 and our vault isn't ready for the exec team. We need a sandbox vault called \"Q3 Metrics Review\" for the dashboard dry run, the stale \"Product usage analysis\" note shouldn't be in the vault anymore, and the \"tags\" property should be \"kpi_labels\" going forward. The \"Albums\" base view should show content by \"rating\" for the review, and we need line numbers visible, reading view preview on, and auto-updates frozen so nothing interrupts the walkthrough.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": ["Delete Vault Item", "Rename Property", "Update Base View Sort Order", "Toggle Line Numbers", "Toggle Reading View Preview", "Toggle Automatic Updates"],
+  "ui_element_types_navigated": ["dialog", "modal", "context menu", "sidebar", "toggle", "dropdown", "button", "form"],
+  "task_category": "hard"
+}

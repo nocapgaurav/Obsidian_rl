@@ -1,0 +1,9 @@
+{
+  "instructions": "Just plugged in my new ultrawide and this vault needs a productivity overhaul — I need the zoom at \"130\" for this display. That old \"Catan\" board game reference is a relic from my hobby days that doesn't belong here anymore, and \"cssclasses\" is way too long to type on every note — just \"class\" would be perfect. I also need line numbers visible for our standup code walkthroughs, and the quick switcher really needs to stop letting me create phantom notes.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Change Zoom Level",
+  "task_additional_features": ["Rename Property", "Delete Vault Item", "Toggle Line Numbers", "Toggle Show Existing Only"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "dialog", "modal", "toggle", "dropdown", "form", "button"],
+  "task_category": "hard"
+}

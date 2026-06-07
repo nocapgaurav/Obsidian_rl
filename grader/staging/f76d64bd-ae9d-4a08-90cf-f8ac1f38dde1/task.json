@@ -1,0 +1,25 @@
+{
+  "instructions": "The wiki migration is done — \"Voidashi\" was just a staging vault and shouldn't be hanging around anymore, and we need a \"Wiki Archive\" folder for the legacy content. There's still a note with a leftover \"related\" property from migration tracking — clean that out. For the new setup, the accent color should be \"#e93147\", template dates should use \"DD/MM/YYYY\", and make sure strict line breaks and reading view preview are enabled with auto-updates off while things settle.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault",
+  "task_additional_features": [
+    "Create Folder",
+    "Remove Property from Note",
+    "Change Accent Color",
+    "Change Templates Date Format",
+    "Toggle Strict Line Breaks",
+    "Toggle Reading View Preview",
+    "Toggle Automatic Updates"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "modal",
+    "toggle",
+    "form",
+    "color picker",
+    "button"
+  ],
+  "task_category": "hard"
+}

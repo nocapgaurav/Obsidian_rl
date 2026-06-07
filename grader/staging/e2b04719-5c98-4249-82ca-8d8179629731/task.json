@@ -1,0 +1,15 @@
+{
+  "instructions": "We locked in our vault documentation standards at yesterday's sync — can you bring everything into compliance? The \"cssclasses\" property needs to be called \"styles\" across the vault, the \"All\" view in the \"Movies\" base is missing the \"cast\" column, and we need a canvas called \"System Architecture\" for the architecture team. Also make sure search term explanations are turned on so new contributors can follow along, attachments are stored alongside their source files, and auto-updates are off to prevent mid-sprint disruptions.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Update Base View Columns",
+  "task_additional_features": [
+    "Change Default Location for New Attachments",
+    "Toggle Search Explain Terms",
+    "Toggle Automatic Updates",
+    "Rename Property",
+    "Create Canvas File"
+  ],
+  "ui_element_types_navigated": ["sidebar", "context menu", "dropdown", "dialog", "toggle", "modal", "button"],
+  "task_category": "hard"
+}

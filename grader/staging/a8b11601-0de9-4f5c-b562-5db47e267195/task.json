@@ -1,0 +1,9 @@
+{
+  "instructions": "We got the green light for the cross-regional documentation project — we need a new vault called \"Pangea\" for the international team. Our Arabic and Hebrew contributors need the editor to support their writing direction, attachments keep landing in the vault root instead of next to the notes they belong with, and the zoom is way too small for our Friday screen shares — 150 should do it. We also need a base called \"Language Tracker\" to organize docs by language, and make sure canvas elements snap to the grid for the team's project map.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": ["Change Default Location for New Attachments", "Toggle Right-to-Left (RTL)", "Change Zoom Level", "Create Base File", "Toggle Snap to Grid"],
+  "ui_element_types_navigated": ["modal", "button", "form", "dropdown", "toggle", "slider", "sidebar", "context menu"],
+  "task_category": "hard"
+}

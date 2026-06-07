@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "New vault created with the expected name", "eval_function_name": "eval_vault_created"},
+    {"name": "Right-to-left text direction enabled in editor settings", "eval_function_name": "eval_rtl_enabled"},
+    {"name": "Auto-pair brackets disabled in editor settings", "eval_function_name": "eval_auto_pair_brackets_disabled"},
+    {"name": "Zoom level set to the expected value in appearance settings", "eval_function_name": "eval_zoom_level_set"},
+    {"name": "Default attachment location updated to expected option", "eval_function_name": "eval_attachment_location_set"},
+    {"name": "New base file created with the expected name", "eval_function_name": "eval_base_file_created"}
+  ]
+}

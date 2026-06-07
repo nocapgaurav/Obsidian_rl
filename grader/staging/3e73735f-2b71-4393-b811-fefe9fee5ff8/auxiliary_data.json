@@ -1,0 +1,24 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target scratch vault item was deleted",
+      "eval_function_name": "eval_vault_item_deleted"
+    },
+    {
+      "name": "Leftover tracking property was removed from the target note",
+      "eval_function_name": "eval_property_removed"
+    },
+    {
+      "name": "Target base view result limit was set to the requested value",
+      "eval_function_name": "eval_base_limit_set"
+    },
+    {
+      "name": "Reading view preview setting was toggled on",
+      "eval_function_name": "eval_reading_view_preview"
+    },
+    {
+      "name": "Always focus new tabs setting was toggled off",
+      "eval_function_name": "eval_always_focus_new_tabs"
+    }
+  ]
+}

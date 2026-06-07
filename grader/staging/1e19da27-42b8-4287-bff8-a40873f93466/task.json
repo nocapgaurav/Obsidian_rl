@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm kicking off a vault-wide property audit — I need a sandbox vault called \"Property Audit\" for testing schema changes, and the \"Readme\" should have \"Property audit in progress. Schema may change.\" at the bottom so everyone knows what's going on. That old \"status\" field on the \"Minimal Theme\" note shouldn't be there anymore, the book collection base should show items grouped by \"genre\" so I can spot gaps, and I need the editor showing properties in source view so I can read raw frontmatter.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Remove Property from Note",
+  "task_additional_features": ["Create New Vault", "Edit Note Content", "Set Base View Group By", "Change Properties in Document Display"],
+  "ui_element_types_navigated": ["dialog", "form", "dropdown", "sidebar", "button", "modal", "context menu", "textarea"],
+  "task_category": "hard"
+}

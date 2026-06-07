@@ -1,0 +1,23 @@
+{
+  "instructions": "I'm going deep on evergreen note-taking for a personal knowledge project — need the vault configured for it. I need a canvas called \"Knowledge Graph\" in \"Notes\" for mapping idea connections, the template source pointed at \"References\", and new notes landing alongside whatever file I'm currently in. Give me a clean writing surface — lose the title banners on pages and the indent guide lines — and make sure \"evergreen\" is in my search history for quick lookups.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Canvas File",
+  "task_additional_features": [
+    "Set Template Folder Location",
+    "Change Default Location for New Notes",
+    "Toggle Inline Title",
+    "Toggle Indentation Guides",
+    "Add Search History Entry"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "form",
+    "toggle",
+    "dropdown",
+    "button",
+    "settings panel"
+  ],
+  "task_category": "hard"
+}

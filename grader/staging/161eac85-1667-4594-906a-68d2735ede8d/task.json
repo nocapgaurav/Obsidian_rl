@@ -1,0 +1,15 @@
+{
+  "instructions": "The vault's getting messy — \"Evergreen notes turn ideas into objects that you can manipulate\" is misfiled in Notes instead of Clippings, and it references \"Obsidian\" in plain text instead of a proper link. \"The Machine Stops\" still has a to-read tag even though I read it ages ago — that stale tag needs to go. New notes should land in the current folder instead of the vault root, I need strict line breaks on for the cleanup, and save the search \"path:Notes\" so I can keep tracking down misplaced items.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Move Vault Item to Different Folder",
+  "task_additional_features": [
+    "Promote Unlinked Mention to Wikilink",
+    "Remove Property from Note",
+    "Change Default Location for New Notes",
+    "Toggle Strict Line Breaks",
+    "Create Search Bookmark"
+  ],
+  "ui_element_types_navigated": ["sidebar", "context menu", "dropdown", "toggle", "button", "form"],
+  "task_category": "hard"
+}

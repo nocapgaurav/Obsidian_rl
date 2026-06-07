@@ -1,0 +1,26 @@
+{
+  "instructions": "The inactive vault was for the product launch that fell through — we're shutting it down for good. Get the workspace ready for a last pass: I want a \"Recovered\" folder and a \"Worth Keeping\" bookmark group for anything salvageable, attachments pointed at \"Recovered Assets\", and the \"aliases\" property wiped since those were all launch-specific names. Set search to collapsed view for fast scanning, make the accent \"#b85c38\" so it's clearly cleanup mode, wire up a strikethrough shortcut for crossing off reviewed notes, and once the sweep is done, ditch the vault.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault",
+  "task_additional_features": [
+    "Create Folder",
+    "Create Bookmark Group",
+    "Set Attachments Folder Path",
+    "Delete Property",
+    "Toggle Search Collapse Results",
+    "Change Accent Color",
+    "Add Custom Hotkey Binding"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "modal",
+    "toggle",
+    "context menu",
+    "button",
+    "color picker",
+    "form",
+    "dialog"
+  ],
+  "task_category": "hard"
+}

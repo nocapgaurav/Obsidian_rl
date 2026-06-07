@@ -1,0 +1,9 @@
+{
+  "instructions": "Hey, I spent the weekend going through the vault and need some things tidied up. That \"Readme\" in the root can go — it's leftover from setup — and I re-read \"Out of Control\" and it's definitely a \"9\" not a 7. The \"Ratings\" view needs to sort by \"rating\" so the best content surfaces first. Also, I'm starting a new vault called \"Sprint 11\" for an upcoming project, point the daily notes template to \"Templates/Daily Note Template\", and for my review workflow I want the tab title bar off and line numbers on.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault Item",
+  "task_additional_features": ["Update Property Value on Note", "Update Base View Sort Order", "Create New Vault", "Set Daily Notes Template File Location", "Toggle Tab Title Bar", "Toggle Line Numbers"],
+  "ui_element_types_navigated": ["context menu", "sidebar", "dialog", "modal", "form", "toggle", "dropdown", "button"],
+  "task_category": "hard"
+}

@@ -1,0 +1,32 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target vault activated as expected",
+      "eval_function_name": "eval_vault_activated"
+    },
+    {
+      "name": "Base color scheme set to expected value",
+      "eval_function_name": "eval_base_color_scheme"
+    },
+    {
+      "name": "Editor line numbers toggled to expected state",
+      "eval_function_name": "eval_line_numbers_enabled"
+    },
+    {
+      "name": "Editor auto-pair brackets toggled to expected state",
+      "eval_function_name": "eval_auto_pair_brackets_disabled"
+    },
+    {
+      "name": "Target vault item deleted",
+      "eval_function_name": "eval_vault_item_deleted"
+    },
+    {
+      "name": "Hotkey binding added for target command",
+      "eval_function_name": "eval_hotkey_binding_added"
+    },
+    {
+      "name": "Quick switcher configured to expected mode",
+      "eval_function_name": "eval_show_existing_only_enabled"
+    }
+  ]
+}

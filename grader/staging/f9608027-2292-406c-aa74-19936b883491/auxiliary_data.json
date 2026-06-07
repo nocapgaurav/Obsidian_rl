@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target inactive vault renamed to the specified paper title", "eval_function_name": "eval_vault_renamed"},
+    {"name": "A new base file created with the specified tracker name", "eval_function_name": "eval_base_file_created"},
+    {"name": "A search bookmark created with the specified topic query", "eval_function_name": "eval_search_bookmark_created"},
+    {"name": "Templates date format updated to the specified format string", "eval_function_name": "eval_templates_date_format"},
+    {"name": "Inline title setting toggled to the expected state", "eval_function_name": "eval_inline_title_off"},
+    {"name": "Wikilinks setting toggled to the expected state", "eval_function_name": "eval_use_wikilinks_off"}
+  ]
+}

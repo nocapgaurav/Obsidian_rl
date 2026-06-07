@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target base file was created in the vault", "eval_function_name": "eval_base_created"},
+    {"name": "Target search bookmark was created with the correct query", "eval_function_name": "eval_search_bookmark_created"},
+    {"name": "Templates date format set to the target value", "eval_function_name": "eval_templates_date_format"},
+    {"name": "Default location for new notes set to the target value", "eval_function_name": "eval_default_location_new_notes"},
+    {"name": "Graph view preview toggled to the target state", "eval_function_name": "eval_graph_view_preview_disabled"},
+    {"name": "Quick font size adjustment toggled to the target state", "eval_function_name": "eval_quick_font_size_adjustment_enabled"},
+    {"name": "Backlinks at bottom of notes toggled to the target state", "eval_function_name": "eval_backlinks_at_bottom_disabled"}
+  ]
+}

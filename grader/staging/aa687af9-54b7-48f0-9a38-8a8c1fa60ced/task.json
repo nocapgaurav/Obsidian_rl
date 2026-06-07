@@ -1,0 +1,9 @@
+{
+  "instructions": "Our vault is a mess after the multi-author migration. \"Product usage analysis\" ended up with personal notes instead of in \"References\" where it belongs, the \"Ratings\" base is loading unlimited entries when 25 would be plenty, font size needs to be 14 per our standard, and the quick switcher should only show existing files so new contributors stop creating duplicates.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Move Vault Item to Different Folder",
+  "task_additional_features": ["Set Base View Result Limit", "Change Font Size", "Toggle Show Existing Only"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "dialog", "dropdown", "toggle", "form", "button"],
+  "task_category": "hard"
+}

@@ -1,0 +1,9 @@
+{
+  "instructions": "Hey, I'm setting up a daily review practice and need the vault configured — new tabs should open in reading view, daily notes should go into \"Daily\", templates from the \"Templates\" folder, and the tab title bar should be off for a cleaner look. I need a \"Daily Review\" bookmark group for dashboard links, a \"review-status\" property on \"Product usage analysis\" for tracking, and that \"Readme\" at the vault root is just setup scaffolding — it shouldn't be there.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Change Default View for New Tabs",
+  "task_additional_features": ["Create Bookmark Group", "Set Daily Notes New File Location", "Set Template Folder Location", "Toggle Tab Title Bar", "Add Property to Note", "Delete Vault Item"],
+  "ui_element_types_navigated": ["sidebar", "dropdown", "toggle", "form", "button", "context menu", "dialog"],
+  "task_category": "hard"
+}

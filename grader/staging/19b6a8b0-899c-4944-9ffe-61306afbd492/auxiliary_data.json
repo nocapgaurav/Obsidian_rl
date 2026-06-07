@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault renamed to the specified quarter identifier", "eval_function_name": "eval_vault_renamed"},
+    {"name": "Target property removed from vault property types", "eval_function_name": "eval_property_deleted"},
+    {"name": "New notes folder path set to the specified directory", "eval_function_name": "eval_new_notes_folder_set"},
+    {"name": "Font size set to the specified value", "eval_function_name": "eval_font_size_changed"},
+    {"name": "Tab header preview setting toggled off", "eval_function_name": "eval_tab_header_preview_off"},
+    {"name": "Canvas snap-to-objects setting toggled off", "eval_function_name": "eval_snap_to_objects_off"},
+    {"name": "Target note content updated with the specified heading text", "eval_function_name": "eval_note_content_updated"}
+  ]
+}

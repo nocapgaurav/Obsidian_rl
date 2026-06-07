@@ -1,0 +1,32 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Daily notes file location set to the target folder",
+      "eval_function_name": "eval_daily_notes_location"
+    },
+    {
+      "name": "New notes default folder set to the target path",
+      "eval_function_name": "eval_new_notes_folder"
+    },
+    {
+      "name": "Templates date format changed to the target format",
+      "eval_function_name": "eval_templates_date_format"
+    },
+    {
+      "name": "Default view for new tabs set to the expected mode",
+      "eval_function_name": "eval_default_view_new_tabs"
+    },
+    {
+      "name": "Canvas snap-to-objects toggled to the expected state",
+      "eval_function_name": "eval_snap_to_objects_disabled"
+    },
+    {
+      "name": "Target property removed from the specified note",
+      "eval_function_name": "eval_property_removed"
+    },
+    {
+      "name": "New markdown note created with the expected name",
+      "eval_function_name": "eval_markdown_note_created"
+    }
+  ]
+}

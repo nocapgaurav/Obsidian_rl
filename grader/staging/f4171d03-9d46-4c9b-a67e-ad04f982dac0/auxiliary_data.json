@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was created with the correct name", "eval_function_name": "eval_vault_created"},
+    {"name": "Base color scheme was changed to the expected value", "eval_function_name": "eval_base_color_scheme"},
+    {"name": "Target vault item was renamed to the correct name", "eval_function_name": "eval_vault_item_renamed"},
+    {"name": "Target property was deleted from the registry", "eval_function_name": "eval_property_deleted"},
+    {"name": "Default editing mode was set to the expected value", "eval_function_name": "eval_default_editing_mode"},
+    {"name": "Search explain terms toggle was set to the expected state", "eval_function_name": "eval_search_explain_terms"}
+  ]
+}

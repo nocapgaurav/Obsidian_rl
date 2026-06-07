@@ -1,0 +1,9 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was renamed to the new project name", "eval_function_name": "eval_vault_renamed"},
+    {"name": "Target note was renamed to the updated report name", "eval_function_name": "eval_vault_item_renamed"},
+    {"name": "Tracking property was added to the target project note", "eval_function_name": "eval_property_added"},
+    {"name": "Search bookmark was created for the old project name", "eval_function_name": "eval_search_bookmark_created"},
+    {"name": "Unlinked mention was promoted to a wikilink in the target note", "eval_function_name": "eval_mention_promoted"}
+  ]
+}

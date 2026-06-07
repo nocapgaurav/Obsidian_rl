@@ -1,0 +1,22 @@
+{
+  "instructions": "The Voidashi client just rebranded to \"NovaCrest\" so their project vault needs the new name, and save a search bookmark for \"Voidashi\" so we can catch any remaining old references. Meanwhile in our main vault, the \"Readme\" is overdue for a rename to \"Vault Overview\" and the \"Obsidian\" mention in it should be a proper wikilink — also tag \"Minimal Theme\" with a \"rebrand-status\" property so we can track what still needs updating.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": [
+    "Rename Vault Item",
+    "Create Search Bookmark",
+    "Promote Unlinked Mention to Wikilink",
+    "Add Property to Note"
+  ],
+  "ui_element_types_navigated": [
+    "context menu",
+    "sidebar",
+    "modal",
+    "form",
+    "button",
+    "toggle",
+    "dropdown"
+  ],
+  "task_category": "hard"
+}

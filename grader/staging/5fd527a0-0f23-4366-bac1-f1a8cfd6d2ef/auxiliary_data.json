@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target clipping was deleted from the vault", "eval_function_name": "eval_clipping_deleted"},
+    {"name": "New vault was created with the specified name", "eval_function_name": "eval_vault_created"},
+    {"name": "Daily notes template file location was set to the specified path", "eval_function_name": "eval_daily_notes_template"},
+    {"name": "Line numbers were enabled in the editor", "eval_function_name": "eval_line_numbers_enabled"},
+    {"name": "Tab title bar was hidden in appearance settings", "eval_function_name": "eval_tab_title_bar_hidden"},
+    {"name": "Editing view preview was disabled in page preview settings", "eval_function_name": "eval_editing_view_preview_off"},
+    {"name": "Target base view was sorted by the specified property", "eval_function_name": "eval_podcasts_base_sorted"}
+  ]
+}

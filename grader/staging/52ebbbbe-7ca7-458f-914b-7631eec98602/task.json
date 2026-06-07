@@ -1,0 +1,9 @@
+{
+  "instructions": "We're transitioning the Kepano vault to a new team member since Marcus is leaving — the \"Readme\" note needs to explain that this is a vault handover and transfer, and please set up a \"Handover Resources\" bookmark group for the incoming person's key links. For safe browsing, default new tabs to reading view, disable auto-updates to keep things stable, and convert the \"cssclasses\" property to use tags for easier categorization. The \"Voidashi\" vault from the previous departure is fully archived — please remove it.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Edit Note Content",
+  "task_additional_features": ["Create Bookmark Group", "Delete Vault", "Change Default View for New Tabs", "Toggle Automatic Updates", "Change Property Type"],
+  "ui_element_types_navigated": ["sidebar", "textarea", "button", "dialog", "dropdown", "toggle", "context menu", "modal"],
+  "task_category": "hard"
+}

@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was activated", "eval_function_name": "eval_vault_activated"},
+    {"name": "Target folder was created in the vault", "eval_function_name": "eval_folder_created"},
+    {"name": "Target property was added to the specified note", "eval_function_name": "eval_property_added"},
+    {"name": "Reading view preview was configured as requested", "eval_function_name": "eval_reading_view_enabled"},
+    {"name": "Indent visual width was updated to the requested value", "eval_function_name": "eval_indent_visual_width"},
+    {"name": "Templates time format was updated to the requested format", "eval_function_name": "eval_templates_time_format"}
+  ]
+}

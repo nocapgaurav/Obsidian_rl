@@ -1,0 +1,9 @@
+{
+  "instructions": "That vault corruption over the weekend hit us hard — \"Voidashi\" is toast, just get rid of it. The analysis note ended up in \"Notes\" instead of \"References\" during the chaos, and I need \"Readme\" bookmarked so we can find the setup guide fast. The vault should open to a \"New note\" by default and the canvas needs snap-to-grid — we're rebuilding the project overview.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault",
+  "task_additional_features": ["Move Vault Item to Different Folder", "Create File Bookmark", "Change Default File to Open on Startup", "Toggle Snap to Grid"],
+  "ui_element_types_navigated": ["context menu", "sidebar", "modal", "dropdown", "toggle", "button"],
+  "task_category": "hard"
+}

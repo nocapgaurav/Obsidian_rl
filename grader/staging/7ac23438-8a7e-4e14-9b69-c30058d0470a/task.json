@@ -1,0 +1,9 @@
+{
+  "instructions": "We're rolling into Q3 2026 and the vault needs a refresh. The inactive vault should say \"Voidashi Q3 2026\", that \"cssclasses\" property experiment can go, and \"Product usage analysis\" should mention our new focus on \"subscription model evaluation\". Also, font at 18, no more canvas object snapping, and new notes should land in \"Daily\".",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": ["Edit Note Content", "Delete Property", "Change Font Size", "Toggle Snap to Objects", "Set New Notes Folder Path"],
+  "ui_element_types_navigated": ["modal", "context menu", "sidebar", "toggle", "slider", "form", "dropdown", "textarea"],
+  "task_category": "hard"
+}

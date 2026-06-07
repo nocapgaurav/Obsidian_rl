@@ -1,0 +1,12 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was activated as the primary workspace", "eval_function_name": "eval_vault_activated"},
+    {"name": "Base color scheme was changed to the expected lighter value", "eval_function_name": "eval_base_color_scheme"},
+    {"name": "Line numbers were enabled in the editor", "eval_function_name": "eval_line_numbers"},
+    {"name": "Auto-pair brackets was disabled in the editor", "eval_function_name": "eval_auto_pair_brackets"},
+    {"name": "Search show more context was enabled", "eval_function_name": "eval_show_more_context"},
+    {"name": "Target outdated vault item was deleted", "eval_function_name": "eval_vault_item_deleted"},
+    {"name": "Custom hotkey binding was added for the target command", "eval_function_name": "eval_hotkey_binding_added"},
+    {"name": "Quick switcher was set to show existing files only", "eval_function_name": "eval_show_existing_only"}
+  ]
+}

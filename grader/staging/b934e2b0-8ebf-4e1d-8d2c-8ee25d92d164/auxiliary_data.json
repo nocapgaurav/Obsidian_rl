@@ -1,0 +1,9 @@
+{
+  "evaluation_criterias": [
+    {"name": "Template folder location points to the designated directory", "eval_function_name": "eval_templates_folder_set"},
+    {"name": "Daily notes template file location points to the correct template", "eval_function_name": "eval_daily_notes_template_set"},
+    {"name": "Target base view has the expected result limit", "eval_function_name": "eval_base_view_limit_set"},
+    {"name": "Properties display mode reflects the requested setting", "eval_function_name": "eval_properties_display_mode"},
+    {"name": "Editor line numbers are enabled", "eval_function_name": "eval_line_numbers_enabled"}
+  ]
+}

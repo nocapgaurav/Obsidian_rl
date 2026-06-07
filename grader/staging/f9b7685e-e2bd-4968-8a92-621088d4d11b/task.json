@@ -1,0 +1,9 @@
+{
+  "instructions": "We're kicking off the vault-wide property audit — I need a sandbox vault called \"Audit Workspace\" set up, the \"Albums\" base grouped by \"artist\" for a coverage check, and properties shown as raw source with line wrapping off and the ribbon hidden so we have maximum screen space during review. Also, that \"rating\" field on \"Bass on Top\" is deprecated now — clean it up, and note in the \"Readme\" that we've moved to \"Standardized Property Schema v2\".",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Remove Property from Note",
+  "task_additional_features": ["Create New Vault", "Set Base View Group By", "Edit Note Content", "Change Properties in Document Display", "Toggle Readable Line Length", "Toggle Show Ribbon"],
+  "ui_element_types_navigated": ["dialog", "modal", "dropdown", "toggle", "form", "sidebar", "context menu", "button"],
+  "task_category": "hard"
+}

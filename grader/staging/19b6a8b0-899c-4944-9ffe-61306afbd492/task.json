@@ -1,0 +1,9 @@
+{
+  "instructions": "Q3 kicks off and I need the vault ready for the research phase — the inactive vault should be \"Voidashi Q3\" going forward, the \"cssclasses\" property from our layout experiment has run its course, and new notes should land in \"Research/Q3\". Font needs to be 18 for longer reading sessions, we don't need tab header previews or canvas snap-to-objects anymore, and the \"Readme\" note should have \"Q3 Deep Dive Research Phase\" at the top.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": ["Delete Property", "Set New Notes Folder Path", "Change Font Size", "Toggle Tab Header Preview", "Toggle Snap to Objects", "Edit Note Content"],
+  "ui_element_types_navigated": ["sidebar", "modal", "toggle", "slider", "dropdown", "context menu", "textarea", "form"],
+  "task_category": "hard"
+}

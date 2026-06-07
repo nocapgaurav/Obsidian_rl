@@ -1,0 +1,12 @@
+{
+  "evaluation_criterias": [
+    {"name": "Default editing mode changed to the expected mode", "eval_function_name": "eval_editing_mode_changed"},
+    {"name": "Font size set to the requested value", "eval_function_name": "eval_font_size_set"},
+    {"name": "Readable line length toggle set to expected state", "eval_function_name": "eval_readable_line_length_disabled"},
+    {"name": "Auto-pair markdown syntax toggle set to expected state", "eval_function_name": "eval_auto_pair_markdown_disabled"},
+    {"name": "Canvas snap-to-objects toggle set to expected state", "eval_function_name": "eval_snap_to_objects_disabled"},
+    {"name": "Attachments folder path set to the specified directory", "eval_function_name": "eval_attachments_folder_set"},
+    {"name": "New base file created with the expected name", "eval_function_name": "eval_base_file_created"},
+    {"name": "Result limit set on the first view of the base with the most views", "eval_function_name": "eval_base_view_limit_set"}
+  ]
+}

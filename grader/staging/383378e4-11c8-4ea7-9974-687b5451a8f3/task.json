@@ -1,0 +1,9 @@
+{
+  "instructions": "We're closing out 2025 — the vault that's been sitting inactive needs to go, and that project note whose status still says active even though all its to-dos are done should reflect that it's been archived. We also need a \"2025 Year-End Archive Summary\" note for the records, the templates time format should be \"hh:mm A\", and attachments should go to \"Archive/Assets\".",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault",
+  "task_additional_features": ["Create Markdown Note", "Update Property Value on Note", "Change Templates Time Format", "Set Attachments Folder Path"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "form", "button", "toggle"],
+  "task_category": "hard"
+}

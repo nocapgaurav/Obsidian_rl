@@ -1,0 +1,9 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was renamed to the new brand name", "eval_function_name": "eval_vault_renamed"},
+    {"name": "Target dashboard note was renamed to the rebranded overview title", "eval_function_name": "eval_dashboard_note_renamed"},
+    {"name": "Target note has the rebrand tracking property added", "eval_function_name": "eval_property_added"},
+    {"name": "A search bookmark was created for the old brand name", "eval_function_name": "eval_search_bookmark_created"},
+    {"name": "Quick font size adjustment setting was enabled", "eval_function_name": "eval_quick_font_size_adjustment"}
+  ]
+}

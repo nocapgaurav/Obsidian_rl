@@ -1,0 +1,9 @@
+{
+  "instructions": "Done for the day — time to get into my other vault for some hobby time. I'm starting a project called \"Watercolor Landscapes\" that needs its own folder, and the \"Algorithm_complexity\" note should have a \"completion\" property to track study progress. I'd also like reading view preview on for browsing my finished write-ups, an indent width of \"6\" for comfortable writing, and templates time format as \"hh:mm A\".",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Switch Active Vault",
+  "task_additional_features": ["Create Folder", "Add Property to Note", "Toggle Reading View Preview", "Change Indent Visual Width", "Change Templates Time Format"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "toggle", "form", "button", "dialog"],
+  "task_category": "hard"
+}

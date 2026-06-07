@@ -1,0 +1,9 @@
+{
+  "instructions": "Hey, finals sprint starts tomorrow and our shared vault needs some love. Ravi dropped out last month and his \"Voidashi\" vault is still cluttering up the list, and the \"Readme\" note is completely useless — it should say \"Finals Study Guide - Spring 2026\" with our actual study plan instead of that old template text. The text is way too small for the study room projector, so bump the font to 20, and while you're in there, the live preview overlay keeps interfering with everyone's markdown editing so turn it off, we need right-to-left support for our Arabic lit notes, and search results are way too noisy without being collapsed. Oh, and point the daily notes template to \"Templates/Meeting Template\" so session notes are consistent, and please stop the auto-updates — we had another restart mid-session last week.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault",
+  "task_additional_features": ["Edit Note Content", "Change Font Size", "Toggle Editing View Preview", "Toggle Right-to-Left (RTL)", "Toggle Search Collapse Results", "Set Daily Notes Template File Location", "Toggle Automatic Updates"],
+  "ui_element_types_navigated": ["sidebar", "modal", "context menu", "button", "textarea", "toggle", "slider", "form"],
+  "task_category": "hard"
+}

@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm starting my cloud certification prep and need my vault study-ready — daily session notes should land in \"Study/Sessions\", template dates in \"YYYY-MM-DD dddd\" format, 2-space indentation, strict line breaks for my quiz formatting, and the quick switcher should only show existing files. I also need a keyboard shortcut for \"editor:toggle-checklist\" to mark off topics, \"Emergence\" in my search history for quick reference, and the Kevin Kelly book on that subject — it should be a 9, I've finished reviewing it.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Update Property Value on Note",
+  "task_additional_features": ["Set Daily Notes New File Location", "Change Templates Date Format", "Change Indent Visual Width", "Toggle Strict Line Breaks", "Toggle Show Existing Only", "Add Custom Hotkey Binding", "Add Search History Entry"],
+  "ui_element_types_navigated": ["modal", "sidebar", "toggle", "slider", "form", "button", "tab", "dropdown"],
+  "task_category": "hard"
+}

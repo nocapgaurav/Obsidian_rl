@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target sandbox vault was created", "eval_function_name": "eval_vault_created"},
+    {"name": "Target note content was updated with expected keywords", "eval_function_name": "eval_note_content_updated"},
+    {"name": "Deprecated property was removed from target note frontmatter", "eval_function_name": "eval_property_removed"},
+    {"name": "Target base view group-by property was set correctly", "eval_function_name": "eval_base_group_by_set"},
+    {"name": "Properties display mode was changed to expected value", "eval_function_name": "eval_properties_display_mode"},
+    {"name": "Ribbon visibility was set to expected state", "eval_function_name": "eval_show_ribbon_hidden"}
+  ]
+}

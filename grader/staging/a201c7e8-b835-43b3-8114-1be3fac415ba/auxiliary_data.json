@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target note content updated with handoff status", "eval_function_name": "eval_note_content_updated"},
+    {"name": "Target property renamed to new standard name", "eval_function_name": "eval_property_renamed"},
+    {"name": "Target base view result limit set to expected value", "eval_function_name": "eval_base_view_limit_set"},
+    {"name": "Font size set to expected value", "eval_function_name": "eval_font_size_set"},
+    {"name": "Attachments folder path set to expected location", "eval_function_name": "eval_attachments_folder_set"},
+    {"name": "Auto-pair brackets toggled to expected state", "eval_function_name": "eval_auto_pair_brackets_disabled"}
+  ]
+}

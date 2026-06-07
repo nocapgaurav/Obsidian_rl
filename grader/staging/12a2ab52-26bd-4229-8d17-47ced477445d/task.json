@@ -1,0 +1,9 @@
+{
+  "instructions": "\"Algorithm_complexity\" somehow ended up buried in \"02 - Knowledge/Computer\" when it's clearly just a study note that belongs with everything else in \"Notes\" — and whoever filed it there added a \"last_updated\" property that isn't part of our schema, so that shouldn't be there either. The evergreen notes article mentions \"Obsidian\" as bare text even though we have a whole reference page for it, the \"Albums\" base is missing the \"created\" column in its main view which would help see when things were added, and I need a saved search for \"orphan\" bookmarked so I can keep hunting down disconnected notes during this cleanup.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Move Vault Item to Different Folder",
+  "task_additional_features": ["Remove Property from Note", "Promote Unlinked Mention to Wikilink", "Update Base View Columns", "Create Search Bookmark"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "button", "dropdown", "form", "toggle"],
+  "task_category": "hard"
+}

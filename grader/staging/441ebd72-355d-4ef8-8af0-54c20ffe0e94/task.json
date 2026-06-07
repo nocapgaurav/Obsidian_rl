@@ -1,0 +1,9 @@
+{
+  "instructions": "We're converting this vault into the team's docs workspace and it's not configured for that — devs need to see raw markdown in the editor and raw frontmatter YAML on notes, file previews and canvas snapping are more trouble than they're worth so get rid of those, font needs to be 18 for long review sessions, attachments keep piling up at the vault root instead of next to their docs, and the \"cssclasses\" property should be tags not a list. Create a \"Documentation Style Guide\" note while you're at it.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Change Default Editing Mode",
+  "task_additional_features": ["Change Properties in Document Display", "Toggle Files Preview", "Toggle Snap to Objects", "Change Font Size", "Change Default Location for New Attachments", "Change Property Type", "Create Markdown Note"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "dropdown", "toggle", "slider", "button", "form"],
+  "task_category": "hard"
+}

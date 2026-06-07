@@ -1,0 +1,9 @@
+{
+  "instructions": "Q3 is around the corner and the vault needs a refresh — the inactive vault should be \"Voidashi Q3 2026\" for quarterly tracking, and that \"cssclasses\" property from the tagging experiment is just noise now, please clean it out. The \"Readme\" note should capture our Q3 direction — this quarter is all about research synthesis and deep reading workflows. For the research sprint, new notes should go into \"Notes\", font at 18 for the bigger screens, readable line length off for full-width view, and canvas snapping off since we're done with visual planning.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": ["Delete Property", "Edit Note Content", "Set New Notes Folder Path", "Change Font Size", "Toggle Readable Line Length", "Toggle Snap to Objects"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "dialog", "toggle", "slider", "form", "textarea", "dropdown"],
+  "task_category": "hard"
+}

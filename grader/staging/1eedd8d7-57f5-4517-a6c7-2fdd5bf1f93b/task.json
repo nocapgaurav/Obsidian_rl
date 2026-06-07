@@ -1,0 +1,9 @@
+{
+  "instructions": "Season 4 is a go — \"Voidashi\" should be \"S4 Production\" with our brand color \"#e5383b\", and we need an \"Episode Board\" canvas for episode planning. The team needs quick access to \"Podcast Episode Template\", daily notes should pull from \"Templates/Session Log\", and everyone’s confused by \"cssclasses\" — just call it \"styles\".",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": ["Create Canvas File", "Create File Bookmark", "Change Accent Color", "Set Daily Notes Template File Location", "Rename Property"],
+  "ui_element_types_navigated": ["modal", "context menu", "sidebar", "form", "dialog", "color picker"],
+  "task_category": "hard"
+}

@@ -1,0 +1,9 @@
+{
+  "instructions": "The Voidashi project is officially done — the note under the Computer section is the final deliverable. Seal that vault as \"Voidashi [ARCHIVED]\" with the deliverable titled \"Final Report - Algorithm Complexity\" and bookmarked for quick access. The whole environment should feel like a read-only archive: light color scheme, reading view, line numbers for citation, expanded search context, and new notes defaulting to current folder.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": ["Rename Vault Item", "Create File Bookmark", "Change Base Color Scheme", "Toggle Reading View Preview", "Toggle Line Numbers", "Toggle Search Show More Context", "Change Default Location for New Notes"],
+  "ui_element_types_navigated": ["context menu", "modal", "sidebar", "toggle", "dropdown", "button", "form"],
+  "task_category": "hard"
+}

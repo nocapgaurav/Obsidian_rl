@@ -1,0 +1,28 @@
+{
+  "instructions": "Our \"API Migration Guide\" documentation project needs a dedicated workspace — the spare vault should be repurposed as the project workspace bearing that title, with a \"Reference Tracker\" base for citations and a saved search for \"tag:#api-migration\". Since these docs need to be GitHub-compatible, the environment needs standard markdown links over wikilinks, full-width editing without readable line length, no auto-paired markdown or inline titles, graph previews disabled, and deletion confirmations off since everything’s in version control. Template dates should follow \"DD-MMM-YYYY\" for our changelog.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": [
+    "Create Base File",
+    "Create Search Bookmark",
+    "Toggle Use Wikilinks",
+    "Toggle Inline Title",
+    "Toggle Auto-Pair Markdown Syntax",
+    "Toggle Readable Line Length",
+    "Toggle Graph View Preview",
+    "Toggle Confirm Before Deleting Files",
+    "Change Templates Date Format"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "modal",
+    "toggle",
+    "form",
+    "dropdown",
+    "button",
+    "dialog"
+  ],
+  "task_category": "hard"
+}

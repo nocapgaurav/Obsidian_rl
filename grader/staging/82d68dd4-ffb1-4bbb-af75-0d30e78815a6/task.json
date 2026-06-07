@@ -1,0 +1,26 @@
+{
+  "instructions": "I'm ready to turn the spare vault into my second brain — call it \"Cortex\" and get it set up. Daily notes should land in \"Daily\" with templates under \"Templates\", and I'll need an \"Input Tracker\" base for capturing all my inputs plus an \"Evergreen Notes\" bookmark group for key references. It should open to a daily note on startup, with zoom at 120 and indent at 2 spaces for comfortable long-form sessions.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": [
+    "Set Daily Notes New File Location",
+    "Set Template Folder Location",
+    "Create Base File",
+    "Create Bookmark Group",
+    "Change Default File to Open on Startup",
+    "Change Zoom Level",
+    "Change Indent Visual Width"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "modal",
+    "form",
+    "dropdown",
+    "slider",
+    "button",
+    "toggle"
+  ],
+  "task_category": "hard"
+}

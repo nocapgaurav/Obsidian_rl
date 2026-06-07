@@ -1,0 +1,65 @@
+{
+  "task_type": "direct",
+
+  "techniques": {
+    "exploratory_discovery": {
+      "applied": 1,
+      "verified": 1,
+      "notes": "Agent must explore vault management UI to locate Voidashi, navigate properties panel to find cssclasses, and visit multiple settings pages (Appearance, Files & Links) to configure accent color and attachments path."
+    },
+    "indirect_references": {
+      "applied": 0,
+      "attempted": 1,
+      "notes": "Considered referencing the vault as 'the inactive vault' (only one vault has is_active=0), but HR1 requires exact text values in quotes and the natural phrasing of 'Voidashi' is more realistic for a manager who knows the project name. The property cssclasses is named directly because it must appear in quotes per HR1."
+    },
+    "chained_operations": {
+      "applied": 1,
+      "verified": 1,
+      "notes": "The instruction explicitly states 'Before you do, though' — the agent must create the Salvaged folder and Preserved bookmark group AND delete the cssclasses property BEFORE removing the Voidashi vault. Vault deletion is sequentially dependent on the prior salvage steps."
+    },
+    "bulk_conditional": {
+      "applied": 0,
+      "attempted": 1,
+      "notes": "No natural set of items requiring different condition-based actions exists in this scenario. The 6 actions are each distinct feature operations, not branches on a homogeneous set."
+    },
+    "cross_feature": {
+      "applied": 1,
+      "verified": 1,
+      "notes": "Task spans 6 distinct areas: File Explorer sidebar (create folder), Bookmarks panel (create group), Properties panel in right sidebar (delete property), Settings > Appearance (accent color), Settings > Files and Links (attachments folder), Vault switcher > Manage vaults (delete vault). Agent must navigate between all of these."
+    },
+    "disambiguation": {
+      "applied": 1,
+      "verified": 1,
+      "notes": "Two vaults exist: Kepano (active, id=1) and Voidashi (inactive, id=2). Instruction names 'Voidashi' to disambiguate. Three properties exist (aliases, cssclasses, tags); instruction names 'cssclasses'. Agent must identify the correct entity among similar-looking alternatives."
+    },
+    "non_obvious_paths": {
+      "applied": 1,
+      "verified": 1,
+      "notes": "Vault deletion requires vault name click → Manage vaults → right-click → Remove (multi-step hidden path). Property deletion requires right sidebar Properties panel → right-click → Delete (not visible on main screen). Accent color is in Settings → Appearance. Attachments path is in Settings → Files and Links. Starting URL is / which is the main editor view, far from all target locations."
+    },
+    "state_dependent_logic": {
+      "applied": 1,
+      "verified": 1,
+      "notes": "Agent must verify the current vault list to identify Voidashi as the vault to delete (it's the inactive one). Agent must inspect current properties to find and confirm cssclasses before deleting. The chained dependency (create folder/group before deleting vault) requires reading current state to confirm preparatory actions succeeded."
+    }
+  },
+  "techniques_applied": 6,
+  "techniques_verified": 6,
+
+  "grader_validation": {
+    "eval_folder_created": 0.0,
+    "eval_bookmark_group_created": 0.0,
+    "eval_property_deleted": 0.0,
+    "eval_attachments_folder_set": 0.0,
+    "eval_accent_color_changed": 0.0,
+    "eval_vault_deleted": 0.0,
+    "all_initially_zero": 1,
+    "reward": 0.0
+  },
+
+  "starting_url": {
+    "url": "/",
+    "status_code": 200,
+    "valid": 1
+  }
+}

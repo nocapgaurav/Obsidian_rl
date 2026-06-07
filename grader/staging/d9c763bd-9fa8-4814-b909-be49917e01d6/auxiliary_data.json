@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target canvas file was created in the correct folder", "eval_function_name": "eval_canvas_created"},
+    {"name": "Template folder location was set to the specified path", "eval_function_name": "eval_template_folder_set"},
+    {"name": "New notes default folder was set to the specified path", "eval_function_name": "eval_new_notes_folder_set"},
+    {"name": "Legacy property was removed from the target note", "eval_function_name": "eval_property_removed"},
+    {"name": "Automatic updates were disabled", "eval_function_name": "eval_auto_updates_disabled"},
+    {"name": "Quick font size adjustment was enabled", "eval_function_name": "eval_quick_font_size_enabled"}
+  ]
+}

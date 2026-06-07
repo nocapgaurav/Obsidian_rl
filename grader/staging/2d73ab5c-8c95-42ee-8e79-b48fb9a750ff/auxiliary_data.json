@@ -1,0 +1,28 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target book note rating property updated to the expected value",
+      "eval_function_name": "eval_book_rating_updated"
+    },
+    {
+      "name": "Canvas file created with the expected name",
+      "eval_function_name": "eval_canvas_created"
+    },
+    {
+      "name": "Base color scheme changed to the expected value",
+      "eval_function_name": "eval_color_scheme_updated"
+    },
+    {
+      "name": "Unlinked mention promoted to wikilink in the target note",
+      "eval_function_name": "eval_mention_promoted_to_wikilink"
+    },
+    {
+      "name": "Templates time format updated to the expected value",
+      "eval_function_name": "eval_templates_time_format_updated"
+    },
+    {
+      "name": "Default attachment location set to the expected value",
+      "eval_function_name": "eval_attachment_location_updated"
+    }
+  ]
+}

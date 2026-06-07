@@ -1,0 +1,9 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target inactive vault was removed", "eval_function_name": "eval_vault_deleted"},
+    {"name": "Target note status property updated to reflect archival", "eval_function_name": "eval_note_status_archived"},
+    {"name": "Year-end summary note was created", "eval_function_name": "eval_summary_note_created"},
+    {"name": "Templates time format set to the specified value", "eval_function_name": "eval_templates_time_format"},
+    {"name": "Attachments folder path set to the specified location", "eval_function_name": "eval_attachments_folder_path"}
+  ]
+}

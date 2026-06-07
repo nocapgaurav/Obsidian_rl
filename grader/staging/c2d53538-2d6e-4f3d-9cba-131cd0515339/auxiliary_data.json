@@ -1,0 +1,32 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target vault was deleted",
+      "eval_function_name": "eval_vault_deleted"
+    },
+    {
+      "name": "Right-to-left setting was enabled",
+      "eval_function_name": "eval_rtl_enabled"
+    },
+    {
+      "name": "Automatic updates setting was disabled",
+      "eval_function_name": "eval_auto_updates_disabled"
+    },
+    {
+      "name": "Quick font size adjustment setting was enabled",
+      "eval_function_name": "eval_quick_font_size_enabled"
+    },
+    {
+      "name": "Templates time format was set to the expected value",
+      "eval_function_name": "eval_templates_time_format_updated"
+    },
+    {
+      "name": "Target vault item was moved to the intended folder",
+      "eval_function_name": "eval_vault_item_moved"
+    },
+    {
+      "name": "Target property was removed from the intended note",
+      "eval_function_name": "eval_property_removed"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "instructions": "I'm kicking off a deep vault review and need the workspace dialed in. I want a \"Review Queue\" folder and a \"Source Material\" bookmark group ready to go, search results collapsed for quick title scanning, attachments going to \"review-assets\", accent color \"#d4a017\" for review mode, and a keyboard shortcut for bold — I'll be marking up notes nonstop.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Add Custom Hotkey Binding",
+  "task_additional_features": [
+    "Create Folder",
+    "Create Bookmark Group",
+    "Toggle Search Collapse Results",
+    "Set Attachments Folder Path",
+    "Change Accent Color"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "button",
+    "toggle",
+    "form",
+    "color picker",
+    "modal",
+    "dropdown"
+  ],
+  "task_category": "hard"
+}

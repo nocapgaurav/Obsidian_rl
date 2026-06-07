@@ -1,0 +1,28 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Zoom level set to the requested percentage",
+      "eval_function_name": "eval_zoom_level"
+    },
+    {
+      "name": "Default file to open on startup changed to the requested option",
+      "eval_function_name": "eval_default_file_to_open"
+    },
+    {
+      "name": "Target note content updated with the specified study objectives",
+      "eval_function_name": "eval_note_content_updated"
+    },
+    {
+      "name": "Templates date format changed to the requested format string",
+      "eval_function_name": "eval_templates_date_format"
+    },
+    {
+      "name": "Target property type changed to the requested type",
+      "eval_function_name": "eval_property_type_changed"
+    },
+    {
+      "name": "Editor indentation setting switched to the requested mode",
+      "eval_function_name": "eval_indent_using_tabs"
+    }
+  ]
+}

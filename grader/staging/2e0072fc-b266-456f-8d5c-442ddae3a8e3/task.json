@@ -1,0 +1,9 @@
+{
+  "instructions": "Hey, the design team's moving into this vault tomorrow for their component docs. Can you get it ready? They need a \"Design Components\" base in \"Templates/Bases\" limited to 25 items, attachments going to \"design-assets\", source mode editing at 18px for their wide monitors, no line width limits, and canvas snapping turned on for layout boards.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Base File",
+  "task_additional_features": ["Set Base View Result Limit", "Change Font Size", "Set Attachments Folder Path", "Change Default Editing Mode", "Toggle Readable Line Length", "Toggle Snap to Objects"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "form", "dropdown", "toggle", "slider", "dialog"],
+  "task_category": "hard"
+}

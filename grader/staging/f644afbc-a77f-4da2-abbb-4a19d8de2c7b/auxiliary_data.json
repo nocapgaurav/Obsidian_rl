@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target inactive vault was removed from the vault list", "eval_function_name": "eval_vault_deleted"},
+    {"name": "Base color scheme was changed to the printable option", "eval_function_name": "eval_base_color_scheme"},
+    {"name": "Search collapse results setting was enabled", "eval_function_name": "eval_search_collapse_results"},
+    {"name": "Indentation guides setting was disabled", "eval_function_name": "eval_indentation_guides"},
+    {"name": "Daily notes new file location was set to the specified folder", "eval_function_name": "eval_daily_notes_location"},
+    {"name": "Attachments folder path was set to the specified folder", "eval_function_name": "eval_new_attachments_folder"},
+    {"name": "Target base view was grouped by the specified property", "eval_function_name": "eval_base_group_by_set"}
+  ]
+}

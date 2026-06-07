@@ -1,0 +1,26 @@
+{
+  "instructions": "Starting a new research project — I need a vault called \"Research Lab 2026\" with an \"Experiments\" folder, daily notes in \"Field Notes\", and attachments in \"Figures\". Light color scheme for the lab, line numbers visible for data review, but ditch the indentation guides and the backlinks showing at the bottom of notes — I want a clean writing surface.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": [
+    "Create Folder",
+    "Set Daily Notes New File Location",
+    "Set Attachments Folder Path",
+    "Change Base Color Scheme",
+    "Toggle Line Numbers",
+    "Toggle Indentation Guides",
+    "Toggle Show Backlinks at Bottom of Notes"
+  ],
+  "ui_element_types_navigated": [
+    "modal",
+    "context menu",
+    "sidebar",
+    "dropdown",
+    "toggle",
+    "button",
+    "text input",
+    "form"
+  ],
+  "task_category": "hard"
+}

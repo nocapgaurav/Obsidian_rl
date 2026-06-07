@@ -1,0 +1,15 @@
+{
+  "instructions": "It's the weekend — can you switch over to my other vault for some creative writing? I need the editor tuned for poetry: make sure single newlines are preserved as actual line breaks, and let me zoom text size easily with the scroll wheel. For my journal templates, set the date format to \"MMMM Do, YYYY\". I'd like it to start with a fresh new note each time instead of whatever was last open. And that daily template in the vault — rename it to \"Weekend Journal Entry\".",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Switch Active Vault",
+  "task_additional_features": [
+    "Toggle Strict Line Breaks",
+    "Toggle Quick Font Size Adjustment",
+    "Change Templates Date Format",
+    "Change Default File to Open on Startup",
+    "Rename Vault Item"
+  ],
+  "ui_element_types_navigated": ["sidebar", "modal", "toggle", "dropdown", "form", "context menu", "button"],
+  "task_category": "hard"
+}

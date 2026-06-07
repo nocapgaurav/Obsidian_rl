@@ -1,0 +1,9 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target sandbox vault was created", "eval_function_name": "eval_vault_created"},
+    {"name": "Target note content was updated with audit checklist information", "eval_function_name": "eval_note_content_updated"},
+    {"name": "Deprecated property was removed from the target note", "eval_function_name": "eval_property_removed"},
+    {"name": "Target base view group by was set to the specified property", "eval_function_name": "eval_base_group_by_set"},
+    {"name": "Properties in document display was changed to the expected mode", "eval_function_name": "eval_properties_display_source"}
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "instructions": "The clippings review is done and the vault needs a trim — \"Readme\" at the root is the old template nobody uses, and \"Buy wisely\" still has the \"status\" property hanging around from that cycle, so tidy those up. Our new standard is 2-space indents with bracket auto-pairing off for the code docs, new notes should go in \"Notes\", and the \"Ratings\" view in the \"Ratings\" base is overwhelming — 10 items is enough. Also search for \"algorithm\" and save it to history for the upcoming archive sweep.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault Item",
+  "task_additional_features": [
+    "Remove Property from Note",
+    "Change Indent Visual Width",
+    "Toggle Auto-Pair Brackets",
+    "Set New Notes Folder Path",
+    "Set Base View Result Limit",
+    "Add Search History Entry"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "dialog",
+    "toggle",
+    "form",
+    "slider",
+    "button"
+  ],
+  "task_category": "hard"
+}

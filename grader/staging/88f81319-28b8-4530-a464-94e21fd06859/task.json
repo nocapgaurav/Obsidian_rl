@@ -1,0 +1,9 @@
+{
+  "instructions": "The \"Voidashi\" team reorg is final — please clean their vault out of the system and tidy up our main workspace: \"Product usage analysis\" should be filed under \"References\", and I need \"Steph Ango\" bookmarked for quick reference. We're also updating our conventions — \"tags\" is now \"topics\", the accent color should be \"#e93147\", and the app should start with a new note instead of the last session.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault",
+  "task_additional_features": ["Move Vault Item to Different Folder", "Create File Bookmark", "Rename Property", "Change Accent Color", "Change Default File to Open on Startup"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "dialog", "color picker", "dropdown", "button", "toggle"],
+  "task_category": "hard"
+}

@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target outdated vault item was deleted from the vault", "eval_function_name": "eval_readme_deleted"},
+    {"name": "Target unlinked mention was promoted to a wikilink in the source note", "eval_function_name": "eval_books_wikilink_promoted"},
+    {"name": "Target column was added to the specified base view", "eval_function_name": "eval_books_base_genre_column"},
+    {"name": "Templates time format was updated to the requested format", "eval_function_name": "eval_templates_time_format"},
+    {"name": "Editor indent visual width was changed to the requested value", "eval_function_name": "eval_indent_visual_width"},
+    {"name": "Search show more context setting was enabled", "eval_function_name": "eval_search_show_more_context"}
+  ]
+}

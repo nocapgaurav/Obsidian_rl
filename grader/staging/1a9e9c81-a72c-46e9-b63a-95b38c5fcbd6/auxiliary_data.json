@@ -1,0 +1,14 @@
+{
+  "evaluation_criterias": [
+    {"name": "Inactive vault renamed to the target name", "eval_function_name": "eval_vault_renamed"},
+    {"name": "New base file created with the specified name", "eval_function_name": "eval_base_created"},
+    {"name": "New bookmark group created with the specified name", "eval_function_name": "eval_bookmark_group_created"},
+    {"name": "Template folder location set to the specified path", "eval_function_name": "eval_template_folder_set"},
+    {"name": "Daily notes new file location set to the specified folder", "eval_function_name": "eval_daily_notes_location_set"},
+    {"name": "Default file to open on startup changed to the expected option", "eval_function_name": "eval_default_file_to_open"},
+    {"name": "Zoom level changed to the expected percentage", "eval_function_name": "eval_zoom_level"},
+    {"name": "Indent visual width changed to the expected size", "eval_function_name": "eval_indent_width"},
+    {"name": "Default editing mode changed to the expected mode", "eval_function_name": "eval_editing_mode"},
+    {"name": "Backlinks at bottom of notes toggled to the expected state", "eval_function_name": "eval_backlinks_disabled"}
+  ]
+}

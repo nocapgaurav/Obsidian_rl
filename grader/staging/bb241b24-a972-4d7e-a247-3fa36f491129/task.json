@@ -1,0 +1,9 @@
+{
+  "instructions": "Fatima's joining next week — she writes in Arabic and uses a screen reader, so please configure the vault for her. Editing should default to raw markup for screen reader predictability, and make sure canvas cards snap uniformly. We'll need a base file called \"Accessibility Tracker\" to log what we find, and the \"Voidashi\" vault can be removed since it's the old non-accessible version.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Toggle Right-to-Left (RTL)",
+  "task_additional_features": ["Change Default Editing Mode", "Toggle Snap to Grid", "Create Base File", "Delete Vault"],
+  "ui_element_types_navigated": ["toggle", "dropdown", "context menu", "modal", "sidebar", "button"],
+  "task_category": "hard"
+}

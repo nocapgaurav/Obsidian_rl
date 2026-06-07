@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm going all-in on Zettelkasten — \"Organizational Methods in Obsidian\" should be marked with a \"role\" of \"hub\" since it's my knowledge graph entry point. The note \"Evergreen notes turn ideas into objects that you can manipulate\" mentions \"Obsidian\" without linking to it, which breaks the graph. I'm also done with Live Preview — source mode where single newlines render as line breaks, and show more context in search results please.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Add Property to Note",
+  "task_additional_features": ["Promote Unlinked Mention to Wikilink", "Change Default Editing Mode", "Toggle Strict Line Breaks", "Toggle Search Show More Context"],
+  "ui_element_types_navigated": ["sidebar", "button", "form", "dropdown", "toggle", "tab", "picker"],
+  "task_category": "hard"
+}

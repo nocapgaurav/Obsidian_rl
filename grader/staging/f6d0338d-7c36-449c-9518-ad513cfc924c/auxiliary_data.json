@@ -1,0 +1,13 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target markdown note was created in the vault", "eval_function_name": "eval_markdown_note_created"},
+    {"name": "Strict line breaks setting was enabled in the editor", "eval_function_name": "eval_strict_line_breaks"},
+    {"name": "Automatic updates setting was disabled", "eval_function_name": "eval_auto_updates_disabled"},
+    {"name": "Search explain terms setting was enabled", "eval_function_name": "eval_search_explain_terms"},
+    {"name": "Canvas snap-to-grid setting was disabled", "eval_function_name": "eval_snap_to_grid_disabled"},
+    {"name": "Bookmarks page preview setting was disabled", "eval_function_name": "eval_bookmarks_preview_disabled"},
+    {"name": "Backlinks at bottom of notes setting was disabled", "eval_function_name": "eval_backlinks_bottom_disabled"},
+    {"name": "Target base view sort order was updated to the expected field and direction", "eval_function_name": "eval_base_sort_updated"},
+    {"name": "Target property type was changed to the expected type", "eval_function_name": "eval_property_type_changed"}
+  ]
+}

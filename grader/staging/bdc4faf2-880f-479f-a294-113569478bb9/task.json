@@ -1,0 +1,9 @@
+{
+  "instructions": "New hires start next week and this vault is their first introduction to how we work. The \"General guide\" should welcome them with \"Welcome to the team knowledge base - please review all sections before your first week ends\", our property naming standard now uses \"alternate_names\" instead of \"aliases\", and the \"Recipes\" base only needs 10 items visible for the walkthrough. For the training room, font should be 18 and new attachments should land in \"Workshop/Resources\".",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Edit Note Content",
+  "task_additional_features": ["Rename Property", "Set Base View Result Limit", "Change Font Size", "Set Attachments Folder Path"],
+  "ui_element_types_navigated": ["textarea", "modal", "sidebar", "slider", "form", "dropdown", "toggle", "button"],
+  "task_category": "hard"
+}

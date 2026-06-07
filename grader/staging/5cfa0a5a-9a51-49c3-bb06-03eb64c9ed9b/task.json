@@ -1,0 +1,25 @@
+{
+  "instructions": "We're pivoting to \"NexaPulse\" and the knowledge base needs a complete overhaul — we need a fresh vault called \"NexaPulse\", the \"Readme\" note should become \"NexaPulse Launchpad\" as our new central hub, and the \"aliases\" property should be plain text going forward. The tech writing team needs source mode editing by default, new notes saved alongside whatever file they're working in, the templates time format switched to \"hh:mm A\" for our daily standups, and more context shown in search results so they can track down old product references.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": [
+    "Rename Vault Item",
+    "Change Property Type",
+    "Change Default Editing Mode",
+    "Change Default Location for New Notes",
+    "Change Templates Time Format",
+    "Toggle Search Show More Context"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "modal",
+    "form",
+    "context menu",
+    "dropdown",
+    "toggle",
+    "button",
+    "tab"
+  ],
+  "task_category": "hard"
+}

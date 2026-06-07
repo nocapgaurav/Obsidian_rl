@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was created with the expected name", "eval_function_name": "eval_vault_created"},
+    {"name": "Target vault item was removed from the vault", "eval_function_name": "eval_vault_item_deleted"},
+    {"name": "Target property was renamed to the new name", "eval_function_name": "eval_property_renamed"},
+    {"name": "Target base view sort order was updated to the expected property", "eval_function_name": "eval_base_sort_updated"},
+    {"name": "Line numbers setting was toggled to the expected state", "eval_function_name": "eval_line_numbers"},
+    {"name": "Reading view preview setting was toggled to the expected state", "eval_function_name": "eval_reading_view_preview"},
+    {"name": "Automatic updates setting was toggled to the expected state", "eval_function_name": "eval_auto_updates"}
+  ]
+}

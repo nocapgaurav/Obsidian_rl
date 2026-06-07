@@ -1,0 +1,9 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target reflection note was created as a markdown note", "eval_function_name": "eval_reflection_note_created"},
+    {"name": "Target book rating property was updated to the expected value", "eval_function_name": "eval_book_rating_updated"},
+    {"name": "Font size was changed to the specified value", "eval_function_name": "eval_font_size_updated"},
+    {"name": "Unlinked mention in the target note was promoted to a wikilink", "eval_function_name": "eval_mention_promoted_to_wikilink"},
+    {"name": "Custom hotkey binding was added for the specified command", "eval_function_name": "eval_hotkey_binding_added"}
+  ]
+}

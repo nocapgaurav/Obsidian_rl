@@ -1,0 +1,24 @@
+{
+  "instructions": "Tomorrow's Q3 planning workshop will be projected in the conference room, so I need the vault ready for that. We need a canvas called \"Q3 Planning Board\" as the main visual workspace, and the \"Minimal Theme\" project note needs a \"phase\" property so we can tag where each project sits in the timeline. For the projector, the color scheme should be light, canvas snapping should be on, and both indentation guides and file previews in the explorer need to be off for a cleaner look — also make sure new tabs default to reading view for the session.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Canvas File",
+  "task_additional_features": [
+    "Add Property to Note",
+    "Toggle Snap to Objects",
+    "Toggle Indentation Guides",
+    "Change Base Color Scheme",
+    "Change Default View for New Tabs",
+    "Toggle Files Preview"
+  ],
+  "ui_element_types_navigated": [
+    "context menu",
+    "sidebar",
+    "form",
+    "dropdown",
+    "toggle",
+    "button",
+    "dialog"
+  ],
+  "task_category": "hard"
+}

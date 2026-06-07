@@ -1,0 +1,12 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target folder was created in the vault", "eval_function_name": "eval_folder_created"},
+    {"name": "Target property was renamed to the expected new name", "eval_function_name": "eval_property_renamed"},
+    {"name": "Properties in document display set to the expected mode", "eval_function_name": "eval_properties_in_document"},
+    {"name": "Default view for new tabs set to the expected mode", "eval_function_name": "eval_default_view_new_tabs"},
+    {"name": "Show ribbon toggled to the expected state", "eval_function_name": "eval_show_ribbon"},
+    {"name": "Template time format set to the expected value", "eval_function_name": "eval_templates_time_format"},
+    {"name": "Search collapse results toggled to the expected state", "eval_function_name": "eval_search_collapse_results"},
+    {"name": "Canvas snap to objects toggled to the expected state", "eval_function_name": "eval_snap_to_objects"}
+  ]
+}

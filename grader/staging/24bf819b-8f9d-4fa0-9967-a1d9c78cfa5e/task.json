@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm starting a wiki gardening pass — that old \"README.md\" at the root is just leftover template clutter, clean it out, and fix the \"Kevin Kelly\" page where \"Books\" is mentioned but not properly wikilinked. I need the \"Books\" base view showing a \"genre\" column, template timestamps in \"hh:mm A\" format, indentation tightened to 2 spaces, and expanded search context so I can spot broken references faster.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Promote Unlinked Mention to Wikilink",
+  "task_additional_features": ["Delete Vault Item", "Update Base View Columns", "Change Templates Time Format", "Change Indent Visual Width", "Toggle Search Show More Context"],
+  "ui_element_types_navigated": ["context menu", "sidebar", "dialog", "button", "toggle", "slider", "tab", "form"],
+  "task_category": "hard"
+}

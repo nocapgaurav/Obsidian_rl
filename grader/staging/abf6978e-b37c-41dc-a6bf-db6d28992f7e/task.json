@@ -1,0 +1,24 @@
+{
+  "instructions": "I just got accepted to give a talk on \"distributed systems\" at FutureStack and I need my vault conference-ready. I'll need a \"FutureStack Keynote\" visual board for slide planning, \"distributed systems\" should be in my recent searches so my related research is always handy, and the \"templates:insert\" command needs a keyboard shortcut for quick template access during rehearsal. The \"Templates\" folder should be my template source, new notes should default to whatever folder I'm currently working in instead of the vault root, and the editor needs decluttering — those inline headings and indent guides need to go.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Canvas File",
+  "task_additional_features": [
+    "Add Search History Entry",
+    "Set Template Folder Location",
+    "Add Custom Hotkey Binding",
+    "Change Default Location for New Notes",
+    "Toggle Inline Title",
+    "Toggle Indentation Guides"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "form",
+    "toggle",
+    "dropdown",
+    "button",
+    "dialog"
+  ],
+  "task_category": "hard"
+}

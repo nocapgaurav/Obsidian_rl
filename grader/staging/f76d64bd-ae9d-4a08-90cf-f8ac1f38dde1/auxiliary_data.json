@@ -1,0 +1,12 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target staging vault was removed from vault list", "eval_function_name": "eval_staging_vault_deleted"},
+    {"name": "Target archive folder was created in the vault", "eval_function_name": "eval_archive_folder_created"},
+    {"name": "Migration tracking property removed from target note", "eval_function_name": "eval_property_removed"},
+    {"name": "Accent color set to the requested value", "eval_function_name": "eval_accent_color"},
+    {"name": "Template date format set to the requested value", "eval_function_name": "eval_templates_date_format"},
+    {"name": "Strict line breaks toggle set to expected state", "eval_function_name": "eval_strict_line_breaks"},
+    {"name": "Reading view preview toggle set to expected state", "eval_function_name": "eval_reading_view_preview"},
+    {"name": "Auto-updates toggle set to expected state", "eval_function_name": "eval_auto_updates_disabled"}
+  ]
+}

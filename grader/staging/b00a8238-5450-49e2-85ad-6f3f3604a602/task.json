@@ -1,0 +1,25 @@
+{
+  "instructions": "Marcus left the org and I've inherited his \"Voidashi\" research vault — please switch over to it and set me up. I prefer a light color scheme with line numbers on and bracket auto-pairing off, and the \"Practical Usage Guide\" in there is redundant with our team docs so toss it. Set up a keyboard shortcut for the full graph view so I can explore the link structure, and make the quick switcher only show existing files.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Switch Active Vault",
+  "task_additional_features": [
+    "Change Base Color Scheme",
+    "Toggle Line Numbers",
+    "Toggle Auto-Pair Brackets",
+    "Delete Vault Item",
+    "Add Custom Hotkey Binding",
+    "Toggle Show Existing Only"
+  ],
+  "ui_element_types_navigated": [
+    "modal",
+    "dropdown",
+    "toggle",
+    "sidebar",
+    "button",
+    "context menu",
+    "dialog",
+    "form"
+  ],
+  "task_category": "hard"
+}

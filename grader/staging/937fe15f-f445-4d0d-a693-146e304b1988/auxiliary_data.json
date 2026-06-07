@@ -1,0 +1,9 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target folder was created in the vault", "eval_function_name": "eval_folder_created"},
+    {"name": "Target property was renamed to the new label vault-wide", "eval_function_name": "eval_property_renamed"},
+    {"name": "Target column was added to the specified base view", "eval_function_name": "eval_base_column_visible"},
+    {"name": "Template time format was updated to the requested pattern", "eval_function_name": "eval_templates_time_format"},
+    {"name": "Inline title display was disabled in appearance settings", "eval_function_name": "eval_inline_title_disabled"}
+  ]
+}

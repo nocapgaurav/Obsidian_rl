@@ -1,0 +1,9 @@
+{
+  "instructions": "I just finished \"The Machine Stops\" — honestly it's a \"9\" for me now. The \"Kevin Kelly\" author page mentions \"Books\" as plain text that should be a proper link, and I need a canvas called \"Sci-fi Themes\" for mapping connections across my sci-fi shelf. One more thing — the dark color scheme is tough on my eyes for extended reading, new attachments should land next to their notes, and my session timestamps should use \"hh:mm A\" format.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Update Property Value on Note",
+  "task_additional_features": ["Promote Unlinked Mention to Wikilink", "Create Canvas File", "Change Base Color Scheme", "Change Default Location for New Attachments", "Change Templates Time Format"],
+  "ui_element_types_navigated": ["sidebar", "form", "dropdown", "button", "modal", "toggle", "tab", "context menu"],
+  "task_category": "hard"
+}

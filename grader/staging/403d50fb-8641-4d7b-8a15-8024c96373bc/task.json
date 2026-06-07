@@ -1,0 +1,25 @@
+{
+  "instructions": "We're kicking off the Q3 product sprint and I need the vault prepped for design work. I'll need a \"Product Roadmap Q3\" canvas for visual planning, \"user feedback\" in recent searches for quick access to our research, and \"Templates\" as the template source. The editor needs a clean look for reviews — no inline titles or indentation guides, new notes defaulting to the same folder as the current file, and \"editor:toggle-highlight\" on a hotkey for marking up notes.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Canvas File",
+  "task_additional_features": [
+    "Add Search History Entry",
+    "Set Template Folder Location",
+    "Add Custom Hotkey Binding",
+    "Change Default Location for New Notes",
+    "Toggle Inline Title",
+    "Toggle Indentation Guides"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "form",
+    "toggle",
+    "dropdown",
+    "button",
+    "modal",
+    "dialog"
+  ],
+  "task_category": "hard"
+}

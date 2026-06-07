@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault is now the active vault", "eval_function_name": "eval_vault_switched"},
+    {"name": "Base color scheme changed to the requested theme", "eval_function_name": "eval_color_scheme_light"},
+    {"name": "Line numbers are enabled in the editor", "eval_function_name": "eval_line_numbers_enabled"},
+    {"name": "Quick switcher set to show existing files only", "eval_function_name": "eval_show_existing_only_enabled"},
+    {"name": "Target template file was removed from vault", "eval_function_name": "eval_template_daily_deleted"},
+    {"name": "Hotkey binding added for the target formatting command", "eval_function_name": "eval_bold_hotkey_added"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instructions": "Hey, start-of-semester housekeeping — Kai left the group so please get rid of the \"Voidashi\" vault, and the \"Readme\" note is outdated, it should reflect that we're now focused on \"Advanced Distributed Systems\" this term. The font is way too small on the shared laptop, \"20\" px works for everyone, and we need \"Templates/Meeting Template\" set as the daily notes template for our meeting notes — oh and auto-updates keep disrupting the app mid-session, just turn those off.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault",
+  "task_additional_features": ["Edit Note Content", "Change Font Size", "Set Daily Notes Template File Location", "Toggle Automatic Updates"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "textarea", "slider", "form", "toggle", "button"],
+  "task_category": "hard"
+}

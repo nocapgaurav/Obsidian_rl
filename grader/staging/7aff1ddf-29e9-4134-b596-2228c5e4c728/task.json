@@ -1,0 +1,26 @@
+{
+  "instructions": "I'm going all-in on Zettelkasten — the \"Evergreen\" category note needs to be the entry point with a \"role\" property set to \"hub\" and the line \"This is the central hub for atomic Zettelkasten notes\" in its body. Steph Ango's article about how evergreen notes work mentions \"Obsidian\" as bare text — that broken connection needs to be a real wikilink. For writing, I want source mode, strict line breaks, 120% zoom, and set up a custom hotkey for \"Insert internal link\" to cross-reference faster.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Edit Note Content",
+  "task_additional_features": [
+    "Add Property to Note",
+    "Promote Unlinked Mention to Wikilink",
+    "Change Default Editing Mode",
+    "Toggle Strict Line Breaks",
+    "Change Zoom Level",
+    "Add Custom Hotkey Binding"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "form",
+    "toggle",
+    "dropdown",
+    "textarea",
+    "button",
+    "dialog",
+    "picker",
+    "tab"
+  ],
+  "task_category": "hard"
+}

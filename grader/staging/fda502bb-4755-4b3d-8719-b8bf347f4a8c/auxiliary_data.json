@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was removed from the vault list", "eval_function_name": "eval_vault_deleted"},
+    {"name": "Target note was moved to the correct folder", "eval_function_name": "eval_vault_item_moved"},
+    {"name": "Target file was added as a bookmark", "eval_function_name": "eval_file_bookmark_created"},
+    {"name": "Target property was renamed to the new name", "eval_function_name": "eval_property_renamed"},
+    {"name": "Accent color was set to the expected value", "eval_function_name": "eval_accent_color_changed"},
+    {"name": "Tab header preview setting was set to the expected value", "eval_function_name": "eval_tab_header_preview_disabled"},
+    {"name": "Always focus new tabs setting was set to the expected value", "eval_function_name": "eval_always_focus_new_tabs_disabled"}
+  ]
+}

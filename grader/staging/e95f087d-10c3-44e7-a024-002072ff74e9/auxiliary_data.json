@@ -1,0 +1,40 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target canvas file was created with the correct name",
+      "eval_function_name": "eval_canvas_created"
+    },
+    {
+      "name": "Canvas snap-to-objects setting is enabled",
+      "eval_function_name": "eval_snap_to_objects_enabled"
+    },
+    {
+      "name": "Target property was removed from the specified note",
+      "eval_function_name": "eval_property_removed"
+    },
+    {
+      "name": "Target column is visible in the specified base view",
+      "eval_function_name": "eval_base_column_visible"
+    },
+    {
+      "name": "Editor line numbers setting is enabled",
+      "eval_function_name": "eval_line_numbers_enabled"
+    },
+    {
+      "name": "Editing mode indicator is shown in the status bar",
+      "eval_function_name": "eval_editing_mode_status_bar"
+    },
+    {
+      "name": "Reading view preview setting is enabled",
+      "eval_function_name": "eval_reading_view_preview"
+    },
+    {
+      "name": "Tab title bar is set to visible",
+      "eval_function_name": "eval_tab_title_bar_visible"
+    },
+    {
+      "name": "Default file to open on startup is set to the expected value",
+      "eval_function_name": "eval_default_file_to_open"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "instructions": "We just signed the \"Reyes v. Atlantic Shipping\" case and half the evidence docs are in Arabic, so the editor needs right-to-left text support — meanwhile the backlinks showing at the bottom of every note are cluttering the review workflow, please sort that out. Point daily research logs to \"Daily\" and scanned exhibits to \"References\", bookmark the search \"maritime jurisdiction precedent\" for recurring lookups, and the \"cssclasses\" property is leftover from the old system so get rid of it. I also need a note called \"Reyes v. Atlantic Shipping - Research Memo\" for today's findings.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Toggle Show Backlinks at Bottom of Notes",
+  "task_additional_features": [
+    "Create Markdown Note",
+    "Toggle Right-to-Left (RTL)",
+    "Set Attachments Folder Path",
+    "Set Daily Notes New File Location",
+    "Create Search Bookmark",
+    "Delete Property"
+  ],
+  "ui_element_types_navigated": [
+    "toggle",
+    "button",
+    "form",
+    "sidebar",
+    "modal",
+    "dialog",
+    "context menu"
+  ],
+  "task_category": "hard"
+}

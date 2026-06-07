@@ -1,0 +1,27 @@
+{
+  "instructions": "I'm co-authoring a paper called \"Cortical Dynamics in Neural Populations\" with colleagues who use standard markdown editors — let's repurpose the spare vault for this project. Rename it to the paper title, create a \"Bibliography\" base for citation tracking, and bookmark a search for \"cortical dynamics\". On the settings side, turn off wikilinks for cross-tool compatibility, disable readable line length, auto-pair markdown syntax, graph view previews, and the delete confirmation dialog, and set the template date format to \"MMMM Do, YYYY\".",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": [
+    "Create Base File",
+    "Create Search Bookmark",
+    "Toggle Use Wikilinks",
+    "Toggle Readable Line Length",
+    "Toggle Auto-Pair Markdown Syntax",
+    "Toggle Graph View Preview",
+    "Toggle Confirm Before Deleting Files",
+    "Change Templates Date Format"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "modal",
+    "form",
+    "toggle",
+    "dropdown",
+    "button",
+    "dialog"
+  ],
+  "task_category": "hard"
+}

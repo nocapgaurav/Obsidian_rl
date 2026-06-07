@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target note was created in the expected folder", "eval_function_name": "eval_reflection_note_created"},
+    {"name": "Target property value was updated on the expected note", "eval_function_name": "eval_book_rating_updated"},
+    {"name": "Target unlinked mention was promoted to a wikilink", "eval_function_name": "eval_mention_promoted"},
+    {"name": "Font size was set to the expected value", "eval_function_name": "eval_font_size"},
+    {"name": "Template date format was set to the expected value", "eval_function_name": "eval_templates_date_format"},
+    {"name": "Line numbers toggle was set to the expected state", "eval_function_name": "eval_line_numbers_enabled"}
+  ]
+}

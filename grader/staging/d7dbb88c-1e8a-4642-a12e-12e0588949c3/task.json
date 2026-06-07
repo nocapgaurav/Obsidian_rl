@@ -1,0 +1,9 @@
+{
+  "instructions": "We finalized the vault cleanup plan from last week's retro — the team agreed on 2-space indentation, bracket auto-pairing turned off since it breaks our code blocks, and all new notes going into \"02 - Knowledge\" from now on. While you're at it, the \"Recent\" view in \"Ratings\" is showing 100 items which is absurd — cap it at 10, get rid of \"Product usage analysis\" since that tracking moved to Jira, and strip the \"last_updated\" property from \"Algorithm_complexity\" since we've abandoned manual date tracking.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault Item",
+  "task_additional_features": ["Remove Property from Note", "Set Base View Result Limit", "Change Indent Visual Width", "Toggle Auto-Pair Brackets", "Set New Notes Folder Path"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "dialog", "toggle", "slider", "form", "dropdown"],
+  "task_category": "hard"
+}

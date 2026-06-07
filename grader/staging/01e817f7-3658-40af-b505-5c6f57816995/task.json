@@ -1,0 +1,9 @@
+{
+  "instructions": "We just greenlit the \"Global Docs Hub\" for the international documentation team — they write in Arabic and English, they screen-share constantly so the zoom needs to be at 150, and their shared canvas project map should stay grid-aligned. Get their vault ready with a \"Document Tracker\" base to catalog content by language and status, make sure attachments land in the same folder as each note rather than piling up in the vault root, and the team needs expanded search context so references across their multilingual notes are easier to spot.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": ["Toggle Right-to-Left (RTL)", "Change Zoom Level", "Toggle Snap to Grid", "Create Base File", "Change Default Location for New Attachments", "Toggle Search Show More Context"],
+  "ui_element_types_navigated": ["modal", "toggle", "slider", "dropdown", "context menu", "sidebar", "button", "form"],
+  "task_category": "hard"
+}

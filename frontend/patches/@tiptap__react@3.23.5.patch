@@ -1,0 +1,15 @@
+diff --git a/dist/index.js b/dist/index.js
+index 7f215904981bd889067b753867c1b4e27e8c0ab6..a43f72b2d31f7ded8fd64c402e88fc8a0c6549cb 100644
+--- a/dist/index.js
++++ b/dist/index.js
+@@ -650,9 +650,7 @@ var ReactRenderer = class {
+       this.element.classList.add(...className.split(" "));
+     }
+     if (this.editor.isEditorContentInitialized) {
+-      flushSync(() => {
+-        this.render();
+-      });
++      queueMicrotask(() => { if (!this.destroyed) this.render(); });
+     } else {
+       queueMicrotask(() => {
+         if (this.destroyed) {

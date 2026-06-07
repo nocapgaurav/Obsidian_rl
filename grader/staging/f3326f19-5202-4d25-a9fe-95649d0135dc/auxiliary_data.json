@@ -1,0 +1,12 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target note content updated with session plan keywords", "eval_function_name": "eval_note_content_updated"},
+    {"name": "Default startup file set to expected option", "eval_function_name": "eval_default_file_to_open"},
+    {"name": "Zoom level set to target percentage", "eval_function_name": "eval_zoom_level"},
+    {"name": "Bookmarks preview toggled to expected state", "eval_function_name": "eval_bookmarks_preview"},
+    {"name": "Indent using tabs toggled to expected state", "eval_function_name": "eval_indent_using_tabs"},
+    {"name": "Readable line length toggled to expected state", "eval_function_name": "eval_readable_line_length"},
+    {"name": "Target property type changed to expected type", "eval_function_name": "eval_property_type_changed"},
+    {"name": "Templates date format set to expected value", "eval_function_name": "eval_templates_date_format"}
+  ]
+}

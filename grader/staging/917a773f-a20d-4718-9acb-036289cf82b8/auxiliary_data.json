@@ -1,0 +1,9 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was removed from the vault list", "eval_function_name": "eval_vault_deleted"},
+    {"name": "Target note content was updated with the expected topic keywords", "eval_function_name": "eval_readme_content_updated"},
+    {"name": "Font size was changed to the requested value", "eval_function_name": "eval_font_size_updated"},
+    {"name": "Daily notes template file location was set to the expected path", "eval_function_name": "eval_daily_notes_template_set"},
+    {"name": "Automatic updates were disabled", "eval_function_name": "eval_auto_updates_disabled"}
+  ]
+}

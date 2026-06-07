@@ -1,0 +1,32 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target vault renamed to the new archive name",
+      "eval_function_name": "eval_vault_renamed"
+    },
+    {
+      "name": "Target episode note renamed to reflect the new brand",
+      "eval_function_name": "eval_vault_item_renamed"
+    },
+    {
+      "name": "Rebrand tracking property added to the target podcast note",
+      "eval_function_name": "eval_property_added"
+    },
+    {
+      "name": "Search bookmark created for the old brand name",
+      "eval_function_name": "eval_search_bookmark_created"
+    },
+    {
+      "name": "Unlinked mention promoted to wikilink in the target note",
+      "eval_function_name": "eval_mention_promoted"
+    },
+    {
+      "name": "Quick font size adjustment toggled to the expected state",
+      "eval_function_name": "eval_quick_font_size_adjustment"
+    },
+    {
+      "name": "Canvas snap to objects toggled to the expected state",
+      "eval_function_name": "eval_snap_to_objects"
+    }
+  ]
+}

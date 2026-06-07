@@ -1,0 +1,9 @@
+{
+  "instructions": "The MENA and APAC localization teams start next week — please get a vault called \"Global Team Hub\" ready for multilingual work, with right-to-left text support on and bracket auto-pairing off since it interferes with their input methods. We also need the zoom at 150% for the walkthrough screenshare, attachments kept in the same folder as their related files, and a base called \"Document Registry\" to track submissions by region.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": ["Toggle Right-to-Left (RTL)", "Toggle Auto-Pair Brackets", "Change Zoom Level", "Change Default Location for New Attachments", "Create Base File"],
+  "ui_element_types_navigated": ["modal", "button", "toggle", "slider", "dropdown", "sidebar", "context menu", "form"],
+  "task_category": "hard"
+}

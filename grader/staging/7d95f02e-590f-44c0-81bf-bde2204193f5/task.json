@@ -1,0 +1,26 @@
+{
+  "instructions": "We're launching the team's shared knowledge base today — please get a new vault called \"Engineering Wiki\" up and running. The welcome page should cover onboarding essentials for new team members, and make sure it's bookmarked for quick access. Config-wise: daily notes folder should be \"Standups\", template folder set to \"Team Templates\", 2-space indents to match our code style, ditch the tab title bar for more editing room, and set search results to collapse by default so quick lookups stay clean.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": [
+    "Edit Note Content",
+    "Create File Bookmark",
+    "Set Daily Notes New File Location",
+    "Set Template Folder Location",
+    "Change Indent Visual Width",
+    "Toggle Tab Title Bar",
+    "Toggle Search Collapse Results"
+  ],
+  "ui_element_types_navigated": [
+    "modal",
+    "button",
+    "textarea",
+    "toggle",
+    "slider",
+    "sidebar",
+    "form",
+    "dialog"
+  ],
+  "task_category": "hard"
+}

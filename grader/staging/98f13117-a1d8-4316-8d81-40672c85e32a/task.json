@@ -1,0 +1,28 @@
+{
+  "instructions": "The wiki migration from \"Voidashi\" to Kepano is done — \"Voidashi\" can come off the vault list, and we need a \"Wiki Archive\" folder for the legacy content. The wiki runs on [[wikilinks]] with deep collapsible indented outlines, strict line breaks, and reading view previews — the vault should support all of that, templates date format should be \"DD/MM/YYYY\", and accent color should be \"#e63946\" to distinguish it. No automatic updates while we stabilize, and the \"clipped\" property on \"Buy wisely\" was just import-tracking — it's not needed anymore.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Folder",
+  "task_additional_features": [
+    "Delete Vault",
+    "Toggle Fold Indent",
+    "Toggle Use Wikilinks",
+    "Toggle Strict Line Breaks",
+    "Toggle Reading View Preview",
+    "Toggle Automatic Updates",
+    "Change Templates Date Format",
+    "Change Accent Color",
+    "Remove Property from Note"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "modal",
+    "toggle",
+    "form",
+    "color picker",
+    "button",
+    "tab"
+  ],
+  "task_category": "hard"
+}

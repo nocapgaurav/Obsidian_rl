@@ -1,0 +1,12 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was renamed to the specified name", "eval_function_name": "eval_vault_renamed"},
+    {"name": "Target base file was created with the specified name", "eval_function_name": "eval_base_file_created"},
+    {"name": "Target bookmark group was created with the specified name", "eval_function_name": "eval_bookmark_group_created"},
+    {"name": "Template folder location was set to the specified path", "eval_function_name": "eval_template_folder_set"},
+    {"name": "Periodic notes file location was set to the specified folder", "eval_function_name": "eval_daily_notes_location_set"},
+    {"name": "Default editing mode was changed to the expected mode", "eval_function_name": "eval_default_editing_mode"},
+    {"name": "Zoom level was changed to the specified percentage", "eval_function_name": "eval_zoom_level_set"},
+    {"name": "Default file to open on startup was set to the expected option", "eval_function_name": "eval_default_file_on_startup"}
+  ]
+}

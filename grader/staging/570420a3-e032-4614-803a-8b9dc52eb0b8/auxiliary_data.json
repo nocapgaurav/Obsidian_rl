@@ -1,0 +1,12 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was created with the expected name", "eval_function_name": "eval_vault_created"},
+    {"name": "Target vault item was renamed to the expected new name", "eval_function_name": "eval_vault_item_renamed"},
+    {"name": "Original vault item no longer exists under the old name", "eval_function_name": "eval_old_item_renamed_away"},
+    {"name": "Target property type was changed to the expected type", "eval_function_name": "eval_property_type_changed"},
+    {"name": "Default editing mode was set to the expected value", "eval_function_name": "eval_default_editing_mode"},
+    {"name": "Templates time format was updated to the expected value", "eval_function_name": "eval_templates_time_format"},
+    {"name": "Default location for new notes was changed to the expected value", "eval_function_name": "eval_default_location_new_notes"},
+    {"name": "Search show more context was toggled to the expected state", "eval_function_name": "eval_search_show_more_context"}
+  ]
+}

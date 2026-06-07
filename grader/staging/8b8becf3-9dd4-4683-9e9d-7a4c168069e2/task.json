@@ -1,0 +1,9 @@
+{
+  "instructions": "Q3 is kicking off — set up a \"Q3 2026 Strategic Objectives\" doc in the vault, and the dormant vault should be rebranded as \"Q3-2026 Sandbox\" since that's our playground this quarter. New notes should default to \"Q3-Work\", switch the date format to \"DD/MM/YYYY\" per London's convention, and bump zoom to 150 for the kickoff deck. Also, collapse search results for cleaner scanning, and sort the Movies base \"All\" view by \"year\" so everything's chronological.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Markdown Note",
+  "task_additional_features": ["Rename Vault", "Set New Notes Folder Path", "Change Templates Date Format", "Change Zoom Level", "Toggle Search Collapse Results", "Update Base View Sort Order"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "form", "toggle", "dropdown", "slider", "tab"],
+  "task_category": "hard"
+}

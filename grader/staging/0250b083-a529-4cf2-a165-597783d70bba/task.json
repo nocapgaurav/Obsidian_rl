@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm heading into a two-week review sprint and my vault needs a comfort pass — the dark theme is unbearable for all-day reading, I keep getting dumped into editing mode on every new tab even though I'm only reviewing, and the search results are bloated with expanded matches I don't need. I also want to start tracking review progress — please add a \"review-status\" property to the Kevin Kelly clipping, and set up the \"Books\" base to group by \"genre\" so I can browse by category.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Change Base Color Scheme",
+  "task_additional_features": ["Change Default View for New Tabs", "Toggle Search Collapse Results", "Add Property to Note", "Set Base View Group By"],
+  "ui_element_types_navigated": ["settings panel", "dropdown", "toggle", "sidebar", "form", "button"],
+  "task_category": "hard"
+}

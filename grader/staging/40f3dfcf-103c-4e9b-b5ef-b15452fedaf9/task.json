@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm kicking off a new research cohort for fall and the current vault is way too cluttered for a fresh start. I need a brand new vault called \"Fall 2026 Research\" with a \"Lecture Notes\" folder where daily notes should land, attachments organized under \"Media\", the color scheme switched to something light for projector-friendly presentations, and line numbers turned on in the editor for our code review sessions.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": ["Create Folder", "Set Daily Notes New File Location", "Set Attachments Folder Path", "Change Base Color Scheme", "Toggle Line Numbers"],
+  "ui_element_types_navigated": ["modal", "button", "form", "dropdown", "toggle", "sidebar", "context menu", "text input"],
+  "task_category": "hard"
+}

@@ -1,0 +1,9 @@
+{
+  "instructions": "We're rebuilding the vault for fall term — set up a \"Fall 2026 Modules\" folder and rename the \"tags\" property to \"topics\" to match the new syllabus. The \"Top rated\" view in the \"Books\" base is missing the \"author\" column for citations, and the editor is bare-bones for lecture writing — headings and indented blocks can't be collapsed, there's no live preview while editing, and the template time format should be \"hh:mm A\" for class schedules.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Folder",
+  "task_additional_features": ["Rename Property", "Update Base View Columns", "Toggle Fold Heading", "Toggle Fold Indent", "Toggle Editing View Preview", "Change Templates Time Format"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "dialog", "form", "toggle", "button", "tab"],
+  "task_category": "hard"
+}

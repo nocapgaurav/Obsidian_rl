@@ -1,0 +1,24 @@
+{
+  "instructions": "I'm shifting into focused writing mode for the paper submissions — the vault needs to be dialed in for clean, uninterrupted drafting. Please set up a \"Publication Tracker\" base file so we can catalog all our papers, and save the search query \"tag:#needs-review\" as a bookmark for quick access to the review queue. Template dates should follow \"YYYY/MM/DD\" going forward, new notes should land in the same folder I'm working in, and for the writing sprint I need the graph view hover previews and backlinks at the bottom of notes turned off — they're distracting — but the scroll-wheel font size adjustment on so I can zoom comfortably.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Base File",
+  "task_additional_features": [
+    "Create Search Bookmark",
+    "Change Templates Date Format",
+    "Change Default Location for New Notes",
+    "Toggle Graph View Preview",
+    "Toggle Quick Font Size Adjustment",
+    "Toggle Show Backlinks at Bottom of Notes"
+  ],
+  "ui_element_types_navigated": [
+    "context menu",
+    "sidebar",
+    "form",
+    "modal",
+    "button",
+    "toggle",
+    "dropdown"
+  ],
+  "task_category": "hard"
+}

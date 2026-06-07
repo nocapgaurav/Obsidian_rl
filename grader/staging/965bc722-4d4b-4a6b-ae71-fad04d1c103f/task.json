@@ -1,0 +1,9 @@
+{
+  "instructions": "We're demoing the vault for the quarterly review — need a sandbox called \"Q3 Metrics Review\" set up, and that default \"Readme\" note is just taking up space. The \"Ratings\" view should be sorted by \"rating\" so the top numbers pop, and \"tags\" needs to become \"kpi_labels\" per the new naming standard. For the live walkthrough, make sure line numbers and reading view preview are on, quick font-size adjustment is enabled, search results are collapsed, and auto-updates are off so nothing interrupts.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": ["Delete Vault Item", "Update Base View Sort Order", "Rename Property", "Toggle Line Numbers", "Toggle Reading View Preview", "Toggle Quick Font Size Adjustment", "Toggle Search Collapse Results", "Toggle Automatic Updates"],
+  "ui_element_types_navigated": ["dialog", "modal", "sidebar", "context menu", "toggle", "dropdown", "button", "form"],
+  "task_category": "hard"
+}

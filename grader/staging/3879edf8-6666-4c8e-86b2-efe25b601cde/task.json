@@ -1,0 +1,18 @@
+{
+  "instructions": "Our new paper \"Emergent Cognition in Multi-Agent Systems\" needs a proper home — the inactive vault should carry that title, we need a \"Paper References\" base for citation tracking, and a saved search for \"tag:#neuroscience\" to keep our literature at hand. The workspace should be stripped for journal submission — no wikilinks, inline titles, auto-pair markdown, or readable line length limits — and our revision log needs \"DD-MMM-YYYY\" as the template date format. One more thing: the \"Books\" base should be grouped by genre so we can browse background reading more easily.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": [
+    "Create Base File",
+    "Create Search Bookmark",
+    "Toggle Use Wikilinks",
+    "Toggle Inline Title",
+    "Toggle Auto-Pair Markdown Syntax",
+    "Toggle Readable Line Length",
+    "Change Templates Date Format",
+    "Set Base View Group By"
+  ],
+  "ui_element_types_navigated": ["modal", "context menu", "sidebar", "toggle", "form", "dropdown", "button", "tab"],
+  "task_category": "hard"
+}

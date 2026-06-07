@@ -1,0 +1,9 @@
+{
+  "instructions": "Quarterly planning is this afternoon off the conference room projector — the vault’s dark mode won’t be readable on the big screen, so we need it light, and I need a canvas called \"Q3 Planning Board\" for the strategy session. The \"Minimal Theme\" project note needs a \"phase\" property for tracking timeline stages, the \"Projects\" base \"Table\" view should be organized by \"type\" to group initiatives, and make sure canvas elements snap into alignment on the board.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Canvas File",
+  "task_additional_features": ["Add Property to Note", "Toggle Snap to Objects", "Change Base Color Scheme", "Update Base View Sort Order"],
+  "ui_element_types_navigated": ["context menu", "sidebar", "form", "dropdown", "toggle", "dialog", "button"],
+  "task_category": "hard"
+}

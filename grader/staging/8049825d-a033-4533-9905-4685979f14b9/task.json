@@ -1,0 +1,9 @@
+{
+  "instructions": "Fall 2026 is starting and I need a dedicated workspace called \"Fall 2026\" — put a \"Course Notes\" folder in it, route daily notes to \"Lectures\", and have attachments land in \"Resources\". Line numbers should be on in the editor but indentation guides off — they clutter my view. Light color scheme, backlinks off at the bottom of notes, and \"Welcome\" bookmarked as my landing page.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": ["Create Folder", "Set Daily Notes New File Location", "Set Attachments Folder Path", "Toggle Line Numbers", "Toggle Indentation Guides", "Change Base Color Scheme", "Toggle Show Backlinks at Bottom of Notes", "Create File Bookmark"],
+  "ui_element_types_navigated": ["dialog", "modal", "form", "toggle", "dropdown", "sidebar", "context menu", "button", "text input"],
+  "task_category": "hard"
+}

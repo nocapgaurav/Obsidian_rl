@@ -1,0 +1,9 @@
+{
+  "instructions": "Our vault got flagged by the US team ahead of the cross-team workshop — too visually noisy with metadata showing on notes, search results expanded, and preview popups in the bookmarks and search/backlinks panels. They also said the \"cssclasses\" property name is confusing — \"styling\" would be clearer — and they need timestamps in \"hh:mm A\" format. Get it sorted and set up a \"Workshop Ideas\" folder for session outputs.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Property",
+  "task_additional_features": ["Create Folder", "Change Properties in Document Display", "Toggle Search Collapse Results", "Change Templates Time Format", "Toggle Bookmarks Preview", "Toggle Search/Backlinks/Outgoing Preview"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "toggle", "dropdown", "form", "button"],
+  "task_category": "hard"
+}

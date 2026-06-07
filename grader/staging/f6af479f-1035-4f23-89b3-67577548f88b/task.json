@@ -1,0 +1,9 @@
+{
+  "instructions": "Weekend creative writing mode — get me into the \"Voidashi\" vault, and that \"Algorithm_complexity\" note in the Knowledge section should be \"Algorithm Complexity\" by now. For the writing setup, I need strict line breaks and quick font size adjustment on, template dates set to \"DD-MM-YYYY\", and the app opening a new note on startup.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Switch Active Vault",
+  "task_additional_features": ["Rename Vault Item", "Toggle Strict Line Breaks", "Toggle Quick Font Size Adjustment", "Change Templates Date Format", "Change Default File to Open on Startup"],
+  "ui_element_types_navigated": ["sidebar", "modal", "context menu", "toggle", "dropdown", "form"],
+  "task_category": "hard"
+}

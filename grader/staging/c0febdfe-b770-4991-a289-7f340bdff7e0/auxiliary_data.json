@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was created with the expected name", "eval_function_name": "eval_vault_created"},
+    {"name": "Properties in document display mode was set to the expected value", "eval_function_name": "eval_properties_in_document"},
+    {"name": "Readable line length setting was changed to the expected value", "eval_function_name": "eval_readable_line_length_disabled"},
+    {"name": "Deprecated property was removed from the target note", "eval_function_name": "eval_property_removed"},
+    {"name": "Target base view was configured with the expected group-by property", "eval_function_name": "eval_base_group_by_set"},
+    {"name": "Target note content was updated with the expected reference text", "eval_function_name": "eval_note_content_updated"}
+  ]
+}

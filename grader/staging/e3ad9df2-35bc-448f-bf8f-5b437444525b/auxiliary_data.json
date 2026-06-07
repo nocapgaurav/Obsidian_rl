@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was renamed to the specified name", "eval_function_name": "eval_vault_renamed"},
+    {"name": "Target markdown note was created as a hub note", "eval_function_name": "eval_note_created"},
+    {"name": "Accent color was changed to the specified hex value", "eval_function_name": "eval_accent_color_updated"},
+    {"name": "Target search query was added to search history", "eval_function_name": "eval_search_history_entry_added"},
+    {"name": "Target search query was saved as a search bookmark", "eval_function_name": "eval_search_bookmark_created"},
+    {"name": "Reading view preview setting was enabled", "eval_function_name": "eval_reading_view_preview_enabled"},
+    {"name": "Default location for new notes was changed to the intended setting", "eval_function_name": "eval_default_location_new_notes_changed"}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target markdown note was created in the vault", "eval_function_name": "eval_note_created"},
+    {"name": "Target note was placed in the correct folder", "eval_function_name": "eval_note_parent_path"},
+    {"name": "Target bookmark group was created", "eval_function_name": "eval_bookmark_group_created"},
+    {"name": "Daily notes template file location was set correctly", "eval_function_name": "eval_daily_notes_template"},
+    {"name": "New notes folder path was configured correctly", "eval_function_name": "eval_new_notes_folder"},
+    {"name": "Target property was deleted from the vault", "eval_function_name": "eval_property_deleted"},
+    {"name": "Target base view result limit was set correctly", "eval_function_name": "eval_base_view_limit"},
+    {"name": "Target hotkey binding was removed", "eval_function_name": "eval_hotkey_binding_removed"}
+  ]
+}

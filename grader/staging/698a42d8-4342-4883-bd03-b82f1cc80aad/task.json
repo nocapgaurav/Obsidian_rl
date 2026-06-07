@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm wrapping up my literature review and switching to \"Voidashi\" for focused study. \"Out of Control\" is an \"8\" after this re-read, and the \"Books\" reference on the \"Kevin Kelly\" author page should be a proper link by now. Get the workspace reading-ready — light theme, reading previews on, attachments kept next to their notes, timestamps in \"h:mm a\" — and set up a canvas called \"Literature Map\" for connecting themes across what I've read.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Switch Active Vault",
+  "task_additional_features": ["Update Property Value on Note", "Promote Unlinked Mention to Wikilink", "Change Base Color Scheme", "Toggle Reading View Preview", "Change Default Location for New Attachments", "Change Templates Time Format", "Create Canvas File"],
+  "ui_element_types_navigated": ["sidebar", "dropdown", "toggle", "context menu", "modal", "form", "button", "tab"],
+  "task_category": "hard"
+}

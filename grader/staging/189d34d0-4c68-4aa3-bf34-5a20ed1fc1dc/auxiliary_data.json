@@ -1,0 +1,9 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target category note updated with required organization keywords", "eval_function_name": "eval_recipes_note_content"},
+    {"name": "Target property removed from recipe note frontmatter", "eval_function_name": "eval_servings_property_removed"},
+    {"name": "Template folder location configured to target folder", "eval_function_name": "eval_template_folder_set"},
+    {"name": "Default attachment location changed to target setting", "eval_function_name": "eval_attachment_location_set"},
+    {"name": "Search context expansion setting enabled", "eval_function_name": "eval_search_more_context_enabled"}
+  ]
+}

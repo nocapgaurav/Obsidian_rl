@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target note moved to the correct folder", "eval_function_name": "eval_vault_item_moved"},
+    {"name": "Unlinked mention promoted to wikilink in target note", "eval_function_name": "eval_mention_promoted"},
+    {"name": "Stale tag removed from target book note", "eval_function_name": "eval_stale_tag_removed"},
+    {"name": "Default location for new notes changed to intended setting", "eval_function_name": "eval_default_location_new_notes"},
+    {"name": "Strict line breaks setting enabled", "eval_function_name": "eval_strict_line_breaks"},
+    {"name": "Search query saved as bookmark", "eval_function_name": "eval_search_bookmark_created"}
+  ]
+}

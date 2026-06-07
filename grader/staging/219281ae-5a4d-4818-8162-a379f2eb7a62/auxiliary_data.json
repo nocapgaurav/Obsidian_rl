@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target property was renamed to the required name", "eval_function_name": "eval_property_renamed"},
+    {"name": "Target vault item was moved to the correct folder", "eval_function_name": "eval_vault_item_moved"},
+    {"name": "File bookmark was created for the target note", "eval_function_name": "eval_file_bookmark_created"},
+    {"name": "New notes folder path was set to the specified location", "eval_function_name": "eval_new_notes_folder"},
+    {"name": "Template folder location was set to the specified path", "eval_function_name": "eval_templates_folder"},
+    {"name": "Zoom level was changed to the target value", "eval_function_name": "eval_zoom_level"},
+    {"name": "Line numbers setting was enabled in the editor", "eval_function_name": "eval_line_numbers"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instructions": "Q2 reading phase is done and we're pivoting to Q3 prototyping — let's get the vault sorted. \"Voidashi\" should be \"Voidashi Q3 2026\", the \"cssclasses\" property from the styling experiment can go, and the \"Readme\" should mention \"Q3 rapid prototyping phase begins now\". For coding and demos, font at \"18\", full-width editing without reading margins, canvas snapping off, and new notes in \"Daily\".",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Edit Note Content",
+  "task_additional_features": ["Rename Vault", "Delete Property", "Change Font Size", "Toggle Readable Line Length", "Toggle Snap to Objects", "Set New Notes Folder Path"],
+  "ui_element_types_navigated": ["modal", "context menu", "toggle", "slider", "sidebar", "textarea", "dialog", "form"],
+  "task_category": "hard"
+}

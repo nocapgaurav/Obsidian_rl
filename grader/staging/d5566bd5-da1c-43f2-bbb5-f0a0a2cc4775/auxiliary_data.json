@@ -1,0 +1,9 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was renamed to the quarterly archive label", "eval_function_name": "eval_vault_renamed"},
+    {"name": "Target property was deleted from the vault", "eval_function_name": "eval_property_deleted"},
+    {"name": "Canvas snap-to-objects setting was disabled", "eval_function_name": "eval_snap_to_objects_off"},
+    {"name": "Font size was changed to the specified value", "eval_function_name": "eval_font_size_changed"},
+    {"name": "New notes folder path was set to the specified directory", "eval_function_name": "eval_new_notes_folder_set"}
+  ]
+}

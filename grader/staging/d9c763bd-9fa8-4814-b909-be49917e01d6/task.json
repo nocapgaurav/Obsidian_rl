@@ -1,0 +1,9 @@
+{
+  "instructions": "We're launching the creative brief system for the Crestline campaign and I need the vault prepped before the team gets going. Need a canvas called \"Creative Brief Workflow\" under \"Notes\" for the visual workflow map, template system pointed at \"03 - Meta/Templates\", and new notes should default into \"Notes\". That old \"status\" property on \"Minimal Theme\" is a legacy artifact — clean it out, and for our client demos make sure auto-updates won't interrupt us and the presenter can quickly resize fonts on the fly.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Canvas File",
+  "task_additional_features": ["Set Template Folder Location", "Set New Notes Folder Path", "Remove Property from Note", "Toggle Automatic Updates", "Toggle Quick Font Size Adjustment"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "form", "toggle", "dropdown", "button"],
+  "task_category": "hard"
+}

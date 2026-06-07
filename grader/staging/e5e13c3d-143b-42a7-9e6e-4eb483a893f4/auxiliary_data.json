@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target category note content includes the expected section", "eval_function_name": "eval_recipes_note_content_updated"},
+    {"name": "Target property removed from the specified recipe note", "eval_function_name": "eval_servings_property_removed"},
+    {"name": "Template folder location set to the expected path", "eval_function_name": "eval_template_folder_set"},
+    {"name": "Default attachment location changed to the expected setting", "eval_function_name": "eval_attachment_location_changed"},
+    {"name": "Search show more context setting enabled", "eval_function_name": "eval_search_more_context_enabled"},
+    {"name": "Editor indent using tabs setting disabled", "eval_function_name": "eval_indent_tabs_disabled"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target note content updated with handover context", "eval_function_name": "eval_readme_content_updated"},
+    {"name": "Target bookmark group created with expected name", "eval_function_name": "eval_bookmark_group_created"},
+    {"name": "Target vault removed from vault list", "eval_function_name": "eval_vault_deleted"},
+    {"name": "Default view for new tabs set to expected mode", "eval_function_name": "eval_default_view_new_tabs"},
+    {"name": "Automatic updates setting disabled", "eval_function_name": "eval_auto_updates_disabled"},
+    {"name": "Target property type changed to expected value", "eval_function_name": "eval_property_type_changed"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instructions": "New year, fresh start — I need a \"2026 Resolution Tracker\" note in \"Notes\", the idle vault should become \"Voidashi 2026\" going forward, and the accent color needs to be \"#2ecc71\". New notes should default to a specified folder instead of the vault root, reading view previews should be on for clean review, and I need \"tag:#resolutions\" in my search history plus a bookmarked search for \"tag:#goals\" to track everything. One more: \"The Machine Stops\" rating should be \"9\" — it definitely earned it.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Markdown Note",
+  "task_additional_features": ["Rename Vault", "Change Accent Color", "Change Default Location for New Notes", "Add Search History Entry", "Create Search Bookmark", "Update Property Value on Note", "Toggle Reading View Preview"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "dialog", "form", "color picker", "dropdown", "button", "toggle"],
+  "task_category": "hard"
+}

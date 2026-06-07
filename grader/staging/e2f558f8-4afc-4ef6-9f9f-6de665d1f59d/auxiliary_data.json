@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target markdown note was created in the vault", "eval_function_name": "eval_markdown_note_created"},
+    {"name": "Default editing mode set to expected value", "eval_function_name": "eval_default_editing_mode"},
+    {"name": "Font size set to expected value", "eval_function_name": "eval_font_size"},
+    {"name": "File preview in explorer set to expected state", "eval_function_name": "eval_page_preview_files"},
+    {"name": "Default attachment location set to expected value", "eval_function_name": "eval_default_location_new_attachments"},
+    {"name": "Target property type changed to expected value", "eval_function_name": "eval_property_type_changed"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instructions": "Happy Q2 — time to get the vault ready for our quarterly review cycle. The secondary vault we stopped using last quarter is just clutter at this point, the \"Projects\" base needs a 10-item cap so the dashboard stays digestible, and the \"aliases\" property should be a number type for sorting by completion percentage — also the daily notes template should be \"Templates/Daily Note Template\" for our check-in notes. Wrap up the look and feel too: Q2 accent color is \"#e6a835\", new tabs should default to reading view, search needs expanded context, and the quick switcher should only surface existing files.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault",
+  "task_additional_features": ["Change Property Type", "Set Base View Result Limit", "Set Daily Notes Template File Location", "Change Accent Color", "Change Default View for New Tabs", "Toggle Search Show More Context", "Toggle Show Existing Only"],
+  "ui_element_types_navigated": ["sidebar", "modal", "context menu", "dropdown", "toggle", "form", "color picker", "button"],
+  "task_category": "hard"
+}

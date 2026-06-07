@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm kicking off \"Resonance and Rhythm: A Cultural Analysis\" — that unused vault should carry the paper title and become my writing workspace. I'll need a \"Citation Index\" base for tracking sources, a bookmarked search for \"computational linguistics\" for background material, and a distraction-free setup with no inline titles and no graph view previews. The template date format needs to be \"DD MMMM YYYY\" for our European journal submission.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": ["Create Base File", "Create Search Bookmark", "Toggle Inline Title", "Toggle Graph View Preview", "Change Templates Date Format"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "toggle", "form", "button"],
+  "task_category": "hard"
+}

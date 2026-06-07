@@ -1,0 +1,9 @@
+{
+  "instructions": "We're ramping up on the Thomson case and this vault needs a proper setup. I need a \"Thomson Case Brief\" note for our central reference, a saved search for \"Thomson\" bookmarked for daily use, and that stale \"aliases\" property from the old system needs to go. Scanned filings should go to \"Case Exhibits\", and the editor needs to respect exact line breaks for our legal formatting.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Markdown Note",
+  "task_additional_features": ["Create Search Bookmark", "Delete Property", "Set Attachments Folder Path", "Toggle Strict Line Breaks"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "toggle", "form", "dialog", "button", "settings panel", "text input"],
+  "task_category": "hard"
+}

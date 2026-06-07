@@ -1,0 +1,23 @@
+{
+  "instructions": "Hey, that vault navigation cleanup we keep postponing — can you finally knock it out? \"Organizational Methods in Obsidian\" belongs in \"Notes\" not buried in \"03 - Meta/System\", templates should pull from \"03 - Meta/Templates\", and everyone agreed on font size \"20\" ages ago. Search results need to be collapsed by default and document properties should be hidden — it's way too noisy right now.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Move Vault Item to Different Folder",
+  "task_additional_features": [
+    "Set Template Folder Location",
+    "Change Font Size",
+    "Toggle Search Collapse Results",
+    "Change Properties in Document Display"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "dropdown",
+    "toggle",
+    "form",
+    "dialog",
+    "button",
+    "tab"
+  ],
+  "task_category": "hard"
+}

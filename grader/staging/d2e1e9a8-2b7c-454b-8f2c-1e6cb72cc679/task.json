@@ -1,0 +1,25 @@
+{
+  "instructions": "I'm turning this vault into a clean daily review workspace — daily notes should land in the \"Daily\" folder, templates should come from \"Templates\", new tabs should default to reading view, and document properties should stay hidden for a distraction-free feel. I need a \"Daily Review Links\" bookmark group for dashboard shortcuts, and the \"Journal\" note in Categories needs a \"review-status\" property so we can track what's been reviewed. That \"Product usage analysis\" note in Notes is stale and shouldn't be there anymore.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Set Daily Notes New File Location",
+  "task_additional_features": [
+    "Set Template Folder Location",
+    "Change Default View for New Tabs",
+    "Change Properties in Document Display",
+    "Create Bookmark Group",
+    "Add Property to Note",
+    "Delete Vault Item"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "dropdown",
+    "toggle",
+    "form",
+    "dialog",
+    "context menu",
+    "button",
+    "tab"
+  ],
+  "task_category": "hard"
+}

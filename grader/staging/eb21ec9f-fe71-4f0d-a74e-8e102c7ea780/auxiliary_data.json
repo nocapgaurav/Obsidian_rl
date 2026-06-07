@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target folder was created in the vault", "eval_function_name": "eval_folder_created"},
+    {"name": "Target property was added to the target note's frontmatter", "eval_function_name": "eval_property_added"},
+    {"name": "Target base view group-by was set to the expected property", "eval_function_name": "eval_base_group_by_set"},
+    {"name": "Automatic updates setting was disabled", "eval_function_name": "eval_auto_updates_disabled"},
+    {"name": "Quick switcher show-existing-only setting was enabled", "eval_function_name": "eval_show_existing_only_enabled"},
+    {"name": "Search collapse-results setting was enabled", "eval_function_name": "eval_search_collapse_results_enabled"},
+    {"name": "Quick font size adjustment setting was enabled", "eval_function_name": "eval_quick_font_size_adjustment_enabled"}
+  ]
+}

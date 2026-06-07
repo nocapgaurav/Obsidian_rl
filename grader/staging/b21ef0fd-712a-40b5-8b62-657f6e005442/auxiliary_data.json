@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target note was created as markdown", "eval_function_name": "eval_note_created"},
+    {"name": "Backlinks at bottom of notes setting toggled to intended state", "eval_function_name": "eval_backlinks_at_bottom_disabled"},
+    {"name": "Editor right-to-left setting toggled to intended state", "eval_function_name": "eval_rtl_enabled"},
+    {"name": "Daily notes file location set to intended folder", "eval_function_name": "eval_daily_notes_location"},
+    {"name": "Attachments folder path set to intended directory", "eval_function_name": "eval_attachments_folder"},
+    {"name": "Search bookmark created with intended query", "eval_function_name": "eval_search_bookmark_created"},
+    {"name": "Target property was deleted from vault", "eval_function_name": "eval_property_deleted"}
+  ]
+}

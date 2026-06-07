@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target markdown note was created in the vault", "eval_function_name": "eval_tracker_note_created"},
+    {"name": "Daily notes template file location was set to the specified path", "eval_function_name": "eval_daily_notes_template_set"},
+    {"name": "Templates time format was updated to the specified format", "eval_function_name": "eval_templates_time_format_updated"},
+    {"name": "Default view for new tabs was changed to the expected mode", "eval_function_name": "eval_default_view_reading"},
+    {"name": "Search collapse results setting was enabled", "eval_function_name": "eval_search_collapse_enabled"},
+    {"name": "Editor indent visual width was changed to the expected value", "eval_function_name": "eval_indent_width_updated"},
+    {"name": "Target book note rating property was updated to the expected value", "eval_function_name": "eval_book_rating_updated"}
+  ]
+}

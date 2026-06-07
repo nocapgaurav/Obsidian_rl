@@ -1,0 +1,9 @@
+{
+  "instructions": "We wrapped up the \"emergence\" research sprint and this vault is overdue for cleanup — search for \"emergence\" so it's in our history for tracking, and that old \"2023-09-12 Meeting with Steph\" note along with the leftover \"status\" property on the \"In good hands\" clipping need to go. Our team style guide moved to 2-space indentation with bracket auto-pairing off, and new notes should land in \"02 - Knowledge\" going forward — please get the vault settings in line.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault Item",
+  "task_additional_features": ["Remove Property from Note", "Add Search History Entry", "Change Indent Visual Width", "Toggle Auto-Pair Brackets", "Set New Notes Folder Path"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "dialog", "form", "toggle", "dropdown", "button"],
+  "task_category": "hard"
+}

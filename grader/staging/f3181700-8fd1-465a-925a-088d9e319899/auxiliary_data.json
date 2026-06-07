@@ -1,0 +1,32 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target vault activation status was set correctly",
+      "eval_function_name": "eval_vault_activated"
+    },
+    {
+      "name": "Target vault item name was updated as expected",
+      "eval_function_name": "eval_vault_item_renamed"
+    },
+    {
+      "name": "Startup default file setting was changed to expected value",
+      "eval_function_name": "eval_default_file_to_open"
+    },
+    {
+      "name": "Templates date format was updated to expected format",
+      "eval_function_name": "eval_templates_date_format"
+    },
+    {
+      "name": "Strict line breaks editor setting was toggled to expected state",
+      "eval_function_name": "eval_strict_line_breaks"
+    },
+    {
+      "name": "Quick font size adjustment appearance setting was toggled to expected state",
+      "eval_function_name": "eval_quick_font_size_adjustment"
+    },
+    {
+      "name": "Canvas snap to grid setting was toggled to expected state",
+      "eval_function_name": "eval_snap_to_grid"
+    }
+  ]
+}

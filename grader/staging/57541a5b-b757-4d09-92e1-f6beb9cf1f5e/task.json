@@ -1,0 +1,9 @@
+{
+  "instructions": "We're launching the \"Silk Road Exchange\" project — it's focused on Arabic and Persian textile trade routes, so the vault needs to handle right-to-left scripts for our source materials, and our project color is \"#e93147\". We need a \"Primary Sources\" base for cataloging, the \"Clippings\" note should track \"region\" as a property, our overseas collaborators use 12-hour time so the templates time format should be \"hh:mm A\", and see if there's anything on \"Silk Road textile trade\" already in the vault.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Change Accent Color",
+  "task_additional_features": ["Toggle Right-to-Left (RTL)", "Create Base File", "Add Property to Note", "Change Templates Time Format", "Add Search History Entry"],
+  "ui_element_types_navigated": ["sidebar", "toggle", "color picker", "form", "context menu", "button", "tab"],
+  "task_category": "hard"
+}

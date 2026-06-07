@@ -1,0 +1,9 @@
+{
+  "instructions": "Quarterly review is tomorrow and we're projecting Obsidian in the conference room. We need a \"Q3 Roadmap\" canvas as the main planning board, and the \"Minimal Theme\" project needs a \"phase\" property so we can track where it sits in the timeline. The workspace should be projector-friendly — bright color scheme for the big screen, new tabs defaulting to reading mode for clean presentations, and the Projects base view sorted by type so we can walk through each category.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Canvas File",
+  "task_additional_features": ["Add Property to Note", "Change Base Color Scheme", "Change Default View for New Tabs", "Update Base View Sort Order"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "form", "dropdown", "toggle", "button"],
+  "task_category": "hard"
+}

@@ -1,0 +1,32 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Daily notes file location set to the target folder",
+      "eval_function_name": "eval_daily_notes_location"
+    },
+    {
+      "name": "Template folder location set to the target folder",
+      "eval_function_name": "eval_template_folder_location"
+    },
+    {
+      "name": "Default view for new tabs set to the expected mode",
+      "eval_function_name": "eval_default_view_new_tabs"
+    },
+    {
+      "name": "Properties in document display set to the expected visibility",
+      "eval_function_name": "eval_properties_in_document"
+    },
+    {
+      "name": "Target bookmark group was created with the correct name",
+      "eval_function_name": "eval_bookmark_group_created"
+    },
+    {
+      "name": "Target property was added to the specified note",
+      "eval_function_name": "eval_property_added_to_note"
+    },
+    {
+      "name": "Target vault item was deleted",
+      "eval_function_name": "eval_vault_item_deleted"
+    }
+  ]
+}

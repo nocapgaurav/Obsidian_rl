@@ -1,0 +1,9 @@
+{
+  "instructions": "My vault got corrupted overnight and I'm rebuilding from scratch — I need a fresh workspace called \"Recovery Workspace\" in light mode with source editing so I can audit the raw markdown. The \"Buy wisely\" clipping was mangled during the crash and should actually be \"Buying Guide\", the \"tags\" property is corrupt junk that needs to go, and I need search explanations active while I trace what went missing.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": ["Change Base Color Scheme", "Rename Vault Item", "Delete Property", "Change Default Editing Mode", "Toggle Search Explain Terms"],
+  "ui_element_types_navigated": ["modal", "dropdown", "form", "sidebar", "context menu", "toggle", "button"],
+  "task_category": "hard"
+}

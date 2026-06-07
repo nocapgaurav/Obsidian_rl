@@ -1,0 +1,9 @@
+{
+  "instructions": "My recipe workflow in Obsidian is barely set up — \"Categories/Recipes.md\" doesn't even mention that recipes use \"cuisine\" and \"type\" to organize, and there's still a \"servings\" property stuck on \"Brown butter nectarine tart\" from a grocery integration I killed months ago. The template folder should point to \"Templates\", food photos keep landing in the vault root instead of next to their recipe notes, and search doesn't show enough context to spot specific ingredients across my collection.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Edit Note Content",
+  "task_additional_features": ["Remove Property from Note", "Set Template Folder Location", "Change Default Location for New Attachments", "Toggle Search Show More Context"],
+  "ui_element_types_navigated": ["sidebar", "textarea", "context menu", "dropdown", "toggle", "form", "button"],
+  "task_category": "hard"
+}

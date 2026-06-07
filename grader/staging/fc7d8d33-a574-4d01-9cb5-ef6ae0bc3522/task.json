@@ -1,0 +1,23 @@
+{
+  "instructions": "I'm running a link audit this weekend and the vault needs some prep. The \"Director Template\" references \"Movies\" as plain text — that should be a proper wikilink — and that \"Untitled\" test note at the root is just clutter, remove it. Template timestamps should use \"hh:mm A\", set up a hotkey for \"backlinks:open\", search needs to show more context around results, and the \"Movies\" base \"Favorites\" view is missing the \"Runtime\" column.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Promote Unlinked Mention to Wikilink",
+  "task_additional_features": [
+    "Delete Vault Item",
+    "Change Templates Time Format",
+    "Add Custom Hotkey Binding",
+    "Toggle Search Show More Context",
+    "Update Base View Columns"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "dialog",
+    "toggle",
+    "form",
+    "button",
+    "tab"
+  ],
+  "task_category": "hard"
+}

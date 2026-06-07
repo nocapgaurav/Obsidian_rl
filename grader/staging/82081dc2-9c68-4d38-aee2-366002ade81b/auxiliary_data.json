@@ -1,0 +1,14 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was activated as the active workspace", "eval_function_name": "eval_vault_activated"},
+    {"name": "Attachments folder path was set to the expected location", "eval_function_name": "eval_attachments_folder"},
+    {"name": "Template folder location was set to the expected path", "eval_function_name": "eval_templates_folder"},
+    {"name": "Font size was changed to the expected value", "eval_function_name": "eval_font_size"},
+    {"name": "Target vault item was renamed to include the reference number", "eval_function_name": "eval_vault_item_renamed"},
+    {"name": "Search bookmark was created with the expected query", "eval_function_name": "eval_search_bookmark_created"},
+    {"name": "Search history entry was added with the expected query", "eval_function_name": "eval_search_history_added"},
+    {"name": "Bracket auto-pairing was set to the expected state", "eval_function_name": "eval_auto_pair_brackets"},
+    {"name": "Markdown syntax auto-pairing was set to the expected state", "eval_function_name": "eval_auto_pair_markdown_syntax"},
+    {"name": "File preview setting in explorer was set to the expected state", "eval_function_name": "eval_files_preview"}
+  ]
+}

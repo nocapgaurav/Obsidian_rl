@@ -1,0 +1,9 @@
+{
+  "instructions": "I just spent an hour trying to brain-dump and this vault is fighting me — pasted text keeps losing its line breaks, auto-updates interrupt me mid-thought, and search results are cryptic with no explanation of what they're matching. The canvas snap-to-grid is way too rigid for freeform brainstorming, bookmarks previews are visual clutter, and backlinks at the bottom of notes are distracting — I need clean views while capturing ideas. On the data side, the \"Albums\" base view isn't surfacing newest entries first by when they were added, the \"cssclasses\" property should be tags not a list, and I'll need a fresh note called \"Brainstorm Sprint\" to test the new workflow.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Toggle Snap to Grid",
+  "task_additional_features": ["Create Markdown Note", "Toggle Strict Line Breaks", "Toggle Automatic Updates", "Toggle Search Explain Terms", "Toggle Bookmarks Preview", "Toggle Show Backlinks at Bottom of Notes", "Update Base View Sort Order", "Change Property Type"],
+  "ui_element_types_navigated": ["sidebar", "toggle", "dropdown", "button", "context menu", "form", "tab"],
+  "task_category": "hard"
+}

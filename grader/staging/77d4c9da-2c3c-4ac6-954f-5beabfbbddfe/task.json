@@ -1,0 +1,9 @@
+{
+  "instructions": "We've closed out the product analysis phase and the vault needs a cleanup pass. \"Product usage analysis\" is dead weight, the \"status\" property on \"Minimal Theme\" is a leftover from the old review cycle, and the \"Recent\" view in \"Ratings\" at 100 items is way too noisy — 25 would do. Our new team standard is 2-space indentation, future notes should land in \"Notes\", and we need \"migration\" in our search history for the next audit.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault Item",
+  "task_additional_features": ["Remove Property from Note", "Set Base View Result Limit", "Change Indent Visual Width", "Set New Notes Folder Path", "Add Search History Entry"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "dialog", "form", "toggle", "dropdown", "slider"],
+  "task_category": "hard"
+}

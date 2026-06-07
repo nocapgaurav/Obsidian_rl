@@ -1,0 +1,9 @@
+{
+  "instructions": "We're launching the community knowledge base cleanup sprint — set up a \"Community Moderation\" folder at the vault root for the new topic area, with daily notes pointing to \"Community Moderation\" for the moderation log. The album reference in the vault needs a \"moderation_status\" property to track review progress, and templates should use \"HH:mm:ss\" for the community's timestamp convention. Zoom needs to be at \"150\" for the small laptop sessions, and markdown auto-pairing keeps mangling pasted community submissions so kill that.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Folder",
+  "task_additional_features": ["Set Daily Notes New File Location", "Add Property to Note", "Change Templates Time Format", "Change Zoom Level", "Toggle Auto-Pair Markdown Syntax"],
+  "ui_element_types_navigated": ["context menu", "sidebar", "form", "toggle", "slider", "tab"],
+  "task_category": "hard"
+}

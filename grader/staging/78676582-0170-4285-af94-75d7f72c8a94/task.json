@@ -1,0 +1,9 @@
+{
+  "instructions": "Year-end archive review is scheduled for June 9, 2026 and the vault needs prep. The \"aliases\" property from the completed review cycle can go, we need a \"Publication Tracker\" base to catalog outputs, and a saved \"status:draft\" search to quickly surface unpublished work. While you're in there, set things up for comfortable reviewing — font size should be easy to adjust on the fly, brackets shouldn't auto-pair during editing, new notes should land in whatever folder you're working in, and template dates need to be \"DD/MM/YYYY\" for the new year.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Property",
+  "task_additional_features": ["Create Base File", "Create Search Bookmark", "Change Templates Date Format", "Toggle Quick Font Size Adjustment", "Toggle Auto-Pair Brackets", "Change Default Location for New Notes"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "dialog", "modal", "toggle", "dropdown", "form", "button", "tab"],
+  "task_category": "hard"
+}

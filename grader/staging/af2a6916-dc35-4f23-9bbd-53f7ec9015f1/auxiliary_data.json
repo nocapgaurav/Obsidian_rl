@@ -1,0 +1,24 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target sandbox vault was removed from the vault list",
+      "eval_function_name": "eval_vault_deleted"
+    },
+    {
+      "name": "Target note rating property updated to the expected value",
+      "eval_function_name": "eval_rating_property_updated"
+    },
+    {
+      "name": "Target note was renamed to the expected new name",
+      "eval_function_name": "eval_note_renamed"
+    },
+    {
+      "name": "Target base view sort order updated to sort by modification date",
+      "eval_function_name": "eval_base_view_sort_updated"
+    },
+    {
+      "name": "Quick switcher configured to show existing files only",
+      "eval_function_name": "eval_quick_switcher_show_existing_only"
+    }
+  ]
+}

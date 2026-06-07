@@ -1,0 +1,24 @@
+{
+  "instructions": "We're standing up the product design vault this week. Create a \"Design Components\" base file for tracking the design system, and cap the \"Projects\" base at 25 results so designers aren't drowning in the full backlog. Font should be 18, attachments need to land in \"design-assets\", and the \"status\" property should be a checkbox not freeform text. Disable canvas snap-to-objects and markdown auto-pairing — the team finds both disruptive.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Base File",
+  "task_additional_features": [
+    "Change Font Size",
+    "Set Attachments Folder Path",
+    "Change Property Type",
+    "Set Base View Result Limit",
+    "Toggle Snap to Objects",
+    "Toggle Auto-Pair Markdown Syntax"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "form",
+    "dropdown",
+    "toggle",
+    "slider",
+    "dialog"
+  ],
+  "task_category": "hard"
+}

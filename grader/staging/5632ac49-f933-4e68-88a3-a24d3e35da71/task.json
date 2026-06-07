@@ -1,0 +1,9 @@
+{
+  "instructions": "Nadia is the new design hire and needs her Obsidian environment ready — a vault called \"Nadia Workspace\" with 18px font for her 4K monitor, an \"Onboarding Resources\" bookmark group, and \"Project Atlas\" in search history so she hits the ground running. Also clean out the \"cssclasses\" property — it's dead weight from the old design system nobody uses — and get the \"Readme\" note into \"Notes\" where it belongs instead of sitting at the vault root.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": ["Change Font Size", "Delete Property", "Create Bookmark Group", "Add Search History Entry", "Move Vault Item to Different Folder"],
+  "ui_element_types_navigated": ["modal", "sidebar", "form", "button", "slider", "context menu", "dialog", "dropdown"],
+  "task_category": "hard"
+}

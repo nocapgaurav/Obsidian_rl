@@ -1,0 +1,9 @@
+{
+  "instructions": "We're prepping for the Q3 quarterly review — the \"Voidashi\" vault was just scratch work from last quarter, so clear it out, and the accent color should be \"#0d9488\" for our Q3 theme. Point the daily notes template at \"Templates/Daily Note Template\" for the weekly check-ins, and make sure the \"tags\" property is number type so we can sort by completion percentages. For the review walkthrough I need a clean browsing experience: reading mode by default for new tabs, quick switcher limited to existing files only, and search showing more surrounding context.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault",
+  "task_additional_features": ["Change Accent Color", "Set Daily Notes Template File Location", "Change Property Type", "Change Default View for New Tabs", "Toggle Show Existing Only", "Toggle Search Show More Context"],
+  "ui_element_types_navigated": ["sidebar", "modal", "context menu", "dropdown", "toggle", "form", "color picker"],
+  "task_category": "hard"
+}

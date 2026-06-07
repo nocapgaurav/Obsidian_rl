@@ -1,0 +1,12 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault is now the active vault", "eval_function_name": "eval_vault_activated"},
+    {"name": "Target book note property updated to expected rating", "eval_function_name": "eval_property_value_updated"},
+    {"name": "Unlinked mention promoted to wikilink in target author note", "eval_function_name": "eval_mention_promoted"},
+    {"name": "Base color scheme set to the expected light value", "eval_function_name": "eval_base_color_scheme"},
+    {"name": "Reading view preview toggle set to enabled", "eval_function_name": "eval_reading_view_preview"},
+    {"name": "Default attachment location set to co-located option", "eval_function_name": "eval_default_attachment_location"},
+    {"name": "Templates time format set to expected format string", "eval_function_name": "eval_templates_time_format"},
+    {"name": "Canvas file created with expected name", "eval_function_name": "eval_canvas_created"}
+  ]
+}

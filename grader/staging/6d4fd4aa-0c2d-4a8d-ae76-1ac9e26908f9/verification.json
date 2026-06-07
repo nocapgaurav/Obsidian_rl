@@ -1,0 +1,60 @@
+{
+  "task_type": "direct",
+
+  "techniques": {
+    "exploratory_discovery": {
+      "applied": 1,
+      "verified": 1
+    },
+    "indirect_references": {
+      "applied": 1,
+      "verified": 1
+    },
+    "chained_operations": {
+      "applied": 0,
+      "attempted": 1
+    },
+    "bulk_conditional": {
+      "applied": 0,
+      "attempted": 1
+    },
+    "cross_feature": {
+      "applied": 1,
+      "verified": 1
+    },
+    "disambiguation": {
+      "applied": 1,
+      "verified": 1
+    },
+    "non_obvious_paths": {
+      "applied": 1,
+      "verified": 1
+    },
+    "state_dependent_logic": {
+      "applied": 1,
+      "verified": 1
+    }
+  },
+  "techniques_applied": 6,
+  "techniques_verified": 6,
+
+  "grader_validation": {
+    "eval_onboarding_note_created": 0.0,
+    "eval_daily_notes_template_set": 0.0,
+    "eval_new_notes_folder_set": 0.0,
+    "eval_property_deleted": 0.0,
+    "eval_bookmark_group_created": 0.0,
+    "eval_inline_title_enabled": 0.0,
+    "eval_editing_mode_status_bar_enabled": 0.0,
+    "eval_convert_html_enabled": 0.0,
+    "eval_properties_view_preview_enabled": 0.0,
+    "all_initially_zero": 1,
+    "reward": 0.0
+  },
+
+  "starting_url": {
+    "url": "/",
+    "status_code": 200,
+    "valid": 1
+  }
+}

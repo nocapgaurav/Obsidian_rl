@@ -1,0 +1,9 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target note has the expected property key with correct value", "eval_function_name": "eval_role_property_added"},
+    {"name": "Target note plain-text mention promoted to wikilink", "eval_function_name": "eval_obsidian_mention_promoted"},
+    {"name": "Default editing mode set to expected value", "eval_function_name": "eval_default_editing_mode"},
+    {"name": "Strict line breaks toggled to expected state", "eval_function_name": "eval_strict_line_breaks_enabled"},
+    {"name": "Search context display toggled to expected state", "eval_function_name": "eval_search_show_more_context"}
+  ]
+}

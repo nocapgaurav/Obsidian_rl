@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault item was renamed to the intended name", "eval_function_name": "eval_vault_item_renamed"},
+    {"name": "Target property was deleted vault-wide", "eval_function_name": "eval_property_deleted"},
+    {"name": "Daily notes new file location was set to the intended folder", "eval_function_name": "eval_daily_notes_location"},
+    {"name": "Accent color was changed to the intended value", "eval_function_name": "eval_accent_color"},
+    {"name": "Line numbers toggle was enabled in editor settings", "eval_function_name": "eval_line_numbers"},
+    {"name": "Search show more context toggle was enabled", "eval_function_name": "eval_search_show_more_context"}
+  ]
+}

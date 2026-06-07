@@ -1,0 +1,9 @@
+{
+  "instructions": "The design team's sprint is kicking off and they need the vault set up for design work — create a base called \"Design Components\" for the component library, bump the font to \"18\", and route attachments to \"design-assets\". The \"rating\" property should really be a number type so it sorts properly, and the \"Products\" base is showing the entire backlog — cap it at \"15\" items.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Base File",
+  "task_additional_features": ["Change Font Size", "Set Attachments Folder Path", "Change Property Type", "Set Base View Result Limit"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "form", "dropdown", "dialog", "button", "slider"],
+  "task_category": "hard"
+}

@@ -1,0 +1,9 @@
+{
+  "instructions": "We're converting this vault into a technical documentation hub. The editing setup needs work — writers need to see raw markdown, the default font size is too small for marathon review sessions (make it 18), those file preview popups in the explorer are more distracting than helpful, and attachments need to land alongside their source files instead of the vault root. We need a \"Documentation Standards\" note to anchor the style guide, and the \"aliases\" property doesn't make sense as a list anymore — we're using it for cross-reference tagging.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Change Default Editing Mode",
+  "task_additional_features": ["Change Font Size", "Toggle Files Preview", "Change Default Location for New Attachments", "Create Markdown Note", "Change Property Type"],
+  "ui_element_types_navigated": ["dialog", "dropdown", "slider", "toggle", "context menu", "submenu", "sidebar"],
+  "task_category": "hard"
+}

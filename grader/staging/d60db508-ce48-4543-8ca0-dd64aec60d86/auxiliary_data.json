@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "New sandbox vault was created with the correct name", "eval_function_name": "eval_vault_created"},
+    {"name": "Target documentation note content was updated with the expected text", "eval_function_name": "eval_readme_content_updated"},
+    {"name": "Deprecated property was removed from the target movie note", "eval_function_name": "eval_property_removed"},
+    {"name": "Target base view was configured to group by the correct property", "eval_function_name": "eval_base_group_by_set"},
+    {"name": "Properties in document display was changed to the expected mode", "eval_function_name": "eval_properties_in_document"},
+    {"name": "Wikilinks setting was toggled to the expected state", "eval_function_name": "eval_use_wikilinks"},
+    {"name": "Readable line length setting was toggled to the expected state", "eval_function_name": "eval_readable_line_length"}
+  ]
+}

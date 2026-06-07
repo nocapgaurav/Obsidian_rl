@@ -1,0 +1,9 @@
+{
+  "instructions": "We're launching Arabic localization in the \"Voidashi\" vault — get it production-ready for the translation team. The entry points should be locale-tagged as \"HOME - ar\" and \"(TEMPLATE) Daily - ar\", the editor needs right-to-left with strict line breaks, and the time format should be \"hh:mm A\". Their daily session logs should use the template at \"03 - Meta/Templates/(TEMPLATE) Daily - ar\", and the review workflow needs reading view preview and expanded search context.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Switch Active Vault",
+  "task_additional_features": ["Rename Vault Item", "Toggle Right-to-Left (RTL)", "Toggle Strict Line Breaks", "Change Templates Time Format", "Set Daily Notes Template File Location", "Toggle Reading View Preview", "Toggle Search Show More Context"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "toggle", "form", "modal", "button"],
+  "task_category": "hard"
+}

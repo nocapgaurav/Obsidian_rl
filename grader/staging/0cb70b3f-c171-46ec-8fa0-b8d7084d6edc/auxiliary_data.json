@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was removed from the vault list", "eval_function_name": "eval_vault_deleted"},
+    {"name": "Target deprecated property was deleted", "eval_function_name": "eval_property_deleted"},
+    {"name": "Target base file was created in the vault", "eval_function_name": "eval_base_file_created"},
+    {"name": "Target bookmark group was created", "eval_function_name": "eval_bookmark_group_created"},
+    {"name": "New notes folder path was set to the target folder", "eval_function_name": "eval_new_notes_folder_set"},
+    {"name": "Tab title bar setting was enabled", "eval_function_name": "eval_tab_title_bar_enabled"},
+    {"name": "Search expanded context setting was enabled", "eval_function_name": "eval_search_show_more_context_enabled"}
+  ]
+}

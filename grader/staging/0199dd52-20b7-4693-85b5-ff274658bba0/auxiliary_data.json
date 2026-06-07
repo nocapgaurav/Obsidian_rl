@@ -1,0 +1,28 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target markdown note was created in the vault",
+      "eval_function_name": "eval_markdown_note_created"
+    },
+    {
+      "name": "Strict line breaks setting was enabled in the editor",
+      "eval_function_name": "eval_strict_line_breaks_enabled"
+    },
+    {
+      "name": "Automatic updates setting was disabled",
+      "eval_function_name": "eval_auto_updates_disabled"
+    },
+    {
+      "name": "Target property type was changed to the expected type",
+      "eval_function_name": "eval_property_type_changed"
+    },
+    {
+      "name": "Target base view sort order was updated to show newest entries first",
+      "eval_function_name": "eval_base_view_sort_updated"
+    },
+    {
+      "name": "Search explain terms setting was enabled",
+      "eval_function_name": "eval_search_explain_terms_enabled"
+    }
+  ]
+}

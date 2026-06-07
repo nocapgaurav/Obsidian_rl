@@ -1,0 +1,28 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Right-to-left text support was enabled in editor settings",
+      "eval_function_name": "eval_rtl_enabled"
+    },
+    {
+      "name": "Strict line breaks was enabled in editor settings",
+      "eval_function_name": "eval_strict_line_breaks_enabled"
+    },
+    {
+      "name": "Attachments folder path was set to the intended location",
+      "eval_function_name": "eval_attachments_folder_set"
+    },
+    {
+      "name": "Target property was deleted from the vault",
+      "eval_function_name": "eval_property_deleted"
+    },
+    {
+      "name": "Search bookmark was created with the intended query",
+      "eval_function_name": "eval_search_bookmark_created"
+    },
+    {
+      "name": "Target markdown note was created in the vault",
+      "eval_function_name": "eval_note_created"
+    }
+  ]
+}

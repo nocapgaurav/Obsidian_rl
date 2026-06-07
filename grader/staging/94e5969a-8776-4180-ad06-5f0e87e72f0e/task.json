@@ -1,0 +1,9 @@
+{
+  "instructions": "I'll be deep-cleaning the vault all afternoon. \"Algorithm_complexity\" is lost under Computer but belongs in \"Notes\", its \"last_updated\" property is junk that shouldn't be there, and the evergreen ideas note references \"Obsidian\" as plain text when it should be a real link. For this review session I'll need the zoom at 110, strict line breaks on, and a saved search for \"orphan\" so I can keep tracking down disconnected notes.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Move Vault Item to Different Folder",
+  "task_additional_features": ["Remove Property from Note", "Promote Unlinked Mention to Wikilink", "Create Search Bookmark", "Change Zoom Level", "Toggle Strict Line Breaks"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "dialog", "form", "toggle", "dropdown", "button", "modal"],
+  "task_category": "hard"
+}

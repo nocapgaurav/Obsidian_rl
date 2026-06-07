@@ -1,0 +1,9 @@
+{
+  "instructions": "The \"Voidashi\" client just rebranded to \"NovaCrest\" — their project vault needs the new name, and the dashboard note in there should become \"NovaCrest Overview\". We need a \"rebrand-status\" property on \"Algorithm_complexity\" to track what’s been updated, and a saved search for \"Voidashi\" to catch any old references still floating around. Make sure quick font size adjustment is on — we’ve got a long editing session ahead.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": ["Rename Vault Item", "Add Property to Note", "Create Search Bookmark", "Toggle Quick Font Size Adjustment"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "dialog", "form", "toggle", "button", "modal"],
+  "task_category": "hard"
+}

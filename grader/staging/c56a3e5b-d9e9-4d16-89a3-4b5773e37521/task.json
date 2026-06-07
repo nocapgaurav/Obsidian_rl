@@ -1,0 +1,29 @@
+{
+  "instructions": "I'm doing some housekeeping on the vault — bookmark \"Out of Control\" as my key reference and tag it with a \"status\" property, save \"emergence\" to search history, and move \"Product usage analysis\" into \"References\" where it belongs. The \"Companies\" base view needs capping at 25 results. I'm also going minimalist on the editing setup — hide the ribbon, and turn off smart lists, fold indent, properties view preview, and snap-to-grid. Oh, and switch the active vault to \"Voidashi\".",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Move Vault Item to Different Folder",
+  "task_additional_features": [
+    "Create File Bookmark",
+    "Add Property to Note",
+    "Add Search History Entry",
+    "Set Base View Result Limit",
+    "Switch Active Vault",
+    "Toggle Show Ribbon",
+    "Toggle Smart Lists",
+    "Toggle Fold Indent",
+    "Toggle Properties View Preview",
+    "Toggle Snap to Grid"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "toggle",
+    "button",
+    "modal",
+    "form",
+    "dropdown",
+    "settings panel"
+  ],
+  "task_category": "hard"
+}

@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target note property updated to expected value", "eval_function_name": "eval_property_value_updated"},
+    {"name": "Target vault activated as the active workspace", "eval_function_name": "eval_vault_activated"},
+    {"name": "New canvas file created with the specified name", "eval_function_name": "eval_canvas_created"},
+    {"name": "Base color scheme changed to the requested value", "eval_function_name": "eval_base_color_scheme"},
+    {"name": "Reading view preview toggled to the expected state", "eval_function_name": "eval_reading_view_preview"},
+    {"name": "Templates time format updated to the specified string", "eval_function_name": "eval_templates_time_format"},
+    {"name": "Default attachment location changed to the intended setting", "eval_function_name": "eval_default_location_new_attachments"}
+  ]
+}

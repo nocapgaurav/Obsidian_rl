@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "First target folder was created in the vault", "eval_function_name": "eval_folder_suspects_created"},
+    {"name": "Second target folder was created in the vault", "eval_function_name": "eval_folder_crime_scenes_created"},
+    {"name": "Third target folder was created in the vault", "eval_function_name": "eval_folder_red_herrings_created"},
+    {"name": "Target bookmark group was created", "eval_function_name": "eval_bookmark_group_created"},
+    {"name": "Template folder location was set to the correct path", "eval_function_name": "eval_template_folder_set"},
+    {"name": "Accent color was changed to the target value", "eval_function_name": "eval_accent_color_changed"},
+    {"name": "Strict line breaks setting was enabled", "eval_function_name": "eval_strict_line_breaks_enabled"}
+  ]
+}

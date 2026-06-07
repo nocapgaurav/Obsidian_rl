@@ -1,0 +1,9 @@
+{
+  "instructions": "End-of-cycle cleanup: the \"Product usage analysis\" scratch note is done and can go, I need a \"Sprint 15\" vault for the next cycle, and daily notes should use \"Templates/Daily Note Template\" going forward. That 1982 sci-fi film has always been underrated - make it a \"9\", and sort the \"All\" view in the \"Movies\" base by \"rating\" so the best-rated content is easy to find.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": ["Delete Vault Item", "Update Property Value on Note", "Set Daily Notes Template File Location", "Update Base View Sort Order"],
+  "ui_element_types_navigated": ["context menu", "dialog", "modal", "sidebar", "form", "dropdown", "button"],
+  "task_category": "hard"
+}

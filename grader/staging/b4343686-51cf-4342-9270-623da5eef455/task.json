@@ -1,0 +1,9 @@
+{
+  "instructions": "Q2 planning kicks off this week — I need a fresh vault called \"Q2 Metrics Review\" for staging, and the old \"2023-09-30\" daily note can go. The \"tags\" property needs to be \"kpi_tags\" going forward, the \"Albums\" base view should show items by \"rating\", and for the review window I need automatic updates off and line numbers on in the editor.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": ["Delete Vault Item", "Rename Property", "Update Base View Sort Order", "Toggle Automatic Updates", "Toggle Line Numbers"],
+  "ui_element_types_navigated": ["modal", "sidebar", "context menu", "toggle", "dropdown", "button", "form"],
+  "task_category": "hard"
+}

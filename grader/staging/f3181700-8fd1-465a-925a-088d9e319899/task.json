@@ -1,0 +1,24 @@
+{
+  "instructions": "I'm heading into a creative writing weekend — can you switch me over to my other vault, the one that's not currently active? There's a note in there with an underscore in its name that's always bugged me, it should just be \"Algorithm Complexity\". I want the app to open straight to my daily note on launch, the templates date format should be \"MMMM Do, YYYY\" for journaling, and get the editor set up for prose with strict line breaks, quick font size zoom, and snap-to-grid on canvas.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Switch Active Vault",
+  "task_additional_features": [
+    "Rename Vault Item",
+    "Change Default File to Open on Startup",
+    "Change Templates Date Format",
+    "Toggle Strict Line Breaks",
+    "Toggle Quick Font Size Adjustment",
+    "Toggle Snap to Grid"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "modal",
+    "context menu",
+    "toggle",
+    "dropdown",
+    "form",
+    "button"
+  ],
+  "task_category": "hard"
+}

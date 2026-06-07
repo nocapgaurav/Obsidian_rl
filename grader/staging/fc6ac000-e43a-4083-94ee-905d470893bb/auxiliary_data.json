@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target zoom level set to expected value", "eval_function_name": "eval_zoom_level_set"},
+    {"name": "Target indent visual width set to expected value", "eval_function_name": "eval_indent_width_set"},
+    {"name": "Target vault item moved to the correct folder", "eval_function_name": "eval_note_moved_to_target_folder"},
+    {"name": "Target property added to the specified note", "eval_function_name": "eval_property_added_to_note"},
+    {"name": "Target base view result limit set to expected value", "eval_function_name": "eval_base_view_limit_set"},
+    {"name": "Target search bookmark created with expected query", "eval_function_name": "eval_search_bookmark_created"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "evaluation_criterias": [
+    {"name": "New sandbox vault was created with the expected name", "eval_function_name": "eval_vault_created"},
+    {"name": "Target default note was deleted from the vault", "eval_function_name": "eval_vault_item_deleted"},
+    {"name": "Target base view has the expected sort property configured", "eval_function_name": "eval_base_sort_updated"},
+    {"name": "Target property was renamed to the new convention name", "eval_function_name": "eval_property_renamed"},
+    {"name": "Line numbers setting was toggled to the expected state", "eval_function_name": "eval_line_numbers"},
+    {"name": "Reading view preview setting was toggled to the expected state", "eval_function_name": "eval_reading_view_preview"},
+    {"name": "Quick font-size adjustment setting was toggled to the expected state", "eval_function_name": "eval_quick_font_size_adjustment"},
+    {"name": "Search collapse results setting was toggled to the expected state", "eval_function_name": "eval_search_collapse_results"},
+    {"name": "Auto-updates setting was toggled to the expected state", "eval_function_name": "eval_auto_updates_disabled"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instructions": "We're launching our competitive intelligence effort — the \"Obsidian\" reference note is our primary competitor profile and needs a \"market_segment\" property set to \"productivity\", and it should be bookmarked for quick access. That \"Product usage analysis\" note was misfiled under Notes when it belongs in References, and I need \"competitive landscape\" saved in our search history for the team. Our active analysis workspace is the \"Voidashi\" vault, and for the canvas-based market maps the snap-to-grid and properties view preview are just getting in the way — deal with those.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Add Property to Note",
+  "task_additional_features": ["Create File Bookmark", "Move Vault Item to Different Folder", "Add Search History Entry", "Switch Active Vault", "Toggle Snap to Grid", "Toggle Properties View Preview"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "form", "toggle", "dropdown", "button", "tab"],
+  "task_category": "hard"
+}

@@ -1,0 +1,9 @@
+{
+  "instructions": "Hey, I'm getting the vault ready for our weekly review workflow. We'll need a \"Weekly Retrospective\" note, daily notes should land in \"Notes\", new notes should go to \"References\", and templates should use \"MMMM Do, YYYY\" for dates. The \"last\" property on \"Catan\" was added by mistake — please clean that up, and new tabs should default to reading mode.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Markdown Note",
+  "task_additional_features": ["Set Daily Notes New File Location", "Set New Notes Folder Path", "Change Templates Date Format", "Remove Property from Note", "Change Default View for New Tabs"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "form", "dropdown", "toggle", "button"],
+  "task_category": "hard"
+}

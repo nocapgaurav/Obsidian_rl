@@ -1,0 +1,9 @@
+{
+  "instructions": "I want to kick off a daily review practice in this vault — daily notes should land in \"Daily\" and templates should pull from \"03 - Meta/Templates\", neither of which is configured right now. I’ll need a \"Daily Review\" bookmark group for the key links, new tabs defaulting to reading mode for a clean dashboard experience, a \"review-status\" property on the \"HOME\" note to track progress, and that duplicate \"README.md\" cluttering the root needs to go.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Set Daily Notes New File Location",
+  "task_additional_features": ["Set Template Folder Location", "Create Bookmark Group", "Change Default View for New Tabs", "Add Property to Note", "Delete Vault Item"],
+  "ui_element_types_navigated": ["sidebar", "toggle", "dropdown", "form", "context menu", "button", "dialog", "modal"],
+  "task_category": "hard"
+}

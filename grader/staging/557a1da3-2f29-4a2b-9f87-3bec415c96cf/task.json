@@ -1,0 +1,9 @@
+{
+  "instructions": "Q3 hiring kicks off soon and the vault isn't ready — we need a \"Q3 Hiring\" folder as the home base for all candidate documentation, and every new note should land in that folder by default. Daily interview debriefs should pull from \"Templates/Job Interview Template\", and the hiring bookmarks should be organized under a group called \"Hiring Pipeline\". That \"cssclasses\" property from the old scoring rubric is dead weight — please clean it out, and set the font to 18 for those long panel interview days.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Folder",
+  "task_additional_features": ["Change Default Location for New Notes", "Set Daily Notes Template File Location", "Create Bookmark Group", "Change Font Size", "Delete Property"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "form", "dropdown", "toggle", "dialog", "button", "slider"],
+  "task_category": "hard"
+}

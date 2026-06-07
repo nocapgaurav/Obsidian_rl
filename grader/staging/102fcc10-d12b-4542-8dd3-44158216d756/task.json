@@ -1,0 +1,15 @@
+{
+  "instructions": "We're going all-in on the \"Voidashi\" vault for the engineering team — standard Markdown links instead of wikilinks for GitHub compatibility, source mode as the default editor, and a clean status bar without the editing mode indicator. The \"Practical Usage Guide\" is buried in the wrong section — it belongs in \"01 - Dashboard\", and we need a \"Key Resources\" bookmark group for the team's onboarding references.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Switch Active Vault",
+  "task_additional_features": [
+    "Toggle Use Wikilinks",
+    "Change Default Editing Mode",
+    "Toggle Show Editing Mode in Status Bar",
+    "Move Vault Item to Different Folder",
+    "Create Bookmark Group"
+  ],
+  "ui_element_types_navigated": ["modal", "dropdown", "toggle", "button", "sidebar"],
+  "task_category": "hard"
+}

@@ -1,0 +1,23 @@
+{
+  "instructions": "Getting ready for tomorrow's knowledge review session — I'll be presenting from the vault on a projector so the zoom needs to be at 150%. \"Blade Runner\" is sitting in References but it belongs in \"Notes\" for the discussion, and the \"Evergreen\" base is showing way too much — 10 entries is plenty. I'm constantly looking up \"Kevin Kelly\" in search so that should be a bookmark by now, and \"Out of Control\" still doesn't have a \"reviewed\" property to track our progress.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Move Vault Item to Different Folder",
+  "task_additional_features": [
+    "Create Search Bookmark",
+    "Set Base View Result Limit",
+    "Change Zoom Level",
+    "Add Property to Note"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "dialog",
+    "form",
+    "slider",
+    "dropdown",
+    "button",
+    "toggle"
+  ],
+  "task_category": "hard"
+}

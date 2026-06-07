@@ -1,0 +1,15 @@
+{
+  "instructions": "The Ahmad international case kicks off tomorrow and the vault's nowhere near ready — the foreign jurisdiction briefs need right-to-left support, paragraph formatting has to be strict for court filings, and scanned exhibit images are still going to the root instead of \"Legal/Scanned Documents\". The \"cssclasses\" property from the Thornton taxonomy is just clutter now, the associates keep retyping \"Ahmad v. Consolidated Holdings\" every time they run a case law search, and we still need an \"Ahmad Case Research Log\" note for the team.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Search Bookmark",
+  "task_additional_features": [
+    "Toggle Right-to-Left (RTL)",
+    "Toggle Strict Line Breaks",
+    "Set Attachments Folder Path",
+    "Delete Property",
+    "Create Markdown Note"
+  ],
+  "ui_element_types_navigated": ["sidebar", "toggle", "form", "dialog", "context menu", "button", "tab"],
+  "task_category": "hard"
+}

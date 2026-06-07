@@ -1,0 +1,25 @@
+{
+  "instructions": "The vault isn't set up for Zettelkasten yet — the \"Readme\" note should be our graph entry point with a \"type\" property set to \"hub\", and the plain \"Obsidian\" mentions in it should be actual wikilinks. The \"Journal\" base view buries new entries because it's unsorted, and search doesn't show context around matches. For writing atomic notes I need source mode, strict line breaks, and 80% zoom to scan the dense stuff.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Add Property to Note",
+  "task_additional_features": [
+    "Promote Unlinked Mention to Wikilink",
+    "Update Base View Sort Order",
+    "Toggle Search Show More Context",
+    "Change Default Editing Mode",
+    "Toggle Strict Line Breaks",
+    "Change Zoom Level"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "form",
+    "toggle",
+    "dropdown",
+    "button",
+    "tab",
+    "picker",
+    "dialog"
+  ],
+  "task_category": "hard"
+}

@@ -1,0 +1,9 @@
+{
+  "instructions": "We're setting up for the Q3 planning session tomorrow and we'll be walking stakeholders through the vault on the conference room projector — the dark theme won't work, and new tabs should come up in reading mode since we're just browsing. I need a canvas called \"Q3 Planning Board\" as the main visual board, and make sure the \"Minimal Theme\" project note has a \"phase\" property on it before we present. Also, the \"Projects\" base should be alphabetical so things are easy to find during the walkthrough.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Canvas File",
+  "task_additional_features": ["Change Base Color Scheme", "Change Default View for New Tabs", "Add Property to Note", "Update Base View Sort Order"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "dropdown", "form", "toggle", "button"],
+  "task_category": "hard"
+}

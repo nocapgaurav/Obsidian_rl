@@ -1,0 +1,9 @@
+{
+  "instructions": "The new team lead taking over the Kepano vault starts Monday — they should find a \"Readme\" explaining this is a handover vault with \"Knowledge Management\" as the point of contact, the \"aliases\" property should be tags not freeform text, and the old archived \"Voidashi\" vault shouldn't be in the list anymore. They'll also need a bookmark group called \"Onboarding Resources\" for getting started, and the environment should be locked down for safe browsing: reading mode on new tabs, auto-updates off, and new notes directed to a specified folder instead of the vault root.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Edit Note Content",
+  "task_additional_features": ["Change Property Type", "Delete Vault", "Create Bookmark Group", "Change Default View for New Tabs", "Toggle Automatic Updates", "Change Default Location for New Notes"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "dropdown", "toggle", "textarea", "button", "modal", "form"],
+  "task_category": "hard"
+}

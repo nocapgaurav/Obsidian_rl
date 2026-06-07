@@ -1,0 +1,9 @@
+{
+  "instructions": "Hey, I need the vault prepped for the design tokens initiative. We need a \"Token Registry\" base in \"Categories\" for tracking, and the base with the most views should have its \"All\" view grouped by \"genre\" for the team demo. The \"tags\" property is now \"labels\" per the new naming convention, font should be 20 for readability, and templates should come from \"Templates\".",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Base File",
+  "task_additional_features": ["Set Base View Group By", "Rename Property", "Change Font Size", "Set Template Folder Location"],
+  "ui_element_types_navigated": ["context menu", "sidebar", "dropdown", "dialog", "form", "slider", "modal"],
+  "task_category": "hard"
+}

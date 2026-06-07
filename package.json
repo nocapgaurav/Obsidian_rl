@@ -1,0 +1,19 @@
+{
+  "name": "rl_obsidian",
+  "private": true,
+  "packageManager": "pnpm@10.33.4",
+  "scripts": {
+    "prepare": "simple-git-hooks",
+    "dev": "pnpm install && ./run.sh --dev",
+    "migrate": "cd backend && ./scripts/migrate.sh",
+    "seed": "cd backend && uv run python scripts/seed.py",
+    "reset": "rm -f backend/data/data.db && pnpm migrate upgrade head && pnpm seed",
+    "kill": "chmod +x scripts/kill.sh && scripts/kill.sh"
+  },
+  "simple-git-hooks": {
+    "pre-commit": "cd frontend && pnpm type-check && pnpm lint"
+  },
+  "devDependencies": {
+    "simple-git-hooks": "^2.11.1"
+  }
+}

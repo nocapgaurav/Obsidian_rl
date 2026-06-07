@@ -1,0 +1,18 @@
+{
+  "instructions": "Hey, I'm going all-in on a second brain setup — the spare vault should be called \"Cortex\". I need an \"Inbox\" base for capturing everything, an \"Evergreen Notes\" bookmark group, templates pointed to the \"Templates\" folder, and daily notes going to \"Daily\" with the app set to open to my daily note on startup. For the editor, I want raw markdown mode, 2-space indents, and zoom at 120 for comfortable full-screen use.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": [
+    "Create Base File",
+    "Create Bookmark Group",
+    "Set Template Folder Location",
+    "Set Daily Notes New File Location",
+    "Change Zoom Level",
+    "Change Default Editing Mode",
+    "Change Indent Visual Width",
+    "Change Default File to Open on Startup"
+  ],
+  "ui_element_types_navigated": ["modal", "context menu", "sidebar", "dropdown", "slider", "text input", "button", "settings"],
+  "task_category": "hard"
+}

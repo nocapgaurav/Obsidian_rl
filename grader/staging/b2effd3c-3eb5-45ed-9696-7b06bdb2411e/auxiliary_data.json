@@ -1,0 +1,9 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target markdown note was created in the vault", "eval_function_name": "eval_markdown_note_created"},
+    {"name": "A search bookmark was saved with the intended query", "eval_function_name": "eval_search_bookmark_created"},
+    {"name": "The targeted property was removed from the vault", "eval_function_name": "eval_property_deleted"},
+    {"name": "The attachments folder was set to the specified path", "eval_function_name": "eval_attachments_folder_set"},
+    {"name": "Strict line breaks setting was enabled in the editor", "eval_function_name": "eval_strict_line_breaks_enabled"}
+  ]
+}

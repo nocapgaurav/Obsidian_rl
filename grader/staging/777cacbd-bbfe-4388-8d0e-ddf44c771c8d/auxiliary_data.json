@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "New vault was created with the expected name", "eval_function_name": "eval_vault_created"},
+    {"name": "Base color scheme was changed to the expected value", "eval_function_name": "eval_color_scheme_changed"},
+    {"name": "Default editing mode was changed to the expected value", "eval_function_name": "eval_editing_mode_changed"},
+    {"name": "Search explain terms setting was enabled", "eval_function_name": "eval_search_explain_terms_enabled"},
+    {"name": "Backlinks at bottom of notes setting was disabled", "eval_function_name": "eval_backlinks_at_bottom_disabled"},
+    {"name": "Target property was deleted from the vault", "eval_function_name": "eval_property_deleted"},
+    {"name": "Target vault item was renamed to the expected name", "eval_function_name": "eval_vault_item_renamed"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instructions": "We're kicking off the \"Al-Rashid v. Federal Authority\" trademark case and the vault needs to be configured for proper legal research. I need cross-references visible at the bottom of every note, the title heading shown at the top of note content, line breaks that actually render in legal filings, daily session logs landing in \"Daily\", and scanned exhibits going to \"References\". The \"tags\" property from our old classification system is just clutter now, the search \"trademark infringement international\" should be saved for recurring lookups, and we need a note called \"Al-Rashid v. Federal Authority - Research Brief\" for today's findings.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Toggle Show Backlinks at Bottom of Notes",
+  "task_additional_features": ["Toggle Inline Title", "Toggle Strict Line Breaks", "Set Daily Notes New File Location", "Set Attachments Folder Path", "Delete Property", "Create Search Bookmark", "Create Markdown Note"],
+  "ui_element_types_navigated": ["toggle", "sidebar", "form", "context menu", "dialog", "button", "modal"],
+  "task_category": "hard"
+}

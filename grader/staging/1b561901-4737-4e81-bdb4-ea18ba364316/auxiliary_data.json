@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target property was renamed to the new standard name", "eval_function_name": "eval_property_renamed"},
+    {"name": "Target base view group-by was set to the expected property", "eval_function_name": "eval_base_group_by_set"},
+    {"name": "Target vault item was moved to the correct folder", "eval_function_name": "eval_vault_item_moved"},
+    {"name": "Target bookmark group was created with the expected name", "eval_function_name": "eval_bookmark_group_created"},
+    {"name": "Default editing mode was changed to the expected value", "eval_function_name": "eval_default_editing_mode"},
+    {"name": "Wikilinks setting was toggled to the expected state", "eval_function_name": "eval_use_wikilinks_disabled"},
+    {"name": "Search/backlinks/outgoing preview was toggled to the expected state", "eval_function_name": "eval_search_backlinks_preview_disabled"}
+  ]
+}

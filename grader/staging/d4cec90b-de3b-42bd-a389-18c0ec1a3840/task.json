@@ -1,0 +1,16 @@
+{
+  "instructions": "APAC is inheriting the vault from the dissolving Voidashi group — their team reads right-to-left and uses \"hh:mm A\" time, so get the workspace configured for them and make sure quick font size adjustment is available for the handover walkthrough. \"2023 Japan Trip\" belongs in \"References\" with the regional material, the \"status\" property on \"Buy wisely\" is internal publishing metadata that needs to go, auto-updates should be off during the transition, and once everything's ready the \"Voidashi\" vault should go.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault",
+  "task_additional_features": [
+    "Move Vault Item to Different Folder",
+    "Remove Property from Note",
+    "Toggle Right-to-Left (RTL)",
+    "Toggle Quick Font Size Adjustment",
+    "Toggle Automatic Updates",
+    "Change Templates Time Format"
+  ],
+  "ui_element_types_navigated": ["sidebar", "context menu", "toggle", "form", "modal", "dropdown", "button"],
+  "task_category": "hard"
+}

@@ -1,0 +1,23 @@
+{
+  "instructions": "We're kicking off the weekly newsletter — get the vault ready. I need a \"Week 23 Newsletter Draft\" note to draft in, the \"Product usage analysis\" note bookmarked as our subscriber feedback reference, and the \"aliases\" property should be a date type for the publication schedule. Template dates should follow \"DD MMMM YYYY\", new notes should default to \"Clippings\" for the archive, and we need expanded search context for referencing back issues.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Markdown Note",
+  "task_additional_features": [
+    "Create File Bookmark",
+    "Change Property Type",
+    "Change Templates Date Format",
+    "Set New Notes Folder Path",
+    "Toggle Search Show More Context"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "modal",
+    "form",
+    "toggle",
+    "dropdown",
+    "button"
+  ],
+  "task_category": "hard"
+}

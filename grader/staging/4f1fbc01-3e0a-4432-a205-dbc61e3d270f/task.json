@@ -1,0 +1,9 @@
+{
+  "instructions": "Hey, I'm prepping to teach CS201 next fall and my Obsidian is still set up for personal use. Need a fresh vault called \"Fall 2026 Semester\" with a \"Lecture Notes\" folder for all the course materials — daily notes should land there too, and attachments in \"Resources\" to keep things tidy. Also, switch to a light color scheme with line numbers on in the editor since I'll be reviewing student code constantly.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": ["Create Folder", "Set Daily Notes New File Location", "Set Attachments Folder Path", "Toggle Line Numbers", "Change Base Color Scheme"],
+  "ui_element_types_navigated": ["modal", "context menu", "sidebar", "dropdown", "toggle", "form", "button", "text input"],
+  "task_category": "hard"
+}

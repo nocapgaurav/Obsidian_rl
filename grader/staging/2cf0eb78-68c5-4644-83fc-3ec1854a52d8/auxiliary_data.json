@@ -1,0 +1,9 @@
+{
+  "evaluation_criterias": [
+    {"name": "New vault was created with the specified name", "eval_function_name": "eval_vault_created"},
+    {"name": "New folder was created with the specified name", "eval_function_name": "eval_folder_created"},
+    {"name": "Target property was renamed to the updated convention name", "eval_function_name": "eval_property_renamed"},
+    {"name": "Base view group-by property was set as requested", "eval_function_name": "eval_base_group_by_set"},
+    {"name": "Attachments folder path was configured to the specified location", "eval_function_name": "eval_attachments_folder_set"}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "instructions": "I'm sharing this vault with a few collaborators — get it ready before they come in. The \"Readme\" note should be bookmarked for quick access, templates should come from the \"Templates\" folder, and the \"cssclasses\" property needs to go since that's internal styling metadata. Attachments should land alongside their source notes, the quick switcher should only show existing files, and reading view preview needs to be turned on.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create File Bookmark",
+  "task_additional_features": [
+    "Set Template Folder Location",
+    "Delete Property",
+    "Toggle Show Existing Only",
+    "Toggle Reading View Preview",
+    "Change Default Location for New Attachments"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "modal",
+    "toggle",
+    "dropdown",
+    "button",
+    "form",
+    "context menu"
+  ],
+  "task_category": "hard"
+}

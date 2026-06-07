@@ -1,0 +1,32 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target vault was activated",
+      "eval_function_name": "eval_vault_switched"
+    },
+    {
+      "name": "Target vault item was renamed to the specified name",
+      "eval_function_name": "eval_vault_item_renamed"
+    },
+    {
+      "name": "Default file to open on startup was changed to the specified value",
+      "eval_function_name": "eval_default_file_on_startup"
+    },
+    {
+      "name": "Templates date format was changed to the specified format",
+      "eval_function_name": "eval_templates_date_format"
+    },
+    {
+      "name": "Strict line breaks setting was enabled in the editor",
+      "eval_function_name": "eval_strict_line_breaks_enabled"
+    },
+    {
+      "name": "Quick font size adjustment setting was enabled",
+      "eval_function_name": "eval_quick_font_size_adjustment_enabled"
+    },
+    {
+      "name": "Show backlinks at bottom of notes setting was disabled",
+      "eval_function_name": "eval_backlinks_at_bottom_disabled"
+    }
+  ]
+}

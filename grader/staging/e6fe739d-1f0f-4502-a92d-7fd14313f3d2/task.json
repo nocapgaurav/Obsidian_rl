@@ -1,0 +1,9 @@
+{
+  "instructions": "We're consolidating our compliance documentation workspace — the inactive vault is from a framework we retired and should be removed, and the \"aliases\" property is a leftover from that old system that keeps confusing auditors, so clean that out too. We need a new base called \"Compliance Tracker\" under \"Categories\" for tracking requirements, with new notes defaulting to the \"References\" folder, and since our team reviews Arabic regulatory standards, the editor needs right-to-left support with an indent width of 6 for our hierarchical numbering.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault",
+  "task_additional_features": ["Create Base File", "Delete Property", "Set New Notes Folder Path", "Toggle Right-to-Left (RTL)", "Change Indent Visual Width"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "dialog", "toggle", "slider", "form", "dropdown"],
+  "task_category": "hard"
+}

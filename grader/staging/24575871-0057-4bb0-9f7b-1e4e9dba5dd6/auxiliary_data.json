@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault is now the active vault", "eval_function_name": "eval_vault_activated"},
+    {"name": "New folder created for the emerging trend category", "eval_function_name": "eval_folder_created"},
+    {"name": "Target property renamed to the new taxonomy name", "eval_function_name": "eval_property_renamed"},
+    {"name": "Accent color set to the specified hex value", "eval_function_name": "eval_accent_color_changed"},
+    {"name": "Search collapse results toggle set to the expected state", "eval_function_name": "eval_search_collapse_enabled"},
+    {"name": "Default attachment location set to the expected value", "eval_function_name": "eval_attachment_location_changed"}
+  ]
+}

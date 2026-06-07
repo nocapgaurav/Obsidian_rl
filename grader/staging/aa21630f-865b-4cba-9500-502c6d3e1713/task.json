@@ -1,0 +1,9 @@
+{
+  "instructions": "We're pivoting to video production — rename \"Voidashi\" to \"ScreenFlow Studio\" and create an \"Episode Storyboard\" canvas for visual planning. On the \"Shows\" base, the \"cast\" column should be visible in the \"All\" view, and the \"status\" property on \"Buy wisely\" is blog-era metadata that needs to go. Also switch the templates time format to \"HH:mm:ss\" for production timecodes, and route new attachments into subfolders under the current file's folder instead of dumping them in the vault root.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Canvas File",
+  "task_additional_features": ["Rename Vault", "Update Base View Columns", "Remove Property from Note", "Change Templates Time Format", "Change Default Location for New Attachments"],
+  "ui_element_types_navigated": ["context menu", "sidebar", "modal", "form", "toggle", "dropdown", "button"],
+  "task_category": "hard"
+}

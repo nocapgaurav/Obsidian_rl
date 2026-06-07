@@ -1,0 +1,9 @@
+{
+  "instructions": "Getting ready for the fall semester — my teaching vault needs an overhaul. I need somewhere to put the new \"Fall 2026 Lectures\" course modules, and the \"cssclasses\" property has been confusing the TAs since day one — \"lesson-style\" would be much clearer. For the literature reading lists, \"genre\" needs to be visible in the \"Books\" base main view, and since we've switched to 12-hour scheduling, templates should use \"hh:mm A\". Oh, and the editor feels cluttered — inline titles, editing view page preview, and the heading and indent folding features are just getting in the way.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Update Base View Columns",
+  "task_additional_features": ["Create Folder", "Rename Property", "Change Templates Time Format", "Toggle Inline Title", "Toggle Editing View Preview", "Toggle Fold Heading", "Toggle Fold Indent"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "dialog", "form", "toggle", "button", "tab"],
+  "task_category": "hard"
+}

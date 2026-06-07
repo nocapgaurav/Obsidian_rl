@@ -1,0 +1,9 @@
+{
+  "instructions": "We just inherited the \"Voidashi\" vault from the researcher who left — can you get in there and make it ours? The dark theme is brutal in my bright office so I need it light, I can't cite specific lines without line numbers, and the quick switcher keeps trying to create files that don't exist instead of just showing what's already there. Get rid of the \"(TEMPLATE) Daily\" file in the templates since we have our own workflow, and set me up with a keyboard shortcut for bold formatting — I use it in literally every note session.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Switch Active Vault",
+  "task_additional_features": ["Change Base Color Scheme", "Toggle Line Numbers", "Toggle Show Existing Only", "Delete Vault Item", "Add Custom Hotkey Binding"],
+  "ui_element_types_navigated": ["modal", "dropdown", "toggle", "sidebar", "context menu", "dialog", "button"],
+  "task_category": "hard"
+}

@@ -1,0 +1,9 @@
+{
+  "instructions": "Our template refresh got stalled — \"Voidashi\" should have been renamed to \"Study Templates v2\" with the template folder pointed at \"03 - Meta/Templates\", and that abandoned \"Untitled\" note in the main vault needs to go. The study notes are still carrying the deprecated \"last_updated\" property, the quick switcher keeps creating phantom notes from template names, and new notes aren't defaulting to the same folder as the current file. Please clean it all up and save a search bookmark for \"tag:type/study\" so we can track what's been generated from the study template.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Set Template Folder Location",
+  "task_additional_features": ["Rename Vault", "Change Default Location for New Notes", "Delete Vault Item", "Create Search Bookmark", "Toggle Show Existing Only", "Remove Property from Note"],
+  "ui_element_types_navigated": ["dialog", "modal", "context menu", "toggle", "dropdown", "form", "sidebar", "button"],
+  "task_category": "hard"
+}

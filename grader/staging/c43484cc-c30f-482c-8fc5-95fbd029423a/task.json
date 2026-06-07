@@ -1,0 +1,9 @@
+{
+  "instructions": "I want to start tracking my resolutions in Obsidian this year — that dormant vault should become \"2026 Resolutions\", and I need a \"Resolution Overview\" note to anchor everything plus a saved search bookmark for \"tag:#resolution\" to find resolution notes quickly. Give the workspace a refresh too: accent color \"#4a90d9\", reading view preview on for cleaner reviews, and new notes should go to \"In the folder specified below\" by default.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": ["Create Markdown Note", "Create Search Bookmark", "Change Accent Color", "Toggle Reading View Preview", "Change Default Location for New Notes"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "dialog", "form", "toggle", "dropdown", "color picker", "button"],
+  "task_category": "hard"
+}

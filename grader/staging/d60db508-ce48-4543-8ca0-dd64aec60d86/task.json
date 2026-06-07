@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm starting a vault-wide property audit and things aren't set up for it — I need a sandbox vault called \"Property Sandbox\" for safe testing, the \"Books\" base should show entries grouped by genre so I can spot gaps, and that deprecated \"imdbId\" still sitting on \"Blade Runner\" shouldn't be there. The \"Readme\" should mention \"Property Audit Q3 2026\" so contributors know what's happening, and I need raw frontmatter visible as source — not the formatted view — with readable line length off and wikilinks off so I can see full property values in standard markdown.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Remove Property from Note",
+  "task_additional_features": ["Create New Vault", "Edit Note Content", "Set Base View Group By", "Change Properties in Document Display", "Toggle Use Wikilinks", "Toggle Readable Line Length"],
+  "ui_element_types_navigated": ["modal", "dropdown", "toggle", "sidebar", "form", "context menu", "textarea", "button"],
+  "task_category": "hard"
+}

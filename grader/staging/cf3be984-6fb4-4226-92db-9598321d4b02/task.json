@@ -1,0 +1,24 @@
+{
+  "instructions": "\"Well Made\" just became \"Artisan\" — the \"Voidashi\" show archive vault should be \"Artisan Archives\", the Kevin Kelly episode note is now \"Artisan 145 Kevin Kelly\", and tag the \"Well Made\" note with \"rebrand-phase\" to track migration progress. Bookmark a search for \"Well Made\" to catch stragglers, and while you're tidying up, the \"Readme\" has \"Obsidian\" floating around as plain text — link it properly. Quick font zoom on and canvas auto-snap off for tonight's editing session.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": [
+    "Rename Vault Item",
+    "Add Property to Note",
+    "Create Search Bookmark",
+    "Promote Unlinked Mention to Wikilink",
+    "Toggle Quick Font Size Adjustment",
+    "Toggle Snap to Objects"
+  ],
+  "ui_element_types_navigated": [
+    "context menu",
+    "sidebar",
+    "modal",
+    "form",
+    "toggle",
+    "button",
+    "dialog"
+  ],
+  "task_category": "hard"
+}

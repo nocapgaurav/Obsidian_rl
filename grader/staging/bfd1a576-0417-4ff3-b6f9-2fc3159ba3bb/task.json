@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm starting a vault-wide property audit this week. Need a fresh sandbox vault called \"Property Audit\" for testing, and the \"Podcasts\" category note needs cleanup — that \"related\" field is legacy, pull it out and swap the body to \"Refer to Property Schema v2 for current field definitions.\" For the audit workspace, I want properties shown as raw source, the \"Movies\" base \"All\" view grouped by \"genre\" for tagging review, and the ribbon hidden for a cleaner layout.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Remove Property from Note",
+  "task_additional_features": ["Create New Vault", "Edit Note Content", "Set Base View Group By", "Change Properties in Document Display", "Toggle Show Ribbon"],
+  "ui_element_types_navigated": ["sidebar", "modal", "form", "dropdown", "toggle", "context menu", "button", "textarea"],
+  "task_category": "hard"
+}

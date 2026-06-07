@@ -1,0 +1,9 @@
+{
+  "instructions": "Q3 review season — the \"Voidashi\" vault from last quarter's scratch notes is still cluttering the vault list, please clean it out. I need the workspace presentation-ready: accent color \"#7C3AED\" for our Q3 theme, new tabs defaulting to reading mode, the quick switcher filtered to existing files only, and search context expanded. Also point the daily notes template to \"Templates/Daily Note Template\" so the quarterly check-in format is locked in.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Set Daily Notes Template File Location",
+  "task_additional_features": ["Delete Vault", "Change Accent Color", "Change Default View for New Tabs", "Toggle Show Existing Only", "Toggle Search Show More Context"],
+  "ui_element_types_navigated": ["sidebar", "modal", "toggle", "dropdown", "form", "button", "context menu"],
+  "task_category": "hard"
+}

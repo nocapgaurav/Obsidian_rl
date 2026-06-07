@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Application zoom level set to the requested percentage", "eval_function_name": "eval_zoom_level_changed"},
+    {"name": "Readable line length setting disabled for full-width editing", "eval_function_name": "eval_readable_line_length_disabled"},
+    {"name": "Default file to open on startup set to the requested option", "eval_function_name": "eval_default_file_changed"},
+    {"name": "Templates date format set to the requested format string", "eval_function_name": "eval_templates_date_format_changed"},
+    {"name": "Target property type changed to the intended type", "eval_function_name": "eval_property_type_changed"},
+    {"name": "Target study note content updated with the missing topic", "eval_function_name": "eval_note_content_updated"}
+  ]
+}

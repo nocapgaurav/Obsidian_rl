@@ -1,0 +1,24 @@
+{
+  "instructions": "I'm kicking off a new chapter of my comparative literature dissertation that involves Arabic primary texts and need the vault configured for bilingual work. I need a \"Bibliography Index\" base for cataloging references, the search \"bilingual comparative literature\" bookmarked, right-to-left editing enabled, and more vertical space by getting rid of the tab title bar. The \"Steph Ango\" reference note has a plain-text mention of \"Clippings\" that should be a proper wikilink, attachments should go to \"Dissertation/Files\", and the quick switcher should only surface existing files.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Base File",
+  "task_additional_features": [
+    "Create Search Bookmark",
+    "Toggle Right-to-Left (RTL)",
+    "Toggle Tab Title Bar",
+    "Promote Unlinked Mention to Wikilink",
+    "Set Attachments Folder Path",
+    "Toggle Show Existing Only"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "toggle",
+    "form",
+    "button",
+    "modal",
+    "tab"
+  ],
+  "task_category": "hard"
+}

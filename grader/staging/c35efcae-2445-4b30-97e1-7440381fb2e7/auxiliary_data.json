@@ -1,0 +1,12 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was renamed to the expected archive name", "eval_function_name": "eval_vault_renamed"},
+    {"name": "Target vault item was renamed to the expected report title", "eval_function_name": "eval_vault_item_renamed"},
+    {"name": "File bookmark was created for the target vault item", "eval_function_name": "eval_file_bookmark_created"},
+    {"name": "Base color scheme was changed to the expected value", "eval_function_name": "eval_base_color_scheme"},
+    {"name": "Reading view preview was enabled", "eval_function_name": "eval_reading_view_preview"},
+    {"name": "Line numbers were enabled in editor settings", "eval_function_name": "eval_line_numbers"},
+    {"name": "Search show more context was enabled", "eval_function_name": "eval_search_show_more_context"},
+    {"name": "Default location for new notes was changed to the expected value", "eval_function_name": "eval_default_location_new_notes"}
+  ]
+}

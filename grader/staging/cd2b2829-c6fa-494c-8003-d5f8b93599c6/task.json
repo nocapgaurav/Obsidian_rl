@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm simplifying my vault — headings and indents don't need to be collapsible, and the inline title is unnecessary. The \"cssclasses\" property should be called \"styles\", there's no \"2026 Reviews\" folder yet, the \"Meetings\" base is missing the \"org\" column, and template timestamps should use \"hh:mm A\" format.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Property",
+  "task_additional_features": ["Create Folder", "Update Base View Columns", "Toggle Fold Heading", "Toggle Fold Indent", "Toggle Inline Title", "Change Templates Time Format"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "dialog", "toggle", "form", "button", "dropdown"],
+  "task_category": "hard"
+}

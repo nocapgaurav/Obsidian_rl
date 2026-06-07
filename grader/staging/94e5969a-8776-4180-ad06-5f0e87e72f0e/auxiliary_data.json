@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault item was moved to the correct folder", "eval_function_name": "eval_vault_item_moved"},
+    {"name": "Target property was removed from the specified note", "eval_function_name": "eval_property_removed"},
+    {"name": "Target unlinked mention was promoted to a wikilink in the source note", "eval_function_name": "eval_mention_promoted"},
+    {"name": "A search bookmark was created with the expected query", "eval_function_name": "eval_search_bookmark_created"},
+    {"name": "Zoom level was changed to the expected value", "eval_function_name": "eval_zoom_level_changed"},
+    {"name": "Strict line breaks setting was enabled", "eval_function_name": "eval_strict_line_breaks_enabled"}
+  ]
+}

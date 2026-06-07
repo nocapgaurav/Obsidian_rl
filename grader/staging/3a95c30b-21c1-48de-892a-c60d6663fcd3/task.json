@@ -1,0 +1,27 @@
+{
+  "instructions": "The Q2 vault audit flagged several issues in Kepano — the \"tags\" property doesn't match company standards and should be \"department\", \"Product usage analysis\" is misfiled and belongs under \"References\", and the \"Albums\" base needs entries grouped by \"genre\" for the cross-team review. IT also requires the editor standardized: source mode with wikilinks and search previews disabled, plus the editing mode hidden from the status bar. Get a \"Key Resources\" bookmark group set up and switch us to \"Voidashi\" once everything's done.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Property",
+  "task_additional_features": [
+    "Set Base View Group By",
+    "Move Vault Item to Different Folder",
+    "Toggle Use Wikilinks",
+    "Toggle Search/Backlinks/Outgoing Preview",
+    "Toggle Show Editing Mode in Status Bar",
+    "Change Default Editing Mode",
+    "Create Bookmark Group",
+    "Switch Active Vault"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "modal",
+    "dialog",
+    "dropdown",
+    "toggle",
+    "form",
+    "button"
+  ],
+  "task_category": "hard"
+}

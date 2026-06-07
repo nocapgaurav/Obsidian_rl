@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target obsolete vault item was removed", "eval_function_name": "eval_vault_item_deleted"},
+    {"name": "Target property was stripped from the specified note", "eval_function_name": "eval_property_removed_from_note"},
+    {"name": "Target base view result limit was updated to the requested value", "eval_function_name": "eval_base_view_limit_set"},
+    {"name": "Editor indent visual width was set to the new standard", "eval_function_name": "eval_indent_width_set"},
+    {"name": "New notes folder path was redirected to the specified location", "eval_function_name": "eval_new_notes_folder_set"},
+    {"name": "Target search query was added to search history", "eval_function_name": "eval_search_history_entry_added"}
+  ]
+}

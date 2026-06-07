@@ -1,0 +1,14 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault renamed to the expected project name", "eval_function_name": "eval_vault_renamed"},
+    {"name": "A base file was created with the expected name", "eval_function_name": "eval_base_file_created"},
+    {"name": "A search bookmark was created with the expected query", "eval_function_name": "eval_search_bookmark_created"},
+    {"name": "Wikilinks setting toggled to the expected state", "eval_function_name": "eval_wikilinks_disabled"},
+    {"name": "Inline title setting toggled to the expected state", "eval_function_name": "eval_inline_title_disabled"},
+    {"name": "Auto-pair markdown syntax setting toggled to the expected state", "eval_function_name": "eval_auto_pair_markdown_disabled"},
+    {"name": "Readable line length setting toggled to the expected state", "eval_function_name": "eval_readable_line_length_disabled"},
+    {"name": "Graph view preview setting toggled to the expected state", "eval_function_name": "eval_graph_preview_disabled"},
+    {"name": "File deletion confirmation setting toggled to the expected state", "eval_function_name": "eval_delete_confirm_disabled"},
+    {"name": "Template date format set to the expected value", "eval_function_name": "eval_templates_date_format"}
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "instructions": "Heading to Kyoto for field data collection and need the vault set up for tablet use outdoors. New notes should land in \"Daily\", and I need raw source editing, 2-space indent, adjustable font sizing, and snapping enabled on the canvas for the site map. The \"Practical Usage Guide\" is missing our sampling protocol — please add \"Collect specimens at each site. Record GPS coordinates, soil pH, and ambient temperature before transport.\" to it, put a \"weather\" property on the \"2023 Japan Trip\" note for tracking conditions in the field, and bookmark \"specimen GPS coordinates\" as a search so I can pull up field data fast.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Edit Note Content",
+  "task_additional_features": [
+    "Set New Notes Folder Path",
+    "Change Default Editing Mode",
+    "Change Indent Visual Width",
+    "Toggle Quick Font Size Adjustment",
+    "Toggle Snap to Objects",
+    "Add Property to Note",
+    "Create Search Bookmark"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "tab",
+    "toggle",
+    "dropdown",
+    "form",
+    "slider",
+    "textarea",
+    "button",
+    "modal"
+  ],
+  "task_category": "hard"
+}

@@ -1,0 +1,9 @@
+{
+  "instructions": "We're onboarding Fatima next Monday — she writes in Arabic and uses a screen reader, so the vault's editor needs right-to-left support and source mode for screen reader compatibility, and the canvas should have grid snapping for spatial navigation. We need a base called \"Accessibility Audit\" to start tracking findings, and the \"Voidashi\" vault is the old pre-accessibility version — please get it off the vault list.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Toggle Right-to-Left (RTL)",
+  "task_additional_features": ["Toggle Snap to Grid", "Create Base File", "Change Default Editing Mode", "Delete Vault"],
+  "ui_element_types_navigated": ["toggle", "dropdown", "sidebar", "modal", "context menu", "button"],
+  "task_category": "hard"
+}

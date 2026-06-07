@@ -1,0 +1,24 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target note was moved to the correct folder",
+      "eval_function_name": "eval_vault_item_moved"
+    },
+    {
+      "name": "Unlinked mention in target note was promoted to a wikilink",
+      "eval_function_name": "eval_mention_promoted"
+    },
+    {
+      "name": "Erroneous property was removed from target note",
+      "eval_function_name": "eval_property_removed"
+    },
+    {
+      "name": "Search bookmark was created with the expected query",
+      "eval_function_name": "eval_search_bookmark_created"
+    },
+    {
+      "name": "Zoom level was set to the expected value",
+      "eval_function_name": "eval_zoom_level_changed"
+    }
+  ]
+}

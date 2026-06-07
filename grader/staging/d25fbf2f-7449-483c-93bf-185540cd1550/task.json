@@ -1,0 +1,25 @@
+{
+  "instructions": "We just finished reorganizing templates into the \"Templates\" folder but none of the vault settings reflect that yet — the template folder is still empty, new notes land at the vault root instead of next to the file you're working in, and the quick switcher can still accidentally create nonexistent files. Sort all that out. Also, rename the inactive vault to \"Template Library v3\" since that's its purpose now, toss the old \"Untitled\" junk file at the vault root, and bookmark the search \"tag:categories\" for quick reference.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Set Template Folder Location",
+  "task_additional_features": [
+    "Change Default Location for New Notes",
+    "Rename Vault",
+    "Delete Vault Item",
+    "Create Search Bookmark",
+    "Toggle Show Existing Only"
+  ],
+  "ui_element_types_navigated": [
+    "dialog",
+    "modal",
+    "dropdown",
+    "toggle",
+    "form",
+    "context menu",
+    "sidebar",
+    "button",
+    "textarea"
+  ],
+  "task_category": "hard"
+}

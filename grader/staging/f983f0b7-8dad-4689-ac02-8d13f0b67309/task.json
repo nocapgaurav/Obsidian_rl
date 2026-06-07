@@ -1,0 +1,9 @@
+{
+  "instructions": "Nakamura left and we're inheriting the \"Voidashi\" research vault — it needs to be the active vault going forward. The dark theme is too harsh for the bullpen monitors, line numbers should be visible for our code review discussions, and that bracket auto-pairing has been mangling everyone's markdown. That \"Untitled\" scratch note is still sitting in Kepano as junk, the quick switcher shouldn't be suggesting new files, and \"editor:toggle-bold\" desperately needs a hotkey — \"Ctrl+B\" is the obvious choice.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Switch Active Vault",
+  "task_additional_features": ["Change Base Color Scheme", "Toggle Line Numbers", "Toggle Auto-Pair Brackets", "Delete Vault Item", "Add Custom Hotkey Binding", "Toggle Show Existing Only"],
+  "ui_element_types_navigated": ["sidebar", "modal", "dropdown", "toggle", "context menu", "button", "dialog"],
+  "task_category": "hard"
+}

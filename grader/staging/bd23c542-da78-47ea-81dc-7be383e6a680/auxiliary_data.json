@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target note has the expected role property value in frontmatter", "eval_function_name": "eval_hub_note_role_property"},
+    {"name": "Target note body contains the expected keyword", "eval_function_name": "eval_hub_note_zettelkasten_content"},
+    {"name": "Target base view is sorted by the expected date property", "eval_function_name": "eval_journal_base_sort_created"},
+    {"name": "Plain-text mention in target note was promoted to a wikilink", "eval_function_name": "eval_evergreen_obsidian_wikilink"},
+    {"name": "Default editing mode was changed to the expected value", "eval_function_name": "eval_default_editing_mode"},
+    {"name": "Strict line breaks setting is enabled", "eval_function_name": "eval_strict_line_breaks"}
+  ]
+}

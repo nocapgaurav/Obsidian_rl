@@ -1,0 +1,8 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault item moved to the correct folder", "eval_function_name": "eval_vault_item_moved"},
+    {"name": "Target base view result limit set to the specified value", "eval_function_name": "eval_base_view_result_limit"},
+    {"name": "Font size updated to the specified value", "eval_function_name": "eval_font_size_updated"},
+    {"name": "Quick switcher restricted to show existing files only", "eval_function_name": "eval_show_existing_only_enabled"}
+  ]
+}

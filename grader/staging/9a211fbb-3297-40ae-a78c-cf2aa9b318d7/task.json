@@ -1,0 +1,24 @@
+{
+  "instructions": "I'm setting up my morning writing routine in the vault — journal entries should land in \"Daily\", any new notes in \"Notes\", with \"MMMM Do, YYYY\" as the templates date format. New tabs should default to reading mode so I review yesterday's entries first, and the canvas snap-to-objects needs to go — it's more distracting than helpful. Also, the \"Buy wisely\" clipping picked up a stray \"clipped\" property that doesn't belong, and I need a fresh \"Morning Reflections\" note to start writing.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Set Daily Notes New File Location",
+  "task_additional_features": [
+    "Set New Notes Folder Path",
+    "Change Templates Date Format",
+    "Change Default View for New Tabs",
+    "Toggle Snap to Objects",
+    "Remove Property from Note",
+    "Create Markdown Note"
+  ],
+  "ui_element_types_navigated": [
+    "modal",
+    "toggle",
+    "dropdown",
+    "form",
+    "context menu",
+    "sidebar",
+    "button"
+  ],
+  "task_category": "hard"
+}

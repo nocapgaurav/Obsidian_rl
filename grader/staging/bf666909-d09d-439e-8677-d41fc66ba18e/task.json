@@ -1,0 +1,25 @@
+{
+  "instructions": "I'm building a daily review dashboard in Obsidian but the vault needs some prep — that junk test note cluttering the root needs to go. Daily notes should land in \"Daily\", templates should come from \"Templates\", and new tabs should default to reading mode so the dashboard stays clean. Also cap the journal base at 7 results so I only see this week's entries, set up a bookmark group called \"Dashboard Links\", and add a \"review-status\" property to \"Product usage analysis\" so we can track it.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault Item",
+  "task_additional_features": [
+    "Create Bookmark Group",
+    "Set Daily Notes New File Location",
+    "Set Template Folder Location",
+    "Change Default View for New Tabs",
+    "Set Base View Result Limit",
+    "Add Property to Note"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "dialog",
+    "form",
+    "dropdown",
+    "toggle",
+    "button",
+    "modal"
+  ],
+  "task_category": "hard"
+}

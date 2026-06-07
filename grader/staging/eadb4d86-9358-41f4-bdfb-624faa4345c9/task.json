@@ -1,0 +1,9 @@
+{
+  "instructions": "We're turning this vault into our design system documentation hub — our brand primary \"#4A90D9\" isn't reflected in the accent color yet, we need a canvas called \"Component Hierarchy\" for the visual component map, and all design token and icon files should land in a \"design-tokens\" folder. The \"aliases\" property is set up as a plain list when it really needs to support tagging, the \"Albums\" base view is impossible to browse without alphabetical sorting by name, and the \"Organizational Methods in Obsidian\" guide has Obsidian referenced everywhere as plain text instead of proper wikilinks — please get all of this straightened out.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Change Accent Color",
+  "task_additional_features": ["Create Canvas File", "Set Attachments Folder Path", "Change Property Type", "Update Base View Sort Order", "Promote Unlinked Mention to Wikilink"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "form", "color picker", "dropdown", "toggle", "button", "modal"],
+  "task_category": "hard"
+}

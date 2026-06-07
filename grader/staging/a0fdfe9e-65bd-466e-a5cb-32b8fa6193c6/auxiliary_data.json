@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was created with the correct name", "eval_function_name": "eval_vault_created"},
+    {"name": "Target vault item was renamed to the expected new name", "eval_function_name": "eval_vault_item_renamed"},
+    {"name": "Target property type was changed to the expected type", "eval_function_name": "eval_property_type_changed"},
+    {"name": "Default editing mode was set to the expected mode", "eval_function_name": "eval_default_editing_mode"},
+    {"name": "Auto-pair brackets toggle was set to the expected state", "eval_function_name": "eval_auto_pair_brackets"},
+    {"name": "Templates time format was updated to the expected format", "eval_function_name": "eval_templates_time_format"},
+    {"name": "Default location for new notes was changed to the expected setting", "eval_function_name": "eval_default_location_new_notes"}
+  ]
+}

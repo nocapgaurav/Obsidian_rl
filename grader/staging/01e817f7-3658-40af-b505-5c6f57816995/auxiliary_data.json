@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was created", "eval_function_name": "eval_vault_created"},
+    {"name": "Right-to-left text direction is enabled", "eval_function_name": "eval_rtl_enabled"},
+    {"name": "Zoom level set to the expected value", "eval_function_name": "eval_zoom_level"},
+    {"name": "Canvas snap-to-grid is enabled", "eval_function_name": "eval_snap_to_grid"},
+    {"name": "Target base file was created", "eval_function_name": "eval_base_file_created"},
+    {"name": "Default attachment location set to expected value", "eval_function_name": "eval_attachment_location"},
+    {"name": "Search expanded context is enabled", "eval_function_name": "eval_search_show_more_context"}
+  ]
+}

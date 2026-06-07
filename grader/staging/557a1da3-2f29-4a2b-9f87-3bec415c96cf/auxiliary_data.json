@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target folder was created in the vault", "eval_function_name": "eval_folder_created"},
+    {"name": "Default location for new notes was changed to the specified folder option", "eval_function_name": "eval_default_location_new_notes"},
+    {"name": "Daily notes template file location was set to the target path", "eval_function_name": "eval_daily_notes_template"},
+    {"name": "Target bookmark group was created", "eval_function_name": "eval_bookmark_group_created"},
+    {"name": "Font size was changed to the target value", "eval_function_name": "eval_font_size"},
+    {"name": "Target property was deleted from the vault", "eval_function_name": "eval_property_deleted"}
+  ]
+}

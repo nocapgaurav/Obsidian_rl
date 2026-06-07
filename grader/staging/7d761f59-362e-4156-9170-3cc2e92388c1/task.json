@@ -1,0 +1,26 @@
+{
+  "instructions": "We're launching the \"Emergent Behavior in LLMs\" paper project and our spare vault needs to become the dedicated workspace under that title. We'll need a \"Reference Tracker\" base file for organizing citations, a saved search for \"tag:#emergence\" to pull related notes, and template dates in \"DD-MMM-YYYY\" format for our revision log. The editing setup isn't right for our LaTeX-heavy workflow either — wikilinks don't play nice with our build pipeline, the inline title and markdown auto-pairing keep interfering with our notation, and the line width cap is making reference tables unreadable.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": [
+    "Create Base File",
+    "Create Search Bookmark",
+    "Change Templates Date Format",
+    "Toggle Use Wikilinks",
+    "Toggle Inline Title",
+    "Toggle Auto-Pair Markdown Syntax",
+    "Toggle Readable Line Length"
+  ],
+  "ui_element_types_navigated": [
+    "modal",
+    "context menu",
+    "toggle",
+    "form",
+    "sidebar",
+    "button",
+    "dropdown",
+    "textarea"
+  ],
+  "task_category": "hard"
+}

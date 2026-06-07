@@ -1,0 +1,24 @@
+{
+  "instructions": "Our review cycle's done and the vault needs cleanup. The \"Buy wisely\" clipping is outdated and shouldn't be in there, \"In good hands\" still has a \"status\" property nobody needs, and the team's new editor standards — 2-space indentation, bracket auto-pairing off, new notes in \"Notes\", and the \"All files\" view in the \"Everything\" base capped at 10 — need to be applied.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault Item",
+  "task_additional_features": [
+    "Remove Property from Note",
+    "Change Indent Visual Width",
+    "Toggle Auto-Pair Brackets",
+    "Set New Notes Folder Path",
+    "Set Base View Result Limit"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "dialog",
+    "toggle",
+    "slider",
+    "form",
+    "dropdown",
+    "button"
+  ],
+  "task_category": "hard"
+}

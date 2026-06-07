@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm turning this vault into our portfolio workspace — we need a canvas called \"Portfolio Boards\" for the visual layouts, and the \"Blade Runner\" note still has an \"imdbId\" field leftover from the old import that needs to go. The \"Trips\" base \"Location\" view should have the \"loc\" column, line numbers should be visible in the editor, snap-to-objects on canvases needs to go, and the vault should open to a specific file on startup instead of wherever I left off.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Canvas File",
+  "task_additional_features": ["Toggle Line Numbers", "Toggle Snap to Objects", "Remove Property from Note", "Update Base View Columns", "Change Default File to Open on Startup"],
+  "ui_element_types_navigated": ["context menu", "sidebar", "toggle", "dropdown", "button", "form", "dialog"],
+  "task_category": "hard"
+}

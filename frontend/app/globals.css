@@ -1,0 +1,883 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* KaTeX math typesetting — used by the inline MathNode (live preview) and
+   by rehype-katex in Reading mode. Pulled in here once so both code paths
+   share the same stylesheet; no per-component imports needed. */
+@import "katex/dist/katex.min.css";
+
+/* Default = dark palette. The Appearance settings override `data-theme` on
+   <html> to switch ramps. Accent is set imperatively at runtime. */
+:root,
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --obs-base00: #1e1e1e;
+  --obs-base05: #212121;
+  --obs-base10: #242424;
+  --obs-base20: #262626;
+  --obs-base25: #2a2a2a;
+  --obs-base30: #363636;
+  --obs-base35: #3f3f3f;
+  --obs-base40: #555555;
+  --obs-base50: #666666;
+  --obs-base60: #999999;
+  --obs-base70: #b3b3b3;
+  --obs-base100: #dadada;
+
+  --obs-bg: #1e1e1e;
+  --obs-bgAlt: #242424;
+  --obs-bgSecondary: #262626;
+  --obs-titlebar: #1e1e1e;
+  --obs-hover: rgba(255, 255, 255, 0.067);
+
+  --obs-textNormal: #dadada;
+  --obs-textMuted: #b3b3b3;
+  --obs-textFaint: #666666;
+
+  --obs-accent: #7f6df2;
+  --obs-red: #fb464c;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --obs-base00: #ffffff;
+  --obs-base05: #fafafa;
+  --obs-base10: #ffffff;
+  --obs-base20: #f6f6f6;
+  --obs-base25: #ebebeb;
+  --obs-base30: #e0e0e0;
+  --obs-base35: #cfcfcf;
+  --obs-base40: #b0b0b0;
+  --obs-base50: #8a8a8a;
+  --obs-base60: #6e6e6e;
+  --obs-base70: #4a4a4a;
+  --obs-base100: #1e1e1e;
+
+  --obs-bg: #ffffff;
+  --obs-bgAlt: #f8f8f8;
+  --obs-bgSecondary: #f0f0f0;
+  --obs-titlebar: #f5f5f5;
+  --obs-hover: rgba(0, 0, 0, 0.06);
+
+  --obs-textNormal: #2e3338;
+  --obs-textMuted: #585d62;
+  --obs-textFaint: #888888;
+
+  --obs-red: #e54b4b;
+  /* --obs-accent inherits from :root unless overridden by JS */
+}
+
+:root {
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-color: var(--obs-bg);
+  color: var(--obs-textNormal);
+  overflow: hidden;
+}
+
+body > main {
+  height: 100vh;
+  width: 100vw;
+  padding: 0;
+  margin: 0;
+  max-width: none;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--obs-base35);
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--obs-base40);
+}
+
+/* TipTap / ProseMirror Live Preview styles. The editor exposes a single
+   `.ProseMirror-obs` class via editorProps in LivePreviewEditor; everything
+   under it is styled here so bold/italic/headings/etc. RENDER while typing
+   instead of showing as raw `**text**`. */
+.ProseMirror-obs {
+  outline: none;
+  /* Force text-selectable / I-beam cursor: parents like TitleBar set
+     `user-select: none` for the OS chrome look and that would otherwise
+     inherit into the editor, blocking double-click word select. */
+  user-select: text;
+  -webkit-user-select: text;
+  cursor: text;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  min-height: 200px;
+  /* Match Source mode's textarea exactly (Tailwind `leading-[1.7]`) so a
+     paragraph in Live Preview occupies the same vertical space as the
+     same paragraph in Source — and the line-number gutter, which also
+     uses 1.7, aligns its digits with each block's first text line. */
+  line-height: 1.7;
+}
+.ProseMirror-obs strong { font-weight: 700; color: var(--obs-textNormal); }
+.ProseMirror-obs em { font-style: italic; }
+.ProseMirror-obs s, .ProseMirror-obs del { text-decoration: line-through; }
+.ProseMirror-obs mark {
+  background: rgba(255, 209, 76, 0.25);
+  color: inherit;
+  padding: 0 0.15em;
+  border-radius: 2px;
+}
+.ProseMirror-obs code {
+  background: rgba(255, 255, 255, 0.06);
+  padding: 0.1em 0.4em;
+  border-radius: 4px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.92em;
+}
+.ProseMirror-obs pre,
+.ProseMirror-obs pre.prose-code-block {
+  position: relative;
+  background: rgba(135, 131, 120, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 6px;
+  /* Top + bottom padding leaves room for the ::before/::after fence
+     markers on their own visual rows; the editable <code> sits between
+     them in the middle row, which is where the caret lands. */
+  padding: 1.8em 1em 1.8em 1em;
+  margin: 0.75em 0;
+  overflow-x: auto;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.92em;
+}
+.ProseMirror-obs pre code { background: none; padding: 0; display: block; min-height: 1.4em; }
+/* `` ``` `` fence markers — always visible around the codeBlock as
+   syntax indicators, matching how inline `` ` `` / `**` / `*` markers
+   stay visible around their styled content via InlineFormattingMarkers.
+   Pseudo-elements (not in the DOM tree, not selectable) so they're
+   purely a visual hint — TipTap's codeBlock serializer reconstructs
+   the real `` ``` `` fences from the node itself on save. */
+.ProseMirror-obs pre::before,
+.ProseMirror-obs pre::after {
+  content: "```";
+  position: absolute;
+  left: 1em;
+  color: var(--obs-text-faint, #888);
+  opacity: 0.6;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.9em;
+  line-height: 1.4;
+  pointer-events: none;
+  user-select: none;
+}
+.ProseMirror-obs pre::before { top: 0.35em; }
+.ProseMirror-obs pre::after { bottom: 0.35em; }
+/* Reading-mode `<pre>` styling — mirror Live Preview so toggling
+   between editing and reading doesn't visually shift the block.
+   `.prose` styles from Tailwind's typography plugin would otherwise
+   produce a different background / border / padding. */
+.prose pre,
+.prose-invert pre {
+  background: rgba(135, 131, 120, 0.15) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 6px !important;
+  padding: 0.9em 1em !important;
+  margin: 0.75em 0 !important;
+  color: inherit !important;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace !important;
+  font-size: 0.92em !important;
+  /* Long lines scroll horizontally inside the block instead of
+     stretching the container past the article's max-width. Matches
+     Live Preview's `.ProseMirror-obs pre` which already has the same
+     overflow rule. */
+  overflow-x: auto !important;
+  max-width: 100% !important;
+  white-space: pre !important;
+  word-break: normal !important;
+}
+.prose pre code,
+.prose-invert pre code {
+  background: none !important;
+  padding: 0 !important;
+  color: inherit !important;
+  font-size: inherit !important;
+  white-space: pre !important;
+}
+/* Reading-mode blockquote — mirror Live Preview's
+   `.ProseMirror-obs blockquote` so toggling between modes doesn't drop
+   the visual indicator (left border + muted text) the user expects from
+   a `> quote` line. Without this, Tailwind's typography blockquote
+   styling can be overridden by other rules and the block reads as a
+   plain paragraph. */
+.prose blockquote,
+.prose-invert blockquote {
+  border-left: 3px solid var(--obs-base40, rgba(255, 255, 255, 0.18)) !important;
+  margin: 0.6em 0 !important;
+  padding: 0.1em 0 0.1em 0.9em !important;
+  color: var(--obs-textMuted, rgba(255, 255, 255, 0.65)) !important;
+  font-style: normal !important;
+  quotes: none !important;
+}
+.prose blockquote p::before,
+.prose blockquote p::after,
+.prose-invert blockquote p::before,
+.prose-invert blockquote p::after {
+  content: none !important;
+}
+.ProseMirror-obs h1 { font-size: 1.8em; font-weight: 800; margin: 0.9em 0 0.4em; line-height: 1.2; }
+.ProseMirror-obs h2 { font-size: 1.45em; font-weight: 700; margin: 0.85em 0 0.4em; line-height: 1.25; }
+.ProseMirror-obs h3 { font-size: 1.2em;  font-weight: 700; margin: 0.8em 0 0.35em; }
+.ProseMirror-obs h4 { font-size: 1.05em; font-weight: 700; margin: 0.7em 0 0.3em; }
+.ProseMirror-obs h5 { font-size: 0.95em; font-weight: 700; margin: 0.6em 0 0.25em; }
+.ProseMirror-obs h6 { font-size: 0.85em; font-weight: 700; margin: 0.6em 0 0.25em; color: var(--obs-textMuted); }
+.ProseMirror-obs p { margin: 0.6em 0; }
+.ProseMirror-obs ul { list-style: disc; padding-left: 1.5em; margin: 0.6em 0; }
+.ProseMirror-obs ol { list-style: decimal; padding-left: 1.5em; margin: 0.6em 0; }
+.ProseMirror-obs li { margin: 0.15em 0; }
+.ProseMirror-obs li p { margin: 0; }
+.ProseMirror-obs blockquote {
+  border-left: 3px solid var(--obs-base40);
+  margin: 0.6em 0;
+  padding: 0.1em 0 0.1em 0.9em;
+  color: var(--obs-textMuted);
+}
+.ProseMirror-obs hr {
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  margin: 1.2em 0;
+}
+.ProseMirror-obs a { color: var(--obs-accent); text-decoration: underline; }
+/* ProseMirror inserts a small empty paragraph after the last block so the
+   cursor has somewhere to land; suppress its margin so the bottom of the
+   editor doesn't look weirdly tall. */
+.ProseMirror-obs > p:last-child:empty { margin-bottom: 0; }
+
+/* Active-heading marker — shown only when the caret is inside a heading
+   (live preview). The plugin paints a widget DOM element with this class;
+   keep it inline + non-selectable so the marker reads as an inert prefix
+   that vanishes the moment the selection leaves the heading. */
+.ProseMirror-obs .obs-active-heading-marker,
+.ProseMirror .obs-active-heading-marker {
+  color: var(--obs-text-faint, rgba(255, 255, 255, 0.35));
+  font-weight: 400;
+  user-select: none;
+  -webkit-user-select: none;
+  pointer-events: none;
+  margin-right: 0.15em;
+}
+
+/* Tables — rendered through TableNodeView so the surrounding wrapper paints
+   hover affordances; the actual <table> is plain HTML inside. */
+.ProseMirror-obs .obs-table-wrapper {
+  display: inline-block;
+  position: relative;
+  max-width: 100%;
+  margin: 0.75em 0;
+  /* Reserve room on all four sides for the hover affordances so they sit
+     INSIDE the hover region. Top + left = drag-to-swap strips; right +
+     bottom = add-column / add-row "+" buttons. Without this buffer the
+     wrapper's :hover state drops the moment the cursor crosses the table
+     edge and the affordance disappears before the user can use it. */
+  padding: 20px 24px 24px 20px;
+}
+.ProseMirror-obs table.obs-table {
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 0.95em;
+  background: transparent;
+}
+.ProseMirror-obs table.obs-table td,
+.ProseMirror-obs table.obs-table th {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 3px 10px;
+  min-width: 80px;
+  vertical-align: top;
+  position: relative;
+  line-height: 1.4;
+}
+/* Cells contain a `<p>` per cell; the document-wide `p { margin: 0.6em 0 }`
+   would otherwise pad every cell vertically even when empty. */
+.ProseMirror-obs table.obs-table td > p,
+.ProseMirror-obs table.obs-table th > p {
+  margin: 0;
+}
+/* Reading-view tables: ReactMarkdown emits bare `<table>` markup without
+   the `.obs-table` class the live editor uses, so target any table inside
+   a reading-mode article (`[data-obs-editor="true"]` wraps both reading +
+   live-preview surfaces — scope here by `not(.ProseMirror-obs)` so we
+   don't double-up the live-preview styles). */
+[data-obs-editor="true"]:not(.ProseMirror-obs) table {
+  border-collapse: collapse;
+  table-layout: auto;
+  font-size: 0.95em;
+  background: transparent;
+  margin: 0.8em 0;
+}
+[data-obs-editor="true"]:not(.ProseMirror-obs) table td,
+[data-obs-editor="true"]:not(.ProseMirror-obs) table th {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 3px 10px;
+  min-width: 80px;
+  vertical-align: top;
+  line-height: 1.4;
+}
+[data-obs-editor="true"]:not(.ProseMirror-obs) table th {
+  background: rgba(255, 255, 255, 0.03);
+  font-weight: 600;
+  text-align: left;
+}
+[data-obs-editor="true"]:not(.ProseMirror-obs) table td > p,
+[data-obs-editor="true"]:not(.ProseMirror-obs) table th > p {
+  margin: 0;
+}
+.ProseMirror-obs table.obs-table th {
+  background: rgba(255, 255, 255, 0.03);
+  font-weight: 600;
+  text-align: left;
+}
+.ProseMirror-obs table.obs-table .selectedCell {
+  background: color-mix(in srgb, var(--obs-accent) 18%, transparent);
+}
+/* "+" affordances. Hidden by default; revealed when the wrapper is hovered
+   (or focus-within, so keyboard users see them too). */
+.ProseMirror-obs .obs-table-add-col,
+.ProseMirror-obs .obs-table-add-row {
+  position: absolute;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  color: var(--obs-textMuted);
+  cursor: pointer;
+  border-radius: 4px;
+  padding: 0;
+}
+.ProseMirror-obs .obs-table-add-col {
+  top: 20px;
+  right: 0;
+  width: 20px;
+  bottom: 24px; /* stop short of the row-adder strip */
+}
+.ProseMirror-obs .obs-table-add-row {
+  left: 20px;
+  bottom: 0;
+  height: 20px;
+  right: 24px; /* stop short of the column-adder strip */
+}
+.ProseMirror-obs .obs-table-wrapper:hover .obs-table-add-col,
+.ProseMirror-obs .obs-table-wrapper:hover .obs-table-add-row,
+.ProseMirror-obs .obs-table-wrapper:focus-within .obs-table-add-col,
+.ProseMirror-obs .obs-table-wrapper:focus-within .obs-table-add-row {
+  display: flex;
+}
+.ProseMirror-obs .obs-table-add-col:hover,
+.ProseMirror-obs .obs-table-add-row:hover {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--obs-textNormal);
+}
+
+/* Drag-to-swap strips. Each strip sits along one outer edge of the wrapper,
+   spanning exactly the table's width (or height). Flex distribution gives
+   each handle the same size as a table cell because the table uses
+   `table-layout: fixed` (all columns equal width by default). */
+.ProseMirror-obs .obs-table-col-strip {
+  position: absolute;
+  top: 0;
+  left: 20px;
+  right: 24px;
+  height: 20px;
+  display: none;
+  flex-direction: row;
+}
+.ProseMirror-obs .obs-table-row-strip {
+  position: absolute;
+  top: 20px;
+  bottom: 24px;
+  left: 0;
+  width: 20px;
+  display: none;
+  flex-direction: column;
+}
+.ProseMirror-obs .obs-table-wrapper:hover .obs-table-col-strip,
+.ProseMirror-obs .obs-table-wrapper:hover .obs-table-row-strip,
+.ProseMirror-obs .obs-table-wrapper:focus-within .obs-table-col-strip,
+.ProseMirror-obs .obs-table-wrapper:focus-within .obs-table-row-strip {
+  display: flex;
+}
+.ProseMirror-obs .obs-table-col-handle,
+.ProseMirror-obs .obs-table-row-handle {
+  flex: 1 1 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  color: var(--obs-textFaint);
+  cursor: grab;
+  border-radius: 3px;
+  padding: 0;
+  min-width: 0;
+  min-height: 0;
+}
+.ProseMirror-obs .obs-table-col-handle { min-width: 80px; }
+.ProseMirror-obs .obs-table-row-handle { min-height: 30px; }
+.ProseMirror-obs .obs-table-col-handle:hover,
+.ProseMirror-obs .obs-table-row-handle:hover {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--obs-textNormal);
+}
+.ProseMirror-obs .obs-table-col-handle:active,
+.ProseMirror-obs .obs-table-row-handle:active {
+  cursor: grabbing;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* BubbleMenu floating panel — Floating UI positions the element absolutely
+   in the document body, so the wrapper needs an explicit z-index over the
+   ProseMirror surface. */
+.obs-bubble-menu {
+  z-index: 50;
+}
+
+/* Find-in-file highlights. The EditorPane registers two CSS Custom Highlights
+   while the Find bar is open: `obs-find-match` for every occurrence and
+   `obs-find-match-current` for the currently-navigated one. Both ride on the
+   same DOM ranges so the "current" entry layers on top of the all-matches
+   color — order matters here (current after match). The colors track the
+   user's accent (Appearance → Accent color) via `--obs-accent`. */
+::highlight(obs-find-match) {
+  background-color: color-mix(in srgb, var(--obs-accent) 38%, transparent);
+  border-radius: 2px;
+}
+::highlight(obs-find-match-current) {
+  background-color: color-mix(in srgb, var(--obs-accent) 80%, transparent);
+  color: var(--obs-textNormal);
+  border-radius: 2px;
+}
+
+/* Source-mode (textarea) Find highlight. The Find bar keeps focus in its
+   own input so the textarea's selection paints in the browser's *unfocused*
+   color (usually a muted grey) — we override that with the same accent tint
+   as the rendered-mode current-match highlight so the active hit pops in
+   either mode. Scoped to the editor textarea so document-wide selections
+   (Ctrl+A, drag-select) keep the default browser selection color. */
+textarea[data-obs-editor]::selection {
+  background-color: color-mix(in srgb, var(--obs-accent) 55%, transparent);
+  color: var(--obs-textNormal);
+}
+
+/* Obsidian callouts. Values + tokens lifted from Obsidian's own app.css so the
+   reading-view rendering of `> [!TYPE] title\n> body` matches the real app
+   pixel-for-pixel: 10% background tint of the type color, 4px radius, bold
+   title in the saturated color, and the icon inherits the title color. */
+:root,
+:root[data-theme="dark"] {
+  --callout-red-rgb: 251, 70, 76;
+  --callout-orange-rgb: 233, 151, 63;
+  --callout-green-rgb: 68, 207, 110;
+  --callout-cyan-rgb: 83, 223, 221;
+  --callout-blue-rgb: 2, 122, 255;
+  --callout-purple-rgb: 168, 130, 255;
+  --callout-grey-rgb: 158, 158, 158;
+}
+:root[data-theme="light"] {
+  --callout-red-rgb: 233, 49, 71;
+  --callout-orange-rgb: 236, 117, 0;
+  --callout-green-rgb: 8, 185, 78;
+  --callout-cyan-rgb: 0, 191, 188;
+  --callout-blue-rgb: 8, 109, 221;
+  --callout-purple-rgb: 120, 82, 238;
+  --callout-grey-rgb: 158, 158, 158;
+}
+
+.callout {
+  --callout-color: var(--callout-blue-rgb);
+  overflow: hidden;
+  border-radius: 4px;
+  margin: 1em 0;
+  background-color: rgba(var(--callout-color), 0.1);
+  padding: 12px 12px 12px 24px;
+}
+.callout[data-callout="abstract"],
+.callout[data-callout="summary"],
+.callout[data-callout="tldr"]    { --callout-color: var(--callout-cyan-rgb); }
+.callout[data-callout="info"]    { --callout-color: var(--callout-blue-rgb); }
+.callout[data-callout="todo"]    { --callout-color: var(--callout-blue-rgb); }
+.callout[data-callout="important"],
+.callout[data-callout="tip"],
+.callout[data-callout="hint"]    { --callout-color: var(--callout-cyan-rgb); }
+.callout[data-callout="success"],
+.callout[data-callout="check"],
+.callout[data-callout="done"]    { --callout-color: var(--callout-green-rgb); }
+.callout[data-callout="question"],
+.callout[data-callout="help"],
+.callout[data-callout="faq"]     { --callout-color: var(--callout-orange-rgb); }
+.callout[data-callout="warning"],
+.callout[data-callout="caution"],
+.callout[data-callout="attention"] { --callout-color: var(--callout-orange-rgb); }
+.callout[data-callout="failure"],
+.callout[data-callout="fail"],
+.callout[data-callout="missing"] { --callout-color: var(--callout-red-rgb); }
+.callout[data-callout="danger"],
+.callout[data-callout="error"]   { --callout-color: var(--callout-red-rgb); }
+.callout[data-callout="bug"]     { --callout-color: var(--callout-red-rgb); }
+.callout[data-callout="example"] { --callout-color: var(--callout-purple-rgb); }
+.callout[data-callout="quote"],
+.callout[data-callout="cite"]    { --callout-color: var(--callout-grey-rgb); }
+
+.callout-title {
+  display: flex;
+  gap: 4px;
+  align-items: flex-start;
+  line-height: 1.3;
+  color: rgb(var(--callout-color));
+}
+.callout-icon {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+}
+.callout-icon .svg-icon {
+  width: 16px;
+  height: 16px;
+  color: rgb(var(--callout-color));
+}
+.callout-title-inner {
+  font-weight: 700;
+  color: inherit;
+}
+.callout-content {
+  padding-top: 4px;
+  background-color: transparent;
+  color: var(--obs-textNormal);
+}
+.callout-content > p { margin: 0.4em 0; }
+.callout-content > p:first-child { margin-top: 0; }
+.callout-content > p:last-child { margin-bottom: 0; }
+
+/* Live-preview path: the TipTap NodeView paints a static title widget AND
+   keeps the full blockquote content inside `<NodeViewContent>` so ProseMirror
+   can still edit it. Markdown parsers often fold the `[!type]` line and the
+   body lines into ONE paragraph, so we can't safely hide-the-first-paragraph
+   to clean up the marker (it would also hide the body). Instead, dim the
+   first paragraph so the static title widget stays prominent while the
+   marker text + body remain editable below it. */
+.ProseMirror-obs .callout .callout-content > p:first-child {
+  font-size: 0.85em;
+  color: var(--obs-textFaint);
+  margin-top: 0;
+  margin-bottom: 0.4em;
+}
+
+/* Live-preview inline `#tag` chip — applied by the TagDecoration plugin to
+   the underlying text node (no document mutation). The reading-mode renderer
+   uses an explicit <button> with Tailwind classes; this rule keeps the two
+   visually in sync. */
+.obs-inline-tag {
+  display: inline;
+  padding: 0 6px;
+  border-radius: 9999px;
+  background: color-mix(in srgb, var(--obs-accent, #8b5cf6) 15%, transparent);
+  color: var(--obs-accent, #8b5cf6);
+  font-size: 0.85em;
+  cursor: pointer;
+}
+.obs-inline-tag:hover {
+  background: color-mix(in srgb, var(--obs-accent, #8b5cf6) 25%, transparent);
+}
+
+/* Inline task marker — painted by ListTaskMarkerDecoration over `[ ]` /
+   `[x]` text at the start of any listItem. The button is the visible
+   checkbox; the sibling `.obs-task-marker-hidden` span suppresses the
+   literal characters so the user sees just the tickbox, while the doc
+   text stays intact for source-mode + markdown round-trips.
+   Scoped under `.ProseMirror-obs` so the rule wins against Tailwind's
+   button preflight reset (which clears margins by default). */
+.ProseMirror-obs .obs-task-checkbox,
+.obs-task-checkbox {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  /* Generous horizontal margins so the row reads as `4.  ☐  text` — the
+     `N.` marker, the checkbox, and the actual text each get their own
+     visual slot instead of being glued together. */
+  margin: 0 0.6em 0 0.5em;
+  vertical-align: -2px;
+  border: 1px solid var(--obs-text-muted, #a3a3a3);
+  border-radius: 3px;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  position: relative;
+  font-size: 0;
+  line-height: 0;
+  flex: none;
+}
+.obs-task-checkbox:hover {
+  border-color: var(--obs-text, #dcddde);
+}
+.obs-task-checkbox--checked {
+  background: var(--obs-accent, #8b5cf6);
+  border-color: var(--obs-accent, #8b5cf6);
+}
+.obs-task-checkbox--checked::after {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 1px;
+  width: 4px;
+  height: 8px;
+  border: solid #fff;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+/* When a numbered-task row is checked, dim + strike-through the WHOLE
+   row — visible text AND the `N.` numbered marker. `::marker` doesn't
+   reliably accept `text-decoration` in Chrome/Safari, so we hide the
+   default marker and replace it with a `::before` carrying the same
+   `counter(list-item)` value plus full strikethrough styling. The
+   `::before` is absolutely positioned in the marker's customary spot
+   (to the LEFT of the li's content box) so nothing reflows. */
+.ProseMirror-obs ol > li:has(.obs-task-checkbox--checked) {
+  list-style: none;
+  position: relative;
+  text-decoration: line-through;
+  text-decoration-color: var(--obs-red, #e54b4b);
+  color: var(--obs-text-faint, #888);
+}
+.ProseMirror-obs ol > li:has(.obs-task-checkbox--checked)::before {
+  content: counter(list-item) ".";
+  position: absolute;
+  right: calc(100% + 0.25em);
+  top: 0;
+  white-space: nowrap;
+  text-decoration: line-through;
+  text-decoration-color: var(--obs-red, #e54b4b);
+  color: var(--obs-text-faint, #888);
+}
+.obs-task-marker-hidden {
+  /* Keep the `[ ]` / `[x]` characters in the layout tree so ProseMirror's
+     coords-to-position mapping stays consistent on either side of the
+     marker, but render them at zero width/height. `display: none` would
+     remove them from the DOM flow entirely and leave the caret with no
+     valid landing spot between the widget and the visible trailing text
+     — typing there silently no-ops or jumps lines.
+
+     `pointer-events: none` keeps the caret from ever LANDING inside the
+     hidden range when the user clicks where the brackets used to be —
+     the click falls through to the visible trailing space (or text)
+     beyond the marker, so typing produces text to the RIGHT of the
+     checkbox instead of slipping in before `[` and breaking it. */
+  font-size: 0;
+  line-height: 0;
+  color: transparent;
+  user-select: none;
+  -webkit-user-select: none;
+  pointer-events: none;
+}
+
+/* Task lists — @tiptap/extension-task-list renders each item as
+   <ul.obs-task-list><li.obs-task-item><label><input type=checkbox /></label>
+     <div>…content…</div></li></ul>. We strip the default bullet, lay the
+   checkbox + content out as a row, and strike through checked items'
+   text in red (matches the reference screenshot's coral underline). */
+ul.obs-task-list {
+  list-style: none;
+  padding-left: 0;
+  margin-left: 0;
+}
+ul.obs-task-list li.obs-task-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5em;
+  margin: 0.15em 0;
+}
+ul.obs-task-list li.obs-task-item > label {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 0.2em;
+  flex-shrink: 0;
+  /* Allows the checkbox to receive clicks even though the surrounding
+     paragraph is contentEditable. */
+  user-select: none;
+}
+ul.obs-task-list li.obs-task-item > label > input[type="checkbox"] {
+  appearance: none;
+  width: 1em;
+  height: 1em;
+  border: 1.5px solid var(--obs-text-faint, #888);
+  border-radius: 3px;
+  background-color: transparent;
+  cursor: pointer;
+  display: inline-block;
+  position: relative;
+}
+ul.obs-task-list li.obs-task-item > label > input[type="checkbox"]:checked {
+  background-color: var(--obs-accent, #8b5cf6);
+  border-color: var(--obs-accent, #8b5cf6);
+}
+ul.obs-task-list
+  li.obs-task-item
+  > label
+  > input[type="checkbox"]:checked::after {
+  content: "";
+  position: absolute;
+  left: 0.25em;
+  top: 0.05em;
+  width: 0.3em;
+  height: 0.55em;
+  border: solid #fff;
+  border-width: 0 0.15em 0.15em 0;
+  transform: rotate(45deg);
+}
+ul.obs-task-list li.obs-task-item > div {
+  flex: 1;
+  min-width: 0;
+}
+/* Checked-state text styling — strikethrough in the coral/red accent
+   (matches the reference screenshot showing a red squiggle/underline
+   on the completed task text). Applied to BOTH the immediate content
+   container and any nested <p> that contentEditable wraps the text
+   in inside ProseMirror's NodeView. */
+ul.obs-task-list li.obs-task-item[data-checked="true"] > div,
+ul.obs-task-list li.obs-task-item[data-checked="true"] > div p {
+  text-decoration: line-through;
+  text-decoration-color: var(--obs-red, #e54b4b);
+  color: var(--obs-text-faint, #888);
+}
+
+/* Inline math wrapper — surrounds the KaTeX-rendered HTML emitted by the
+   MathNode NodeView in Live Preview. Keeps the formula flowing inline with
+   surrounding text. The selected ring is applied directly in the NodeView
+   via Tailwind utilities; this rule just controls baseline spacing. */
+.obs-math-inline {
+  display: inline-block;
+  vertical-align: baseline;
+  padding: 0 2px;
+}
+
+/* Block math wrapper — surrounds the KaTeX displayMode HTML emitted by
+   the MathBlockNode NodeView. Centered + vertical breathing room so the
+   formula reads as its own paragraph. */
+.obs-math-block {
+  display: block;
+  margin: 0.9em 0;
+  padding: 0.5em 1em;
+  text-align: center;
+  overflow-x: auto;
+}
+.obs-math-block .katex-display {
+  margin: 0;
+}
+
+/* Inline-code backtick markers — rendered by the InlineCodeMarkers TipTap
+   extension as widget Decorations when the cursor is inside a `code` mark.
+   Inherits font from the surrounding <code> styling so the tick visually
+   reads as part of the code span; the slight dimming distinguishes the
+   syntax character from real code content. */
+.obs-inline-code-tick {
+  font-family: var(--obs-font-monospace, ui-monospace, SFMono-Regular, Menlo,
+    monospace);
+  color: var(--obs-text-faint, #888);
+  opacity: 0.85;
+  user-select: none;
+  pointer-events: none;
+}
+
+/* Inline markdown delimiter styling — `**`, `*`, `~~`, `==` characters
+   in the raw document text get dimmed via inline Decorations applied by
+   InlineFormattingMarkers (same approach as MathMarkers' `$` styling).
+   The chars stay as REAL TEXT so the caret can land on them and the
+   user can delete / extend them just like in Source mode. The inner
+   span between the delimiters gets the corresponding visual style
+   (bold weight, italic slant, strike line, highlight background). */
+.obs-md-mark {
+  color: var(--obs-text-faint, #888);
+  opacity: 0.6;
+}
+/* When the caret is OUTSIDE the marked span, the delimiter chars stay
+   in the document (still selectable, doc unchanged) but render at zero
+   visual size so the user sees just the styled content. Click/arrow
+   back into the span and the plugin rebuilds without this class →
+   markers reappear. Matches Math's atom flip behaviour exactly. */
+.obs-md-mark-hidden {
+  font-size: 0;
+  letter-spacing: 0;
+}
+.obs-md-bold {
+  font-weight: 700;
+}
+.obs-md-italic {
+  font-style: italic;
+}
+.obs-md-strike {
+  text-decoration: line-through;
+}
+.obs-md-highlight {
+  background-color: rgba(255, 208, 0, 0.35);
+  border-radius: 2px;
+  padding: 0 2px;
+}
+/* Inline code inner content — monospace + visible background tint so it
+   reads as code at a glance, painted by InlineFormattingMarkers' inline
+   Decoration. The backtick chars stay as real, editable text styled by
+   .obs-md-mark. Matching the look of `prose code` rendering in Reading
+   mode keeps both views visually consistent. */
+.obs-md-code {
+  font-family: var(--obs-font-monospace, ui-monospace, SFMono-Regular, Menlo, monospace);
+  background-color: rgba(135, 131, 120, 0.18);
+  border-radius: 3px;
+  padding: 1px 4px;
+  font-size: 0.88em;
+}
+
+/* Obsidian `%%comment%%` syntax markers + body — painted by the
+   CommentDecoration TipTap extension. The `%%` characters drop to the
+   faint-text colour so the user reads them as syntax; the inner body
+   stays italic + slightly dimmed so the comment as a whole reads as
+   "side note", but still typeable. */
+.obs-comment-marker {
+  color: var(--obs-text-faint, #888);
+  opacity: 0.55;
+}
+/* Inner comment body reads as regular body text — only the `%%`
+   delimiters drop to the faint colour so the syntax is visible without
+   restyling the user's writing. Italic + dim styling was confusing when
+   users wanted to take a quick aside in their normal voice. */
+.obs-comment-content {
+  color: inherit;
+  font-style: inherit;
+  opacity: 1;
+}
+
+/* Inline-math `$` delimiters — painted by the MathMarkers TipTap
+   extension on literal `$src$` text (pre-render typing state + the
+   post-Backspace decomposed state). Inner LaTeX source stays at the
+   default editor colour; only the syntax `$` chars drop to faint. */
+.obs-math-marker {
+  color: var(--obs-text-faint, #888);
+  opacity: 0.55;
+}
+
+/* Brief reveal flash for FileList rows targeted by `obs:reveal-in-files`
+   (folder bookmark click, canvas file-node menu, etc.). Two pulses of the
+   accent tint over ~1.4s draw the eye without persistent visual noise. */
+@keyframes obs-reveal-blink {
+  0%, 100% { background-color: transparent; }
+  20%, 60% { background-color: color-mix(in srgb, var(--obs-accent, #7c3aed) 28%, transparent); }
+  40%, 80% { background-color: transparent; }
+}
+.obs-reveal-blink {
+  animation: obs-reveal-blink 1.4s ease-in-out 1;
+}

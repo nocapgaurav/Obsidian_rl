@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault is set as the active workspace", "eval_function_name": "eval_vault_activated"},
+    {"name": "Target property was renamed to the new taxonomy name", "eval_function_name": "eval_property_renamed"},
+    {"name": "Accent color was set to the specified hex value", "eval_function_name": "eval_accent_color_set"},
+    {"name": "New folder was created for the target category", "eval_function_name": "eval_folder_created"},
+    {"name": "Search collapse results setting was enabled", "eval_function_name": "eval_search_collapse_results"},
+    {"name": "Default attachment location was changed to the expected setting", "eval_function_name": "eval_attachment_location_changed"}
+  ]
+}

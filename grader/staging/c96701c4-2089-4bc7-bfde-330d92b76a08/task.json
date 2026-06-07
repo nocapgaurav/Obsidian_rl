@@ -1,0 +1,26 @@
+{
+  "instructions": "Season 3 is about to kick off and the \"Voidashi\" vault needs to become our production hub called \"S3 Production\" — we'll need an \"Episode Board\" canvas for visual planning and the \"Podcast episodes\" page bookmarked so the team has quick access to the pipeline. That \"cssclasses\" property has been confusing editors forever, it should be \"style-classes\", and for branding I need the accent at \"#e63946\", daily notes pulling from \"Templates/Podcast Episode Template\" for session logs, attachments stored alongside their source files, and search results collapsed for faster lookups during recording.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Vault",
+  "task_additional_features": [
+    "Create Canvas File",
+    "Create File Bookmark",
+    "Rename Property",
+    "Change Accent Color",
+    "Set Daily Notes Template File Location",
+    "Change Default Location for New Attachments",
+    "Toggle Search Collapse Results"
+  ],
+  "ui_element_types_navigated": [
+    "context menu",
+    "modal",
+    "sidebar",
+    "form",
+    "dropdown",
+    "toggle",
+    "color picker",
+    "button"
+  ],
+  "task_category": "hard"
+}

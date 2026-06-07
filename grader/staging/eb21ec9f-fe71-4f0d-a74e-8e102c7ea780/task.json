@@ -1,0 +1,9 @@
+{
+  "instructions": "Sprint 7 planning is Monday and the vault isn't set up for it. We need a \"Sprint 7 Planning\" folder for the planning docs, an \"estimation_status\" property on the \"Organizational Methods in Obsidian\" note for sizing, and the Projects view grouped by \"status\" so unestimated work stands out. For the meeting environment, make sure auto-updates won't interrupt us, the quick switcher only surfaces existing files, search results are collapsed, and quick font size adjustment is on for the projector.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Set Base View Group By",
+  "task_additional_features": ["Create Folder", "Add Property to Note", "Toggle Automatic Updates", "Toggle Show Existing Only", "Toggle Search Collapse Results", "Toggle Quick Font Size Adjustment"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "form", "dropdown", "toggle", "button", "tab"],
+  "task_category": "hard"
+}

@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault renamed to the expected name", "eval_function_name": "eval_vault_renamed"},
+    {"name": "Accent color changed to the target hex value", "eval_function_name": "eval_accent_color_set"},
+    {"name": "New markdown note created with the expected title", "eval_function_name": "eval_markdown_note_created"},
+    {"name": "Search bookmark created with the target query", "eval_function_name": "eval_search_bookmark_created"},
+    {"name": "Property value updated on the target reference note", "eval_function_name": "eval_property_value_updated"},
+    {"name": "Default location for new notes changed to the expected setting", "eval_function_name": "eval_default_location_new_notes"}
+  ]
+}

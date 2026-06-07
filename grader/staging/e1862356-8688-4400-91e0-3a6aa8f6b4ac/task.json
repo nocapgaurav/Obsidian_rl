@@ -1,0 +1,9 @@
+{
+  "instructions": "That dormant launch vault has been sitting unused in the vault list — the project’s dead and it’s time to clean house. I want a \"Salvaged Notes\" folder and a \"Keepers\" bookmark group in the main vault for content worth carrying forward, attachments routed to \"Salvaged Notes/Assets\", the \"cssclasses\" property gone since it was launch-only branding, accent color \"#e6a700\" to mark transition mode, search results collapsed for faster triage, and that dead vault removed from the list.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault",
+  "task_additional_features": ["Create Folder", "Create Bookmark Group", "Set Attachments Folder Path", "Delete Property", "Change Accent Color", "Toggle Search Collapse Results"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "color picker", "toggle", "button", "form", "text input", "dropdown"],
+  "task_category": "hard"
+}

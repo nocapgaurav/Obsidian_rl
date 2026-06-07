@@ -1,0 +1,22 @@
+{
+  "instructions": "The vault link audit is turning up a mess — that Steph Ango piece on evergreen notes is filed in Notes when it clearly belongs in \"Clippings\", and it has a bare \"Obsidian\" mention that’s not even linked. \"Parks\" also picked up a \"color\" property that no other type note has — definitely wrong. I need an \"orphan\" search I can come back to for tracking disconnected notes, and the zoom should be at 120% for this cleanup marathon.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Move Vault Item to Different Folder",
+  "task_additional_features": [
+    "Promote Unlinked Mention to Wikilink",
+    "Remove Property from Note",
+    "Create Search Bookmark",
+    "Change Zoom Level"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "panel",
+    "modal",
+    "slider",
+    "button",
+    "dialog"
+  ],
+  "task_category": "hard"
+}

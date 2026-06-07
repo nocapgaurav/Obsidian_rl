@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target accent color was set to the expected hex value", "eval_function_name": "eval_accent_color_set"},
+    {"name": "A canvas file was created with the expected name", "eval_function_name": "eval_canvas_created"},
+    {"name": "Attachments folder path was set to the expected value", "eval_function_name": "eval_attachments_folder_set"},
+    {"name": "Target property type was changed to the expected type", "eval_function_name": "eval_property_type_changed"},
+    {"name": "Target base view sort order was updated to sort by the expected field", "eval_function_name": "eval_base_sort_updated"},
+    {"name": "Target unlinked mention was promoted to a wikilink in the expected file", "eval_function_name": "eval_mention_promoted"}
+  ]
+}

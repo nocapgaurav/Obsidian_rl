@@ -1,0 +1,9 @@
+{
+  "instructions": "The inactive vault was a failed product launch tracker — go ahead and remove it from our vault list. I'm setting up for a triage pass through the main vault, so I need a \"Recovered\" folder and a \"Keeper Notes\" bookmark group for salvageable content, the \"cssclasses\" property gone since that was project-specific, attachments redirected to \"clean-assets\", properties switched to source view, search collapse turned on for faster scanning, accent color at \"#e6a04e\" to signal cleanup mode, and a hotkey bound on \"editor:toggle-checklist\" for marking items as reviewed.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault",
+  "task_additional_features": ["Create Folder", "Create Bookmark Group", "Delete Property", "Set Attachments Folder Path", "Change Properties in Document Display", "Toggle Search Collapse Results", "Change Accent Color", "Add Custom Hotkey Binding"],
+  "ui_element_types_navigated": ["modal", "context menu", "sidebar", "toggle", "dropdown", "color picker", "form", "button"],
+  "task_category": "hard"
+}

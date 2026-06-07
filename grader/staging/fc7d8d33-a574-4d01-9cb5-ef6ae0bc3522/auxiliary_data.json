@@ -1,0 +1,28 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target unlinked mention was promoted to a proper wikilink in the source note",
+      "eval_function_name": "eval_mention_promoted_to_wikilink"
+    },
+    {
+      "name": "Target scratch note was deleted from the vault",
+      "eval_function_name": "eval_scratch_note_deleted"
+    },
+    {
+      "name": "Templates time format was changed to the requested format",
+      "eval_function_name": "eval_templates_time_format"
+    },
+    {
+      "name": "Custom hotkey binding was added for the target command",
+      "eval_function_name": "eval_hotkey_binding_added"
+    },
+    {
+      "name": "Search show more context setting was enabled",
+      "eval_function_name": "eval_search_show_more_context"
+    },
+    {
+      "name": "Target column was added to the specified base view",
+      "eval_function_name": "eval_base_view_column_added"
+    }
+  ]
+}

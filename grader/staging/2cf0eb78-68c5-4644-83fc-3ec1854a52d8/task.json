@@ -1,0 +1,9 @@
+{
+  "instructions": "We're migrating the engineering wiki to Obsidian — the vault should be called \"Engineering Docs\" with a \"Runbooks\" folder for our SOPs. The \"cssclasses\" property is too technical for the team; it should be \"styles\" going forward. The Books base needs entries grouped by \"genre\", and all attachments should land in a folder called \"Media\".",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": ["Create Folder", "Rename Property", "Set Base View Group By", "Set Attachments Folder Path"],
+  "ui_element_types_navigated": ["dialog", "modal", "sidebar", "context menu", "button", "dropdown", "form"],
+  "task_category": "hard"
+}

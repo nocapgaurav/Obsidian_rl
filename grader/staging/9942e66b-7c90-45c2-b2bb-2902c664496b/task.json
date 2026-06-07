@@ -1,0 +1,24 @@
+{
+  "instructions": "That \"Voidashi\" vault was our failed product launch tracker — it needs to go, along with the \"cssclasses\" property that was only ever used for that project. Before we scrap it, get the workspace ready for salvage: a \"Salvaged\" folder and \"Worth Keeping\" bookmark group for the notes we're keeping, attachments pointed at \"Clean Attachments\", and \"#e6a700\" as the accent color to mark this as transitional.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault",
+  "task_additional_features": [
+    "Create Folder",
+    "Delete Property",
+    "Create Bookmark Group",
+    "Change Accent Color",
+    "Set Attachments Folder Path"
+  ],
+  "ui_element_types_navigated": [
+    "context menu",
+    "sidebar",
+    "modal",
+    "button",
+    "dialog",
+    "form",
+    "color picker",
+    "dropdown"
+  ],
+  "task_category": "hard"
+}

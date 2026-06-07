@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target scratch note was removed from the vault", "eval_function_name": "eval_vault_item_deleted"},
+    {"name": "Indent visual width set to the agreed standard", "eval_function_name": "eval_indent_visual_width"},
+    {"name": "Auto-pair brackets toggled to the desired state", "eval_function_name": "eval_auto_pair_brackets"},
+    {"name": "Reading view preview toggled to the desired state", "eval_function_name": "eval_reading_view_preview"},
+    {"name": "New notes folder path set to the specified location", "eval_function_name": "eval_new_notes_folder"},
+    {"name": "Leftover property removed from the target clipping note", "eval_function_name": "eval_status_property_removed"}
+  ]
+}

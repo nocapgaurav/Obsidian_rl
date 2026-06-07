@@ -1,0 +1,24 @@
+{
+  "instructions": "Hey, I'm switching to the \"Voidashi\" vault for the docs sprint this week. That underscore-named note in the Knowledge section should be titled \"Algorithm Complexity Overview\", and I'd like a \"New note\" as the default when the app opens. We're working with the Berlin team so templates need \"DD/MM/YYYY\", and for technical writing I need strict line breaks, quick font zoom via scroll wheel, and no backlink clutter at the bottom of my notes.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Switch Active Vault",
+  "task_additional_features": [
+    "Rename Vault Item",
+    "Change Default File to Open on Startup",
+    "Change Templates Date Format",
+    "Toggle Strict Line Breaks",
+    "Toggle Quick Font Size Adjustment",
+    "Toggle Show Backlinks at Bottom of Notes"
+  ],
+  "ui_element_types_navigated": [
+    "modal",
+    "button",
+    "context menu",
+    "sidebar",
+    "dropdown",
+    "toggle",
+    "form"
+  ],
+  "task_category": "hard"
+}

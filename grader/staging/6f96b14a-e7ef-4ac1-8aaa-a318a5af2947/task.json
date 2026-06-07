@@ -1,0 +1,9 @@
+{
+  "instructions": "We're launching the design system documentation initiative in this vault — our brand primary is \"#4a90d9\", design assets should live under \"Assets\", and we need a \"Component Hierarchy\" canvas in \"Templates\" for the visual architecture overview. The \"cssclasses\" property would work much better as tags for component categorization, the \"Companies\" base needs alphabetical sorting so people can actually browse it, and \"Obsidian\" is still showing up as plain text in the \"Readme\" when it should be a proper wikilink.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Canvas File",
+  "task_additional_features": ["Change Accent Color", "Set Attachments Folder Path", "Change Property Type", "Update Base View Sort Order", "Promote Unlinked Mention to Wikilink"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "form", "color picker", "dropdown", "button", "toggle", "dialog"],
+  "task_category": "hard"
+}

@@ -1,0 +1,23 @@
+{
+  "instructions": "We killed the 'Voidashi' project and that vault is just taking up space — I need it gone. Before you do, though, make sure there's a \"Salvaged\" folder and a \"Preserved\" bookmark group ready in the main vault for anything worth keeping, and get rid of the \"cssclasses\" property since that was specific to the dead project. Also point attachments to \"Clean-Assets\", and set the accent color to \"#e6a02f\" so we know we're in cleanup mode.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault",
+  "task_additional_features": [
+    "Create Folder",
+    "Create Bookmark Group",
+    "Delete Property",
+    "Set Attachments Folder Path",
+    "Change Accent Color"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "dialog",
+    "form",
+    "color picker",
+    "button",
+    "modal"
+  ],
+  "task_category": "hard"
+}

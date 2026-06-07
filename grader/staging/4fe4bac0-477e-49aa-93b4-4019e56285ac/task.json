@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm starting my \"Emergence\" certification prep — get the vault study-ready: daily logs in \"02 - Knowledge/Computer\", \"DD/MM/YYYY\" dates, preserved line breaks for quiz spacing, \"2\"-space indentation, and the quick switcher locked to existing files. Also, that \"Kevin Kelly\" book on \"Emergence\" is a solid \"9\" now that I've finished it, cap the \"Books\" view at \"10\" results, and make sure \"Emergence\" is in my search history.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Set Daily Notes New File Location",
+  "task_additional_features": ["Change Templates Date Format", "Toggle Strict Line Breaks", "Change Indent Visual Width", "Toggle Show Existing Only", "Update Property Value on Note", "Set Base View Result Limit", "Add Search History Entry"],
+  "ui_element_types_navigated": ["dialog", "toggle", "form", "sidebar", "tab", "slider", "popover", "button"],
+  "task_category": "hard"
+}

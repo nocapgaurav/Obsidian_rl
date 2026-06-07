@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target folder was created in the vault", "eval_function_name": "eval_folder_created"},
+    {"name": "Target property was renamed to the new label", "eval_function_name": "eval_property_renamed"},
+    {"name": "Target column is visible in the specified base view", "eval_function_name": "eval_base_column_visible"},
+    {"name": "Fold heading setting was disabled", "eval_function_name": "eval_fold_heading_disabled"},
+    {"name": "Fold indent setting was disabled", "eval_function_name": "eval_fold_indent_disabled"},
+    {"name": "Inline title setting was disabled", "eval_function_name": "eval_inline_title_disabled"},
+    {"name": "Template time format was updated to the specified value", "eval_function_name": "eval_templates_time_format"}
+  ]
+}

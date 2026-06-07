@@ -1,0 +1,27 @@
+{
+  "instructions": "My vault's quick-capture setup is all wrong — pasted snippets lose their line breaks, new tabs don't auto-focus, and the \"Journal\" base doesn't surface recent entries first. I need a new note called \"Quick Capture Inbox\" as a landing pad, the \"genre\" property really needs to be taggable, and I want backlinks visible right at the bottom of each note so I can trace connections while writing. Also the canvas grid snapping is off, search doesn't explain what my queries mean, bookmarks don't preview on hover, and automatic updates keep interrupting my flow.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Markdown Note",
+  "task_additional_features": [
+    "Toggle Strict Line Breaks",
+    "Toggle Always Focus New Tabs",
+    "Update Base View Sort Order",
+    "Change Property Type",
+    "Toggle Show Backlinks at Bottom of Notes",
+    "Toggle Snap to Grid",
+    "Toggle Search Explain Terms",
+    "Toggle Bookmarks Preview",
+    "Toggle Automatic Updates"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "toggle",
+    "dropdown",
+    "button",
+    "form",
+    "tab"
+  ],
+  "task_category": "hard"
+}

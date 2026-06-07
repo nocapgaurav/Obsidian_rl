@@ -1,0 +1,9 @@
+{
+  "instructions": "We're launching a weekly newsletter and the vault needs to be set up as a focused writing environment — I want a clean editor with the ribbon tucked away, markdown auto-pairing off, and search showing expanded context for digging through old content. Create a draft called \"Week 23 Newsletter Draft\", bookmark \"68 Bits of Unsolicited Advice\" as our tone reference, and convert the \"tags\" property to date type for tracking our publication schedule. Templates should use \"DD-MM-YYYY\" dates and new notes should land in the \"Daily\" folder.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Markdown Note",
+  "task_additional_features": ["Create File Bookmark", "Change Property Type", "Change Templates Date Format", "Set New Notes Folder Path", "Toggle Show Ribbon", "Toggle Auto-Pair Markdown Syntax", "Toggle Search Show More Context"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "toggle", "form", "button", "dropdown", "dialog"],
+  "task_category": "hard"
+}

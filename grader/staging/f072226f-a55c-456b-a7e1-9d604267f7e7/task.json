@@ -1,0 +1,27 @@
+{
+  "instructions": "We got the green light to move our incident runbooks into Obsidian — please spin up a vault called \"Incident Playbooks\" and make the \"Welcome\" note useful with onboarding steps for new on-call engineers, then bookmark it for quick access. Daily standup summaries should land in \"Incident Logs\", shared templates in \"Playbook Templates\", 2-space indentation across the board, search results collapsed by default for fast lookups, and template insertion needs to be a single keystroke — the team cranks out new runbook pages from templates nonstop.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": [
+    "Edit Note Content",
+    "Create File Bookmark",
+    "Add Custom Hotkey Binding",
+    "Set Daily Notes New File Location",
+    "Set Template Folder Location",
+    "Change Indent Visual Width",
+    "Toggle Search Collapse Results"
+  ],
+  "ui_element_types_navigated": [
+    "modal",
+    "dialog",
+    "form",
+    "toggle",
+    "sidebar",
+    "button",
+    "textarea",
+    "slider",
+    "tab"
+  ],
+  "task_category": "hard"
+}

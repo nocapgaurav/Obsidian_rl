@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was activated", "eval_function_name": "eval_vault_activated"},
+    {"name": "Target vault item was deleted", "eval_function_name": "eval_vault_item_deleted"},
+    {"name": "Base color scheme was changed to the expected value", "eval_function_name": "eval_base_color_scheme"},
+    {"name": "Line numbers setting was toggled to the expected state", "eval_function_name": "eval_line_numbers"},
+    {"name": "Auto-pair brackets setting was toggled to the expected state", "eval_function_name": "eval_auto_pair_brackets"},
+    {"name": "Custom hotkey binding was added for the target command", "eval_function_name": "eval_hotkey_binding_added"},
+    {"name": "Quick switcher show existing only was set to the expected state", "eval_function_name": "eval_show_existing_only"}
+  ]
+}

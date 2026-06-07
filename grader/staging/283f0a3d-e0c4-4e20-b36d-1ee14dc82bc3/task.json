@@ -1,0 +1,16 @@
+{
+  "instructions": "My Obsidian's not set up for the journaling workflow I want — daily notes should land in \"Daily\", new notes in \"Notes\", and the template date format needs to be \"MMMM Do, YYYY\" instead of the default. That \"status\" property on \"Minimal Theme\" doesn't belong there, new tabs should open in reading mode rather than editing, and canvas snap-to-objects needs to go for freeform brainstorming. Start me off with a fresh note called \"Morning Reflections\".",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Markdown Note",
+  "task_additional_features": [
+    "Set Daily Notes New File Location",
+    "Change Templates Date Format",
+    "Set New Notes Folder Path",
+    "Remove Property from Note",
+    "Change Default View for New Tabs",
+    "Toggle Snap to Objects"
+  ],
+  "ui_element_types_navigated": ["sidebar", "context menu", "toggle", "dropdown", "text input", "button", "settings panel"],
+  "task_category": "hard"
+}

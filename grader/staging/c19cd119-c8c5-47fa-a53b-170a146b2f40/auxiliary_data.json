@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault renamed to expected name", "eval_function_name": "eval_vault_renamed"},
+    {"name": "Target markdown note was created", "eval_function_name": "eval_markdown_note_created"},
+    {"name": "New notes folder path set to expected value", "eval_function_name": "eval_new_notes_folder_set"},
+    {"name": "Templates date format updated to expected value", "eval_function_name": "eval_templates_date_format_updated"},
+    {"name": "Zoom level changed to expected value", "eval_function_name": "eval_zoom_level_changed"},
+    {"name": "Search collapse results toggle enabled", "eval_function_name": "eval_search_collapse_results_enabled"}
+  ]
+}

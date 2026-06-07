@@ -1,0 +1,9 @@
+{
+  "instructions": "My new ultrawide makes the vault look ridiculous — I need everything at 150% zoom and the text should fill the full screen width instead of being boxed into a narrow reading column. The app should always open to \"Daily note\", our template dates need to be \"DD/MM/YYYY\" for the Berlin office, and the \"tags\" property is just plain text now since we ditched structured tagging. Also, my \"Algorithm Complexity\" study note is missing \"Amortized Analysis\" right after Space Complexity.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Edit Note Content",
+  "task_additional_features": ["Change Zoom Level", "Toggle Readable Line Length", "Change Default File to Open on Startup", "Change Templates Date Format", "Change Property Type"],
+  "ui_element_types_navigated": ["dialog", "dropdown", "slider", "toggle", "context menu", "textarea", "sidebar"],
+  "task_category": "hard"
+}

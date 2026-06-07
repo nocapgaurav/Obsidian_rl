@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm launching a weekly newsletter and need the vault set up for it. The first edition will be called \"Weekly Digest Issue 1\", future notes should go into the \"Notes\" folder, and templates should use \"MMMM DD, YYYY\" for dates. The \"published\" property needs to track dates for our publishing schedule, I'll need quick access to \"Product usage analysis\" for reader insights, and search results should show more context so I can dig through past issues for material.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Markdown Note",
+  "task_additional_features": ["Create File Bookmark", "Change Property Type", "Change Templates Date Format", "Set New Notes Folder Path", "Toggle Search Show More Context"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "form", "toggle", "dropdown", "button", "tab"],
+  "task_category": "hard"
+}

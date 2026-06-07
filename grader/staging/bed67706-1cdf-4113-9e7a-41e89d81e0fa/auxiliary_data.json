@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target folder was created at the vault root", "eval_function_name": "eval_folder_created"},
+    {"name": "Daily notes new file location was set to the target folder", "eval_function_name": "eval_daily_notes_location"},
+    {"name": "Target property was added to the identified reference note", "eval_function_name": "eval_property_added"},
+    {"name": "Templates time format was changed to the target convention", "eval_function_name": "eval_templates_time_format"},
+    {"name": "Zoom level was set to the target value", "eval_function_name": "eval_zoom_level"},
+    {"name": "Auto-pair markdown syntax was disabled", "eval_function_name": "eval_auto_pair_markdown_disabled"}
+  ]
+}

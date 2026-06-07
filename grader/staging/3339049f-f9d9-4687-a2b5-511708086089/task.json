@@ -1,0 +1,9 @@
+{
+  "instructions": "We're kicking off the API docs sprint and this vault isn't set up for technical writing. I need an \"API Documentation Standards\" note for the style guide, editing in source mode so code fences are visible, note properties displayed as source for auditing, font at 18 for the review marathons, and the \"aliases\" property switched to tags since we're tracking platforms with it now. Also kill the file explorer previews — too noisy — and have new attachments land alongside whatever doc they belong to.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Markdown Note",
+  "task_additional_features": ["Change Default Editing Mode", "Change Properties in Document Display", "Change Font Size", "Change Property Type", "Toggle Files Preview", "Change Default Location for New Attachments"],
+  "ui_element_types_navigated": ["sidebar", "button", "dropdown", "toggle", "form", "tab", "dialog", "context menu"],
+  "task_category": "hard"
+}

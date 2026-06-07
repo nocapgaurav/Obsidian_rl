@@ -1,0 +1,9 @@
+{
+  "instructions": "New semester setup — we need a \"Course Modules\" folder for the updated material, and the \"aliases\" property should be \"module_code\" now since TAs keep getting confused by the old name. The \"Albums\" base main view doesn't show when entries were added, and that needs to be visible. In settings, switch templates time format to \"hh:mm A\", and disable both inline title and fold heading — they clutter my review workflow.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Folder",
+  "task_additional_features": ["Rename Property", "Update Base View Columns", "Change Templates Time Format", "Toggle Inline Title", "Toggle Fold Heading"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "dialog", "toggle", "form", "dropdown", "tab"],
+  "task_category": "hard"
+}

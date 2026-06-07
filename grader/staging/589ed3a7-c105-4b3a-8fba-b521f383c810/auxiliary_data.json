@@ -1,0 +1,32 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target note property value updated to the expected rating",
+      "eval_function_name": "eval_property_value_updated"
+    },
+    {
+      "name": "Target scratch note deleted from the vault",
+      "eval_function_name": "eval_vault_item_deleted"
+    },
+    {
+      "name": "New vault created with the expected name",
+      "eval_function_name": "eval_vault_created"
+    },
+    {
+      "name": "Daily notes template file location set to the expected path",
+      "eval_function_name": "eval_daily_notes_template"
+    },
+    {
+      "name": "Target base view sort order updated to the expected property",
+      "eval_function_name": "eval_base_sort_updated"
+    },
+    {
+      "name": "Line numbers enabled in the editor",
+      "eval_function_name": "eval_line_numbers_enabled"
+    },
+    {
+      "name": "Tab title bar hidden in appearance settings",
+      "eval_function_name": "eval_tab_title_bar_hidden"
+    }
+  ]
+}

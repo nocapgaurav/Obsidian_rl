@@ -1,0 +1,9 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target sandbox vault was created with the specified name", "eval_function_name": "eval_vault_created"},
+    {"name": "Editor properties display mode was changed to the target setting", "eval_function_name": "eval_properties_display_source"},
+    {"name": "Target property was removed from the specified note frontmatter", "eval_function_name": "eval_rating_removed"},
+    {"name": "Target base view was configured with the expected group-by property", "eval_function_name": "eval_base_group_by_set"},
+    {"name": "Target note content was updated with the expected audit text", "eval_function_name": "eval_note_content_updated"}
+  ]
+}

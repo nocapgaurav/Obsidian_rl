@@ -1,0 +1,26 @@
+{
+  "instructions": "I got accepted to speak at DevCon about \"distributed systems\" — need the vault prepped for talk development. I want a \"Talk Blueprint\" canvas for my slide map, template folder on \"Templates\", new notes going alongside whatever file I'm editing, a hotkey on \"Templates: Insert template\" for quick speaker notes drops, and \"distributed systems\" in my recent searches. Also the inline titles, indentation guides, and always-focus-new-tabs are all unnecessary for this kind of deep work — please disable those.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Canvas File",
+  "task_additional_features": [
+    "Add Search History Entry",
+    "Set Template Folder Location",
+    "Change Default Location for New Notes",
+    "Add Custom Hotkey Binding",
+    "Toggle Inline Title",
+    "Toggle Indentation Guides",
+    "Toggle Always Focus New Tabs"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "modal",
+    "toggle",
+    "dropdown",
+    "form",
+    "button",
+    "tab"
+  ],
+  "task_category": "hard"
+}

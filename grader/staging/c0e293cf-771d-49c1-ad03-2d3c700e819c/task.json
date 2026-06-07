@@ -1,0 +1,23 @@
+{
+  "instructions": "I'm starting a code review marathon on my 4K display and the vault setup is all wrong — zoom is at the default when I need 150%, the text doesn't use the full screen width so I can't see long lines without wrapping, those bookmark preview popups keep getting in the way, and the editor is set to tabs when this codebase uses spaces. Also, the \"tags\" property is the wrong type — should be checkboxes for my review tracking — the template date format needs to be \"DD/MM/YYYY\" per our standard, and honestly that file deletion confirmation dialog just slows things down.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Change Zoom Level",
+  "task_additional_features": [
+    "Toggle Readable Line Length",
+    "Toggle Bookmarks Preview",
+    "Toggle Indent Using Tabs",
+    "Change Property Type",
+    "Change Templates Date Format",
+    "Toggle Confirm Before Deleting Files"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "toggle",
+    "slider",
+    "context menu",
+    "form",
+    "dialog"
+  ],
+  "task_category": "hard"
+}

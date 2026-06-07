@@ -1,0 +1,9 @@
+{
+  "instructions": "I'm going full Zettelkasten with this vault. The \"Readme\" note is going to be our index — tag it with a \"note-type\" of \"moc\", work \"zettelkasten\" into the body, and turn that bare \"Obsidian\" reference into a proper wikilink. Sort the \"Albums\" base by \"created\", switch to source mode with strict line breaks, bump zoom to \"110\", turn on expanded search context, and set up a hotkey for toggling highlights.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Add Property to Note",
+  "task_additional_features": ["Edit Note Content", "Promote Unlinked Mention to Wikilink", "Update Base View Sort Order", "Change Default Editing Mode", "Toggle Strict Line Breaks", "Change Zoom Level", "Toggle Search Show More Context", "Add Custom Hotkey Binding"],
+  "ui_element_types_navigated": ["sidebar", "form", "dropdown", "toggle", "button", "tab", "modal"],
+  "task_category": "hard"
+}

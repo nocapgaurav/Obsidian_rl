@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was removed from the workspace", "eval_function_name": "eval_vault_deleted"},
+    {"name": "Target property type was deleted", "eval_function_name": "eval_property_deleted"},
+    {"name": "Target folder was created in the vault", "eval_function_name": "eval_folder_created"},
+    {"name": "Target bookmark group was created", "eval_function_name": "eval_bookmark_group_created"},
+    {"name": "Attachments folder path was set to the specified location", "eval_function_name": "eval_attachments_folder_set"},
+    {"name": "Accent color was changed to the specified value", "eval_function_name": "eval_accent_color_changed"}
+  ]
+}

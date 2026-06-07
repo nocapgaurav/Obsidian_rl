@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target note was bookmarked as a file bookmark", "eval_function_name": "eval_file_bookmark_created"},
+    {"name": "Target property was added to the specified note", "eval_function_name": "eval_property_added"},
+    {"name": "Target vault item was moved to the correct folder", "eval_function_name": "eval_vault_item_moved"},
+    {"name": "Target search query was added to search history", "eval_function_name": "eval_search_history_added"},
+    {"name": "Target vault was activated", "eval_function_name": "eval_vault_activated"},
+    {"name": "Show ribbon setting was toggled to the expected state", "eval_function_name": "eval_show_ribbon"},
+    {"name": "Properties view preview setting was toggled to the expected state", "eval_function_name": "eval_properties_view_preview"}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "instructions": "I'm about to spend the afternoon tracing connections through my vault's backlinks. Right now search barely shows any context around matches, my editor keeps auto-closing brackets when I'm just trying to read, and the sidebar ribbon is eating up screen space I don't need. That \"Untitled\" scratch note sitting loose in the vault root really belongs in \"Notes\", and I need a keyboard shortcut for pulling up backlinks on the current note.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Toggle Search Show More Context",
+  "task_additional_features": [
+    "Toggle Auto-Pair Brackets",
+    "Toggle Show Ribbon",
+    "Move Vault Item to Different Folder",
+    "Add Custom Hotkey Binding"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "toggle",
+    "dialog",
+    "button",
+    "context menu",
+    "modal"
+  ],
+  "task_category": "hard"
+}

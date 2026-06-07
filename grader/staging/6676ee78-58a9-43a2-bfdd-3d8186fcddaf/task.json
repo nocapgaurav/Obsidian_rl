@@ -1,0 +1,9 @@
+{
+  "instructions": "The design sprint starts June 4, 2026 and the vault needs a full setup. I need a \"Sprint Ideas\" folder, the \"cssclasses\" property renamed to \"custom-styles\", and the templates time format switched to \"hh:mm A\". Workspace should be distraction-free — ribbon off, properties hidden in documents, reading view as the default for new tabs, canvas snap-to-objects enabled, and search results collapsed.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Rename Property",
+  "task_additional_features": ["Create Folder", "Change Templates Time Format", "Toggle Show Ribbon", "Change Properties in Document Display", "Change Default View for New Tabs", "Toggle Snap to Objects", "Toggle Search Collapse Results"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "toggle", "dropdown", "form", "dialog", "button", "modal"],
+  "task_category": "hard"
+}

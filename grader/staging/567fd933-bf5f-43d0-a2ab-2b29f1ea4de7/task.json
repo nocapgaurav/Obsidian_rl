@@ -1,0 +1,25 @@
+{
+  "instructions": "I'm starting my bilingual dissertation research across English and Arabic and need the vault configured — I'll need a \"Source Materials\" base for cataloging references, a \"lang:ar OR lang:en\" search bookmark for quick cross-language lookups, and right-to-left text support in the editor. The Readme still has bare mentions of \"Obsidian\" that should be proper wikilinks, and for the workspace I want attachments routed to \"Research/PDFs\", no tab title bar but with tab header previews on, and the quick switcher restricted to existing files only.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Base File",
+  "task_additional_features": [
+    "Create Search Bookmark",
+    "Toggle Right-to-Left (RTL)",
+    "Promote Unlinked Mention to Wikilink",
+    "Toggle Tab Title Bar",
+    "Toggle Tab Header Preview",
+    "Set Attachments Folder Path",
+    "Toggle Show Existing Only"
+  ],
+  "ui_element_types_navigated": [
+    "context menu",
+    "sidebar",
+    "form",
+    "toggle",
+    "button",
+    "modal",
+    "input"
+  ],
+  "task_category": "hard"
+}

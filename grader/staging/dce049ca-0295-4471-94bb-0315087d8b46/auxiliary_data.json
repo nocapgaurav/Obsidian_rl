@@ -1,0 +1,9 @@
+{
+  "evaluation_criterias": [
+    {"name": "Inline title setting disabled for cleaner note view", "eval_function_name": "eval_inline_title_disabled"},
+    {"name": "Properties view preview disabled in page preview settings", "eval_function_name": "eval_properties_view_preview_disabled"},
+    {"name": "Templates date format updated to the requested style", "eval_function_name": "eval_templates_date_format_updated"},
+    {"name": "Target property removed from the specified clipping note", "eval_function_name": "eval_property_removed_from_note"},
+    {"name": "New markdown note created with the requested name", "eval_function_name": "eval_markdown_note_created"}
+  ]
+}

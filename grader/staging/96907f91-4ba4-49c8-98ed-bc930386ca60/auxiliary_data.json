@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "New vault was created with the specified name", "eval_function_name": "eval_vault_created"},
+    {"name": "Font size was changed to the target value", "eval_function_name": "eval_font_size"},
+    {"name": "Bookmark group was created with the specified name", "eval_function_name": "eval_bookmark_group_created"},
+    {"name": "Target query was added to search history", "eval_function_name": "eval_search_history_added"},
+    {"name": "Target property was removed from the vault", "eval_function_name": "eval_property_deleted"},
+    {"name": "Default file to open on startup was set to the expected value", "eval_function_name": "eval_default_file_to_open"}
+  ]
+}

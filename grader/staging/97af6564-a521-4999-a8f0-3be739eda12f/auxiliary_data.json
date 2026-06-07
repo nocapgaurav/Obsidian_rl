@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was removed from the workspace", "eval_function_name": "eval_vault_deleted"},
+    {"name": "Workspace accent color was changed to the requested value", "eval_function_name": "eval_accent_color"},
+    {"name": "Default view for new tabs was configured correctly", "eval_function_name": "eval_default_view_new_tabs"},
+    {"name": "Target base view result limit was set as requested", "eval_function_name": "eval_base_view_limit"},
+    {"name": "Search context expansion was enabled", "eval_function_name": "eval_search_show_more_context"},
+    {"name": "Quick switcher was restricted to existing files", "eval_function_name": "eval_show_existing_only"}
+  ]
+}

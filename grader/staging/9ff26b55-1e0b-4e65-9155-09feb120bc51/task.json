@@ -1,0 +1,22 @@
+{
+  "instructions": "I'm doing a deep vault cleanup this weekend — the \"Voidashi\" vault was just a sandbox for experiments and should be removed, and the \"Minimal Theme\" project is clearly done (every to-do is checked off) but its status never got updated to \"Completed\". I want the quick switcher limited to existing files only so I don't accidentally create stubs, the vault to open to a fresh blank note on startup instead of whatever I left off on, and the \"Albums\" base sorted by \"rating\" so I can review the low-quality entries first.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Delete Vault",
+  "task_additional_features": [
+    "Update Property Value on Note",
+    "Toggle Show Existing Only",
+    "Change Default File to Open on Startup",
+    "Update Base View Sort Order"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "modal",
+    "toggle",
+    "dropdown",
+    "form",
+    "button"
+  ],
+  "task_category": "hard"
+}

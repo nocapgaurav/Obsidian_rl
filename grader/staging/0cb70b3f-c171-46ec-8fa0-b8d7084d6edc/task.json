@@ -1,0 +1,9 @@
+{
+  "instructions": "The Q3 compliance cycle kicks off soon and our vault isn't ready — the \"Voidashi\" vault and the \"aliases\" property are still hanging around from the old framework and need to go. Get the workspace cleaned up and set up for the new cycle: we need a \"Regulatory Compliance Log\" base file, a \"GDPR References\" bookmark group, new notes defaulting to the \"References\" folder, and the tab title bar and expanded search context both turned on for wading through all these regulatory docs.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Base File",
+  "task_additional_features": ["Delete Vault", "Delete Property", "Create Bookmark Group", "Set New Notes Folder Path", "Toggle Tab Title Bar", "Toggle Search Show More Context"],
+  "ui_element_types_navigated": ["sidebar", "context menu", "modal", "dialog", "toggle", "form", "button", "dropdown"],
+  "task_category": "hard"
+}

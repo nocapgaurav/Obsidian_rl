@@ -1,0 +1,11 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target base file was created in the correct folder", "eval_function_name": "eval_base_created"},
+    {"name": "Target base view result limit was set to the expected value", "eval_function_name": "eval_base_limit_set"},
+    {"name": "Font size was changed to the expected value", "eval_function_name": "eval_font_size_changed"},
+    {"name": "Default editing mode was changed to the expected mode", "eval_function_name": "eval_editing_mode_changed"},
+    {"name": "Readable line length was set to the expected state", "eval_function_name": "eval_readable_line_length"},
+    {"name": "Attachments folder path was set to the expected value", "eval_function_name": "eval_attachments_folder_set"},
+    {"name": "Canvas snap to objects was set to the expected state", "eval_function_name": "eval_snap_to_objects"}
+  ]
+}

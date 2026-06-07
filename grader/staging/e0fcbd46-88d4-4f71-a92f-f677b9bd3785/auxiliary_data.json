@@ -1,0 +1,28 @@
+{
+  "evaluation_criterias": [
+    {
+      "name": "Target note has the expected custom property in frontmatter",
+      "eval_function_name": "eval_zettel_role_property_added"
+    },
+    {
+      "name": "Target note's plain-text mention was promoted to a wiki link",
+      "eval_function_name": "eval_obsidian_mention_promoted"
+    },
+    {
+      "name": "Default editing mode changed to the expected value",
+      "eval_function_name": "eval_default_editing_mode"
+    },
+    {
+      "name": "Strict line breaks toggled to the expected state",
+      "eval_function_name": "eval_strict_line_breaks"
+    },
+    {
+      "name": "Zoom level changed to the expected value",
+      "eval_function_name": "eval_zoom_level"
+    },
+    {
+      "name": "Search show more context toggled to the expected state",
+      "eval_function_name": "eval_search_show_more_context"
+    }
+  ]
+}

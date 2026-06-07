@@ -1,0 +1,9 @@
+{
+  "instructions": "Alex's workstation is ready for day one — please get their Obsidian dialed in. We need a fresh vault named \"DevOps Hub\", font bumped to 18px for the ultrawide, and the \"cssclasses\" property the last person left behind needs to go. \"Product usage analysis\" ended up outside \"References\" — please fix that, drop \"Minimal Theme\" into the search history, set up a \"Quick Links\" bookmark group, and make sure startup defaults to opening a new note.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create New Vault",
+  "task_additional_features": ["Change Font Size", "Delete Property", "Move Vault Item to Different Folder", "Add Search History Entry", "Create Bookmark Group", "Change Default File to Open on Startup"],
+  "ui_element_types_navigated": ["dialog", "modal", "form", "sidebar", "button", "dropdown", "slider", "context menu", "toggle"],
+  "task_category": "hard"
+}

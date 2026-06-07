@@ -1,0 +1,10 @@
+{
+  "evaluation_criterias": [
+    {"name": "Target vault was activated", "eval_function_name": "eval_vault_activated"},
+    {"name": "Base color scheme was changed to the expected value", "eval_function_name": "eval_base_color_scheme"},
+    {"name": "Line numbers were enabled in editor settings", "eval_function_name": "eval_line_numbers_enabled"},
+    {"name": "Auto-pair brackets was disabled in editor settings", "eval_function_name": "eval_auto_pair_brackets_disabled"},
+    {"name": "Quick switcher was set to show existing files only", "eval_function_name": "eval_show_existing_only"},
+    {"name": "Target vault item was deleted", "eval_function_name": "eval_vault_item_deleted"}
+  ]
+}

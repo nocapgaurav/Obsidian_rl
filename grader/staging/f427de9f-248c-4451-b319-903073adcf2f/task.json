@@ -1,0 +1,9 @@
+{
+  "instructions": "Evening mode — switch me over to my \"Voidashi\" vault so I can unwind with my hobbies. I'm starting a \"Watercolor Painting\" project and need a folder for it, plus a \"completion\" property on the \"(TEMPLATE) Project\" template to track progress. For my creative sessions, I want reading view previews on, indent width at 6, templates time format as \"hh:mm A\", and \"editor:toggle-bold\" bound to a hotkey for quick formatting.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Switch Active Vault",
+  "task_additional_features": ["Create Folder", "Add Property to Note", "Toggle Reading View Preview", "Change Indent Visual Width", "Change Templates Time Format", "Add Custom Hotkey Binding"],
+  "ui_element_types_navigated": ["modal", "sidebar", "context menu", "toggle", "slider", "form", "button", "dropdown"],
+  "task_category": "medium"
+}

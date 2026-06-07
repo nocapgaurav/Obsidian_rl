@@ -1,0 +1,23 @@
+{
+  "instructions": "We're onboarding a new team member who writes in Arabic and relies on a screen reader — please get the shared vault ready for them. The old \"Voidashi\" vault held the non-accessible version and shouldn't be in our vault list anymore, and we'll need an \"Accessibility Tracker\" base to start logging issues we find during the audit. The editor needs RTL and source mode for predictable screen-reader behavior, inline titles should be off to avoid duplicate heading announcements, and canvas snap-to-grid needs to be on for consistent card spacing.",
+  "additional_context": "Please execute the following request entirely within Obsidian Application.",
+  "starting_url": "/",
+  "task_core_feature": "Create Base File",
+  "task_additional_features": [
+    "Toggle Right-to-Left (RTL)",
+    "Change Default Editing Mode",
+    "Toggle Snap to Grid",
+    "Delete Vault",
+    "Toggle Inline Title"
+  ],
+  "ui_element_types_navigated": [
+    "sidebar",
+    "context menu",
+    "toggle",
+    "dropdown",
+    "modal",
+    "button",
+    "dialog"
+  ],
+  "task_category": "hard"
+}
